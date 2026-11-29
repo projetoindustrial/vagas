@@ -10,3 +10,13 @@ Painel (PWA) com vagas abertas e canais de candidatura de empresas de petroquím
 - O filtro "Meu perfil" e as vagas salvas ficam só no seu aparelho (armazenamento local do navegador); nada é enviado a servidor.
 - Os dados vêm das páginas públicas de carreiras das empresas e podem estar desatualizados ou conter erros. Confirme sempre na página oficial da vaga.
 - Projeto independente, sem vínculo com as empresas citadas.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): trilhas, perfis CNCT e empresas
+- [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/): fontes de palestras, webinars e eventos
+- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/): 13 mil cursos em 62 trilhas
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->
