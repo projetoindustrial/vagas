@@ -1,4 +1,4 @@
-const V='vagas-v5-202612070820';
+const V='vagas-v5-202612072314';
 const ARQ=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-192.png','icon-maskable-512.png','detalhes.json','aprender.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(ARQ).then(()=>Promise.all(['/shell/pi-shell.css','/shell/pi-shell.js'].map(u=>c.add(u).catch(()=>{}))))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
