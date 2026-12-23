@@ -121,15 +121,6 @@
     1,
     "Validado (200 + nome)",
     "Cadastro no portal de vagas"
-   ],
-   [
-    "C594",
-    "E-mail de recrutamento",
-    "mailto:rh@ocyan.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 2
@@ -289,15 +280,6 @@
     null,
     "Não validado",
     "Ver observação"
-   ],
-   [
-    "C574",
-    "E-mail de recrutamento",
-    "mailto:recrutamentojr@belov.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 20
@@ -904,15 +886,6 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
-   ],
-   [
-    "C577",
-    "E-mail de recrutamento",
-    "mailto:rh@bravante.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -1219,15 +1192,6 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
-   ],
-   [
-    "C595",
-    "E-mail de recrutamento",
-    "mailto:recrutamento@modec.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -1356,15 +1320,6 @@
     2,
     "Validado (auditoria 13/10/2026)",
     "Página de carreiras da empresa"
-   ],
-   [
-    "C564",
-    "E-mail de recrutamento",
-    "mailto:recrutamento.macae@actemium.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 58
@@ -1775,15 +1730,6 @@
     null,
     "Não validado",
     "Busca em site de terceiros"
-   ],
-   [
-    "C590",
-    "E-mail de recrutamento",
-    "mailto:recrutamentorip.macae@kaefer.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 1
@@ -1832,15 +1778,6 @@
     1,
     "Validado (200 + nome)",
     "Cadastro no portal de vagas"
-   ],
-   [
-    "C591",
-    "E-mail de recrutamento",
-    "mailto:rh@rodolflexoffshore.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -1931,15 +1868,6 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
-   ],
-   [
-    "C575",
-    "E-mail de recrutamento",
-    "mailto:rh@brasfels.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -4397,15 +4325,6 @@
     "Busca em site de terceiros"
    ],
    [
-    "C507",
-    "E-mail RH + Portal grupo",
-    "mailto:rh.oronite@chevron.com",
-    1,
-    2,
-    "Validado (e-mail + portal grupo)",
-    "Enviar currículo por e-mail"
-   ],
-   [
     "C508",
     "Página de carreiras",
     "https://careers.chevron.com/brazil",
@@ -4812,15 +4731,6 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
-   ],
-   [
-    "C441",
-    "E-mail de recrutamento",
-    "mailto:vagas@cooperliquidos.com.br",
-    1,
-    2,
-    "Validado (auditoria 13/10/2026)",
-    "Enviar currículo por e-mail"
    ],
    [
     "C442",
@@ -7170,15 +7080,6 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
-   ],
-   [
-    "C503",
-    "E-mail RH",
-    "mailto:rh1@snfbrasil.com",
-    1,
-    2,
-    "Validado (e-mail)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -7887,24 +7788,6 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
-   ],
-   [
-    "C511",
-    "E-mail RH",
-    "mailto:selecao@easbr.com",
-    1,
-    2,
-    "Validado (e-mail)",
-    "Enviar currículo por e-mail"
-   ],
-   [
-    "C600",
-    "E-mail de recrutamento",
-    "mailto:rh@estaleiroatlanticosul.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -8355,15 +8238,6 @@
     2,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C604",
-    "E-mail de recrutamento",
-    "mailto:rh@utc.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -8409,15 +8283,6 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
-   ],
-   [
-    "C490",
-    "E-mail de recrutamento",
-    "mailto:mota.engil.macae@ecbsa.com.br",
-    1,
-    2,
-    "Validado (auditoria 13/10/2026)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -9229,15 +9094,6 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
-   ],
-   [
-    "C510",
-    "E-mail RH",
-    "mailto:rh@unigel.com.br",
-    1,
-    2,
-    "Validado (e-mail)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -9448,15 +9304,6 @@
     2,
     "Validado (conferido no navegador pelo usuário)",
     "Página de carreiras da empresa"
-   ],
-   [
-    "C572",
-    "E-mail de recrutamento",
-    "mailto:careers@bakerhughes.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -9924,15 +9771,6 @@
     "Página de carreiras da empresa"
    ],
    [
-    "C593",
-    "E-mail de recrutamento",
-    "mailto:jobcenter@seadrill.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ],
-   [
     "C648",
     "ATS – Oracle",
     "https://fa-eykz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
@@ -10297,15 +10135,6 @@
     1,
     "Validado (200 + nome)",
     "Cadastro no portal de vagas"
-   ],
-   [
-    "C602",
-    "E-mail de recrutamento",
-    "mailto:rh@andradegutierrez.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 55
@@ -10378,15 +10207,6 @@
     2,
     "Validado (200 + nome)",
     "Busca em site de terceiros"
-   ],
-   [
-    "C603",
-    "E-mail de recrutamento",
-    "mailto:rh@camargocorrea.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -10459,15 +10279,6 @@
     3,
     "Validado (200 + nome)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C504",
-    "E-mail RH",
-    "mailto:recrutamento@toyosetal.com",
-    1,
-    2,
-    "Validado (e-mail)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -10519,15 +10330,6 @@
     1,
     "Validado (ATS)",
     "Cadastro no portal de vagas"
-   ],
-   [
-    "C606",
-    "E-mail de recrutamento",
-    "mailto:rh@promon.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11170,15 +10972,6 @@
     1,
     "Validado (site oficial)",
     "Página de carreiras da empresa"
-   ],
-   [
-    "C597",
-    "E-mail de recrutamento",
-    "mailto:rh@bramoffshore.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11557,17 +11350,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C563",
-    "E-mail de recrutamento",
-    "mailto:vagas@acamim.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -11602,15 +11385,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C570",
-    "E-mail de recrutamento",
-    "mailto:bancodetalentos@asgaard-bourbon.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11638,17 +11412,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C571",
-    "E-mail de recrutamento",
-    "mailto:curriculo@astromaritima.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -11683,15 +11447,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C573",
-    "E-mail de recrutamento",
-    "mailto:rh@baruoffshore.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ],
    [
     "C621",
@@ -11763,15 +11518,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C578",
-    "E-mail de recrutamento",
-    "mailto:recrutamento@breezeservicos.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11808,15 +11554,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C579",
-    "E-mail de recrutamento",
-    "mailto:cv@cis-catering.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11844,17 +11581,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C596",
-    "E-mail de recrutamento",
-    "mailto:rh@cbo.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -11880,17 +11607,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C598",
-    "E-mail de recrutamento",
-    "mailto:rh@norskan.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -11978,17 +11695,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C599",
-    "E-mail de recrutamento",
-    "mailto:rh@flumar.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -12023,15 +11730,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C584",
-    "E-mail de recrutamento",
-    "mailto:curriculo.maritimo@posidoniashipping.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12068,15 +11766,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C582",
-    "E-mail de recrutamento",
-    "mailto:curriculo@pacificmacae.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12184,15 +11873,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C586",
-    "E-mail de recrutamento",
-    "mailto:br.curriculos@perenco.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12229,15 +11909,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C567",
-    "E-mail de recrutamento",
-    "mailto:recrutamento@alphatec.ind.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12274,15 +11945,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C568",
-    "E-mail de recrutamento",
-    "mailto:recrutamento@amsouza.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12319,15 +11981,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C592",
-    "E-mail de recrutamento",
-    "mailto:vagas@seachiller.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12364,15 +12017,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C566",
-    "E-mail de recrutamento",
-    "mailto:sejaalfa.macae@solucoesalfa.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12400,17 +12044,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C581",
-    "E-mail de recrutamento",
-    "mailto:vagas@fusaooffshore.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -12445,15 +12079,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C589",
-    "E-mail de recrutamento",
-    "mailto:curriculo@br.relyonnutec.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12481,17 +12106,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C569",
-    "E-mail de recrutamento",
-    "mailto:selecao@applus.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -12684,15 +12299,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C585",
-    "E-mail de recrutamento",
-    "mailto:curriculo@qualitechbr.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12729,15 +12335,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C588",
-    "E-mail de recrutamento",
-    "mailto:rh@rcqmacae.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12765,17 +12362,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C580",
-    "E-mail de recrutamento",
-    "mailto:recrutamento@codimar.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -12801,17 +12388,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C576",
-    "E-mail de recrutamento",
-    "mailto:vagas@braslectra.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -12846,15 +12423,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C583",
-    "E-mail de recrutamento",
-    "mailto:recrutamento@petrogotaservicos.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12882,17 +12450,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C605",
-    "E-mail de recrutamento",
-    "mailto:rh@engevix.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -12918,17 +12476,7 @@
     "A definir"
    ]
   ],
-  "canais": [
-   [
-    "C601",
-    "E-mail de recrutamento",
-    "mailto:rh@enseada.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
-   ]
-  ],
+  "canais": [],
   "n_vagas": 0
  },
  {
@@ -12963,15 +12511,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C562",
-    "E-mail de recrutamento",
-    "mailto:recrutamento@abzservicos.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -13008,15 +12547,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C565",
-    "E-mail de recrutamento",
-    "mailto:recrutamento@aldelia.com",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -13053,15 +12583,6 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
-   ],
-   [
-    "C587",
-    "E-mail de recrutamento",
-    "mailto:vagas@rbrecursoshumanos.com.br",
-    0,
-    null,
-    "Não validado (e-mail da planilha de contatos)",
-    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
