@@ -152,7 +152,7 @@ header { background: var(--color-brand-petroleum); color: var(--color-text-inver
 </head>
 <body>
 <header><h1>Vagas O&amp;G Brasil</h1><small id="sub"></small><a href="https://projetoindustrial.github.io/" style="margin-left:auto;color:inherit;font-size:12px;white-space:nowrap;text-decoration:none">Projeto Industrial ↗</a></header>
-<main id="m"><h2>Painel de Vagas — Petroquímica e O&amp;G Brasil</h2><p>271 empresas monitoradas; 63 tinham vaga lida em 13 e 14/10/2026: 2.205 vagas no Brasil (o painel mostra só vagas do Brasil desde 28/11/2026). Esta é a versão interativa e exige JavaScript; o mesmo conteúdo está em páginas simples:</p><ul><li><a href="empresas/">Empresas por categoria</a></li><li><a href="brasil/">Vagas no Brasil por estado</a></li><li><a href="dados/vagas.csv">Todas as vagas em CSV</a> · <a href="dados/vagas.jsonl">JSON Lines</a> · <a href="llms.txt">llms.txt</a></li></ul></main>
+<main id="m"><h2>Painel de Vagas — Petroquímica e O&amp;G Brasil</h2><p>271 empresas monitoradas; 2.205 vagas no Brasil (o painel mostra só vagas do Brasil desde 28/11/2026). Esta é a versão interativa e exige JavaScript; o mesmo conteúdo está em páginas simples:</p><ul><li><a href="empresas/">Empresas por categoria</a></li><li><a href="brasil/">Vagas no Brasil por estado</a></li><li><a href="dados/vagas.csv">Todas as vagas em CSV</a> · <a href="dados/vagas.jsonl">JSON Lines</a> · <a href="llms.txt">llms.txt</a></li></ul></main>
 <nav id="nav"></nav>
 <script type="text/plain" id="app-code">
 "use strict";
@@ -173,7 +173,7 @@ const fdm=k=>k.slice(6,8)+'/'+k.slice(4,6)+'/'+k.slice(0,4);
 const F={fr:'',q:'',pz:'',v7:'',sn:'',sg:'',ds:'',dp:'',rv:'',br:'2',niv:'',are:'',polo:'',emp:'',tp:'',uf:'',lk:'',rg:'',fo:'',fe:'',no:'',id:'',ord:'pub',apenasSalvas:false,n:40};
 let aba='vagas',EF={q:'',cat:'',polo:'',n:60};
 const AV='<details class="golpe"><summary>⚠ Cuidado com golpe</summary><p style="margin:6px 0 0">Vaga séria não cobra taxa de inscrição, curso, exame, uniforme ou “taxa de contratação”. Desconfie de contato só por WhatsApp/Telegram, de proposta fácil demais e de pedido de dados bancários ou senha. Candidate-se só pelo site oficial da empresa (confira o endereço do link) e confirme a vaga no portal antes de enviar documentos.</p></details>';
-document.getElementById('sub').textContent=D.vag.length.toLocaleString('pt-BR')+' vagas · 13–14/10/2026';
+document.getElementById('sub').textContent=D.vag.length.toLocaleString('pt-BR')+' vagas · até '+ultimaPub().slice(0,5);
 const SN=s=>{const t=norm(s);return /\b(director|vice president|vp|head of|manager|gerente|gerencia|coordenador|coordenadora|supervisor|supervisora|lead|lider|chief)\b/.test(t)?'lead':/\b(senior|sr|principal|specialist|especialista|staff|expert)\b/.test(t)?'senior':/\b(pleno|mid level|midlevel|intermediate)\b/.test(t)?'mid':/\b(intern|internship|estagio|aprendiz|trainee)\b/.test(t)?'entry':/\b(junior|jr|entry level)\b/.test(t)?'junior':'unknown'};
 const DUPN=new Map();D.vag.forEach(v=>{v._sn=SN(v[2]);v._k=norm(v[2])+'|'+norm((EMP[v[1]]||{}).n)+'|'+norm(v[3]);DUPN.set(v._k,(DUPN.get(v._k)||0)+1)});
 D.vag.forEach(v=>v._dup=DUPN.get(v._k)>1);
@@ -227,13 +227,13 @@ function abrirFiltros(){
   cnt();sh.querySelectorAll('select').forEach(s=>s.onchange=()=>{F[s.id.slice(2)]=s.value;F.n=40;cnt()});
   sh.querySelector('#sx').onclick=fechar;sh.querySelector('#sv').onclick=fechar;sh.onclick=e=>{if(e.target===sh)fechar()};
   sh.querySelector('#sl').onclick=()=>{NSEL.forEach(k=>F[k]=FDEF[k]||'');F.n=40;abrirFiltros()}}
-function coletaRecente(){const m=String((D.meta||{}).leituras_de_vagas||'').match(/(\d\d)\/(\d\d)\/(\d{4})/);return !!m&&Date.now()-new Date(+m[3],+m[2]-1,+m[1])<=14*864e5}
+function ultimaPub(){const m=D.vag.reduce((a,v)=>v[6]&&String(v[6])>a?String(v[6]):a,'');return m?m.slice(6,8)+'/'+m.slice(4,6)+'/'+m.slice(0,4):'sem data'}
 function cardVaga(v){
   const e=EMP[v[1]]||{n:'?'},id=v[0],f=v[16],ch=[];
   const dias=v[6]?Math.round((Date.now()-new Date(+v[6].slice(0,4),+v[6].slice(4,6)-1,+v[6].slice(6,8)))/864e5):null;
   const c=(t,k)=>ch.push('<span class="chip'+(k?' '+k:'')+'">'+esc(t)+'</span>');
   v[4]===2?c('Brasil','ok b'):v[4]===1?c('Local não informado','w b'):c('Fora do Brasil','w b');
-  v[17].forEach(t=>c(D.tipos[t]));if(v[12])c(v[12]);if(coletaRecente())c(dias==null?'sem data':dias<=0?'hoje':dias+' d atrás');c(D.niv[v[10]]);
+  v[17].forEach(t=>c(D.tipos[t]));if(v[12])c(v[12]);c(dias==null?'sem data de publicação':'publicada em '+String(v[6]).slice(6,8)+'/'+String(v[6]).slice(4,6));c(D.niv[v[10]]);
   if(f){f[0].forEach(i=>c(D.fac.for[i]));f[1].slice(0,3).forEach(i=>c(D.fac.fer[i]));f[2].slice(0,2).forEach(i=>c(D.fac.nor[i]));f[3].slice(0,1).forEach(i=>c(D.fac.idi[i]));if(f[4])c('exp. '+f[4]+'+ ano(s)')}
   if(v[21])c('Inscrições encerradas (segundo a página da vaga)','w b');
   if(v[22])c(v[22]);
@@ -323,7 +323,7 @@ function telaSalvas(){
   '<div class="sub" style="margin-top:10px">Suas marcações ficam só neste aparelho.</div>'}
 function telaSobre(){
   const m=document.getElementById('m'),br=D.vag.filter(v=>v[4]>0).length;
-  m.innerHTML=AV+'<div class="card"><h3 role="heading" aria-level="2">Sobre os dados</h3><div class="sub">'+D.vag.length.toLocaleString('pt-BR')+' vagas lidas em portais de emprego das empresas (leituras de 13 e 14/10/2026); '+br.toLocaleString('pt-BR')+' no Brasil. É uma foto de dois dias: confirme se a vaga continua aberta no portal antes de se candidatar.</div><div class="sub" style="margin-top:6px">Por prazo de inscrição (vagas no Brasil, em '+fdm(HOJE)+'): <b>'+D.vag.filter(v=>VENC(v)).length.toLocaleString('pt-BR')+'</b> com prazo vencido, <b>'+D.vag.filter(v=>v[19]&&!VENC(v)).length.toLocaleString('pt-BR')+'</b> com prazo em aberto e <b>'+D.vag.filter(v=>!v[19]).length.toLocaleString('pt-BR')+'</b> sem prazo informado.</div></div>'+
+  m.innerHTML=AV+'<div class="card"><h3 role="heading" aria-level="2">Sobre os dados</h3><div class="sub">'+D.vag.length.toLocaleString('pt-BR')+' vagas lidas em portais de emprego das empresas (a mais recente publicada em '+ultimaPub()+'); '+br.toLocaleString('pt-BR')+' no Brasil. A vaga pode já ter sido preenchida: confirme se a vaga continua aberta no portal antes de se candidatar.</div><div class="sub" style="margin-top:6px">Por prazo de inscrição (vagas no Brasil, em '+fdm(HOJE)+'): <b>'+D.vag.filter(v=>VENC(v)).length.toLocaleString('pt-BR')+'</b> com prazo vencido, <b>'+D.vag.filter(v=>v[19]&&!VENC(v)).length.toLocaleString('pt-BR')+'</b> com prazo em aberto e <b>'+D.vag.filter(v=>!v[19]).length.toLocaleString('pt-BR')+'</b> sem prazo informado.</div></div>'+
   '<div class="card"><h3 role="heading" aria-level="2">Como ler</h3><div class="sub">“Local não informado” = a página da vaga não diz onde ela fica, então o país não está confirmado (hoje são poucas vagas, quase todas bancos de talentos ou páginas genéricas). Elas aparecem na busca por Brasil porque o portal é de uma empresa brasileira, mas isso não é confirmação. Nível e área são classificados automaticamente pelo título da vaga e podem errar. Quando não há link da vaga, o botão abre o portal da empresa. Canais “não validados” podem estar fora do ar.</div></div>'+
   '<div class="card"><h3 role="heading" aria-level="2">Gratuito e sem cadastro</h3><div class="sub">Este painel não cobra nada, não pede seus dados e funciona offline depois de instalado (menu do navegador → Instalar app / Adicionar à tela inicial).</div></div>'+
   '<div class="card"><h3 role="heading" aria-level="2">Para se preparar</h3><div class="sub">Quer estudar antes de se candidatar? Veja as trilhas de carreira do <a href="https://projetoindustrial.github.io/industriaedu/">IndústriaEDU</a>, o <a href="https://projetoindustrial.github.io/catalogo-cursos-gratuitos/">Catálogo de cursos gratuitos</a>, os <a href="https://projetoindustrial.github.io/portal-rede-federal/">cursos da Rede Federal</a> e a <a href="https://projetoindustrial.github.io/eventos-industriais/">agenda de eventos</a>. Os cursos sugeridos neste painel vêm de uma versão do catálogo de 15/10/2026 (diferente da publicada); o Catálogo de cursos gratuitos publica 7.888 ofertas atuais (catálogo de 30/09/2026), então as listas não coincidem.</div></div>'+
