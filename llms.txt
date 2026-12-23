@@ -1,6 +1,6 @@
 # Painel de Vagas — Petroquímica e O&G Brasil
 
-> Vagas e canais de candidatura de empresas de petroquímica, química, petróleo e gás. 271 empresas monitoradas, das quais 63 tinham vaga lida em 13 e 14/10/2026: 4700 vagas, sendo 1209 no Brasil, 3474 no exterior e 17 sem local informado. Por prazo de inscrição (em 06/12/2026, as 4700): 690 com prazo vencido, 275 com prazo em aberto e 3735 sem prazo informado; a lista é uma foto de 13 e 14/10/2026, então a maioria das vagas pode já ter sido preenchida. Cada vaga aponta para a página oficial da empresa; o site não recebe candidaturas. Dados podem estar desatualizados: confirme na fonte.
+> Vagas e canais de candidatura de empresas de petroquímica, química, petróleo e gás. 332 empresas monitoradas, das quais 134 têm vaga no painel: 2205 vagas do Brasil, lidas entre 13/10/2026 e 21/12/2026. Em 23/12/2026: 208 com prazo de inscrição vencido, 1133 em aberto e 864 sem prazo informado. A maioria pode já ter sido preenchida. Cada vaga aponta para a página oficial da empresa; o site não recebe candidaturas. Dados podem estar desatualizados: confirme na fonte.
 
 ## Dados (preferir estes a navegar pelo painel)
 - [vagas.csv](https://projetoindustrial.github.io/vagas/dados/vagas.csv): todas as vagas em CSV
@@ -10,7 +10,7 @@
 
 ## Páginas
 - [Empresas por categoria](https://projetoindustrial.github.io/vagas/empresas/): uma página por empresa, com vagas, unidades e canais
-- [Vagas no Brasil por estado](https://projetoindustrial.github.io/vagas/brasil/): maiores: SP 362, RJ 311, BA 117, MG 74, PR 58, UF não identificada 38, RS 37, SE 34
+- [Vagas no Brasil por estado](https://projetoindustrial.github.io/vagas/brasil/): maiores: SP 587, RJ 443, UF não identificada 191, MG 158, ES 148, BA 119, PR 101, RS 86
 - [Painel interativo](https://projetoindustrial.github.io/vagas/): versão com filtros, exige JavaScript
 
 ## Observações
