@@ -152,8 +152,6 @@ header { background: var(--color-brand-petroleum); color: var(--color-text-inver
 </head>
 <body>
 <header><h1>Vagas O&amp;G Brasil</h1><small id="sub"></small><a href="https://projetoindustrial.github.io/" style="margin-left:auto;color:inherit;font-size:12px;white-space:nowrap;text-decoration:none">Projeto Industrial ↗</a></header>
-<div id="defasado" hidden role="status" style="margin:0;padding:8px 14px;background:#fff3cd;color:#5b4300;font-size:13px;border-bottom:1px solid #e0c36a"></div>
-<script>(function(){try{var l=new Date("2026-10-14T12:00:00"),d=Math.floor((Date.now()-l)/864e5),b=document.getElementById("defasado");if(d>=14){b.textContent="Atenção: estas vagas foram lidas em 13 e 14/10/2026 ("+d+" dias atrás). Podem já ter sido preenchidas; confirme sempre na página oficial da empresa.";b.hidden=false}}catch(e){}})();</script>
 <main id="m"><h2>Painel de Vagas — Petroquímica e O&amp;G Brasil</h2><p>271 empresas monitoradas; 63 tinham vaga lida em 13 e 14/10/2026: 2.205 vagas no Brasil (o painel mostra só vagas do Brasil desde 28/11/2026). Esta é a versão interativa e exige JavaScript; o mesmo conteúdo está em páginas simples:</p><ul><li><a href="empresas/">Empresas por categoria</a></li><li><a href="brasil/">Vagas no Brasil por estado</a></li><li><a href="dados/vagas.csv">Todas as vagas em CSV</a> · <a href="dados/vagas.jsonl">JSON Lines</a> · <a href="llms.txt">llms.txt</a></li></ul></main>
 <nav id="nav"></nav>
 <script type="text/plain" id="app-code">
@@ -199,7 +197,7 @@ function vagasFiltradas(lista){
       if(F.fo&&!f[0].includes(+F.fo))return false;if(F.fe&&!f[1].includes(+F.fe))return false;
       if(F.no&&!f[2].includes(+F.no))return false;if(F.id&&!f[3].includes(+F.id))return false}
     if(F.polo&&!(POLO_E[v[1]]&&POLO_E[v[1]].has(F.polo)))return false;
-    if(q&&!(norm(v[2]+' '+v[3]+' '+(EMP[v[1]]||{}).n+' '+v[14]).includes(q)))return false;
+    if(q&&!(norm(v[2]+' '+v[3]+' '+(EMP[v[1]]||{}).n+' '+v[14]+' '+((EMP[v[1]]||{}).cat||'')+' '+((EMP[v[1]]||{}).setor||'')).includes(q)))return false;
     return true});
   if(F.ord==='ader')r.sort((a,b)=>(ader(b)??-1)-(ader(a)??-1)||(b._t||0)-(a._t||0)||(b[6]||'').localeCompare(a[6]||''));else if(F.ord==='pub')r.sort((a,b)=>(b[6]||'').localeCompare(a[6]||''));
   else if(F.ord==='emp')r.sort((a,b)=>((EMP[a[1]]||{}).n||'').localeCompare((EMP[b[1]]||{}).n||''));
@@ -229,12 +227,13 @@ function abrirFiltros(){
   cnt();sh.querySelectorAll('select').forEach(s=>s.onchange=()=>{F[s.id.slice(2)]=s.value;F.n=40;cnt()});
   sh.querySelector('#sx').onclick=fechar;sh.querySelector('#sv').onclick=fechar;sh.onclick=e=>{if(e.target===sh)fechar()};
   sh.querySelector('#sl').onclick=()=>{NSEL.forEach(k=>F[k]=FDEF[k]||'');F.n=40;abrirFiltros()}}
+function coletaRecente(){const m=String((D.meta||{}).leituras_de_vagas||'').match(/(\d\d)\/(\d\d)\/(\d{4})/);return !!m&&Date.now()-new Date(+m[3],+m[2]-1,+m[1])<=14*864e5}
 function cardVaga(v){
   const e=EMP[v[1]]||{n:'?'},id=v[0],f=v[16],ch=[];
   const dias=v[6]?Math.round((Date.now()-new Date(+v[6].slice(0,4),+v[6].slice(4,6)-1,+v[6].slice(6,8)))/864e5):null;
   const c=(t,k)=>ch.push('<span class="chip'+(k?' '+k:'')+'">'+esc(t)+'</span>');
   v[4]===2?c('Brasil','ok b'):v[4]===1?c('Local não informado','w b'):c('Fora do Brasil','w b');
-  v[17].forEach(t=>c(D.tipos[t]));if(v[12])c(v[12]);c(dias==null?'sem data':dias<=0?'hoje':dias+' d atrás');c(D.niv[v[10]]);
+  v[17].forEach(t=>c(D.tipos[t]));if(v[12])c(v[12]);if(coletaRecente())c(dias==null?'sem data':dias<=0?'hoje':dias+' d atrás');c(D.niv[v[10]]);
   if(f){f[0].forEach(i=>c(D.fac.for[i]));f[1].slice(0,3).forEach(i=>c(D.fac.fer[i]));f[2].slice(0,2).forEach(i=>c(D.fac.nor[i]));f[3].slice(0,1).forEach(i=>c(D.fac.idi[i]));if(f[4])c('exp. '+f[4]+'+ ano(s)')}
   if(v[21])c('Inscrições encerradas (segundo a página da vaga)','w b');
   if(v[22])c(v[22]);
@@ -242,7 +241,7 @@ function cardVaga(v){
   return '<div class="card"><div class="top"><h3 role="heading" aria-level="2">'+esc(v[2])+'</h3><button class="st" data-s="'+id+'" aria-label="Salvar">'+(SAL[id]?'★':'☆')+'</button></div><div class="sub">'+esc(e.n)+(v[3]?' · '+esc(v[3]):'')+'</div><div>'+ch.join('')+'</div>'+
   (!f&&v[15]?'<details class="dt"><summary>Detalhes da vaga</summary><div class="desc">'+esc(v[15])+'</div></details>':'')+
   '<div class="mini">'+(f?'<button class="lk" data-d="'+id+'">▸ Detalhes da vaga</button>':'')+'<button class="lk" data-c="'+id+'">'+(CAN[id]?'✓ Candidatei':'Candidatei')+'</button><button class="lk" data-e="'+v[1]+'">Empresa</button></div>'+
-  '<div class="row">'+(v[7]?'<a class="btn p" target="_blank" rel="noopener noreferrer" href="'+esc(v[7])+'">'+(v[8]===2?'Abrir vaga (link montado)':v[8]?'Abrir vaga':'Abrir portal')+'</a>':'')+'<button class="btn'+(REV[id]?' on':'')+'" data-r="'+id+'">'+(REV[id]?'✓ Conferido':'Marcar conferido')+'</button></div></div>'}
+  '<div class="row">'+(v[7]?'<a class="btn p" target="_blank" rel="noopener noreferrer" href="'+esc(v[7])+'">'+(v[8]?'Abrir vaga ↗':'Abrir portal ↗')+'</a>':'')+'<button class="btn'+(REV[id]?' on':'')+'" data-r="'+id+'">'+(REV[id]?'✓ Conferido':'Marcar conferido')+'</button></div></div>'}
 const QF=[['v7','1','Vencem em 7 dias'],['ds','1','Com descrição'],['br','3','Só Brasil confirmado']];
 function kpisVagas(){const ab=D.vag.filter(v=>v[4]>=1&&!VENC(v)),b7=ab.filter(v=>{const e=VEM(v);return e!=null&&e>=0&&e<=7}),em=new Set(ab.map(v=>v[1]));
   const k=(n,l)=>'<div class="kpi"><b>'+n.toLocaleString('pt-BR')+'</b><span>'+l+'</span></div>';
@@ -313,7 +312,7 @@ async function abrirVaga(id){
   const ch=f?[...f[0].map(i=>D.fac.for[i]),...f[1].map(i=>D.fac.fer[i]),...f[2].map(i=>D.fac.nor[i]),...f[3].map(i=>D.fac.idi[i])].map(x=>'<span class="chip">'+esc(x)+'</span>').join('')+(f[4]?'<span class="chip">Exp. mín. '+f[4]+' ano(s)</span>':''):'';
   bm.innerHTML='<div class="in"><div class="row"><button class="btn" id="fx">← Voltar</button></div><h2 style="font-size:20px">'+esc(v[2])+'</h2><div class="sub">'+esc(e.n)+(v[3]?' · '+esc(v[3]):'')+'</div>'+
   enc+cnd+'<div class="sub" style="margin:6px 0">Itens destacados abaixo foram extraídos por regras automáticas e podem errar: confira o texto da vaga.</div>'+ch+
-  '<div class="row">'+(v[7]?'<a class="btn p" target="_blank" rel="noopener noreferrer" href="'+esc(v[7])+'">'+(v[8]===2?'Abrir vaga (link montado)':v[8]?'Abrir vaga':'Abrir portal')+'</a>':'')+'</div><div id="ap"></div><div id="dt" class="sub">Carregando detalhe…</div></div>';
+  '<div class="row">'+(v[7]?'<a class="btn p" target="_blank" rel="noopener noreferrer" href="'+esc(v[7])+'">'+(v[8]?'Abrir vaga ↗':'Abrir portal ↗')+'</a>':'')+'</div><div id="ap"></div><div id="dt" class="sub">Carregando detalhe…</div></div>';
   document.body.appendChild(bm);bm.querySelector('#fx').onclick=()=>bm.remove();
   try{const T=(await carregaDet())[id];const el=bm.querySelector('#dt');carregaAp().then(A=>{const x=bm.querySelector('#ap');if(x)x.innerHTML=aprender(f,T,A)});
     el.className='';el.innerHTML=T?T.slice(0,6).map((s,i)=>s?'<h2>'+NOMES[i]+'</h2><div class="desc" style="white-space:pre-wrap">'+esc(s)+'</div>':'').join(''):'<div class="sub">Sem texto de detalhe para esta vaga.</div>'}
