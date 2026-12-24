@@ -4,7 +4,7 @@ Gerados a partir do mesmo banco do painel (https://projetoindustrial.github.io/v
 
 | Arquivo | Conteúdo |
 |---|---|
-| `vagas.csv` | 2250 vagas, uma por linha (UTF-8, vírgula). Em 24/12/2026: 179 com prazo de inscrição vencido, 1029 em aberto e 1042 sem prazo informado |
+| `vagas.csv` | 2250 vagas, uma por linha (UTF-8, vírgula). Em 24/12/2026: 181 com prazo de inscrição vencido, 1163 em aberto e 906 sem prazo informado |
 | `vagas.jsonl` | as mesmas vagas, um objeto JSON por linha, com requisitos estimados e o texto da vaga (descrição, responsabilidades, requisitos) quando lido |
 | `empresas.json` | 332 empresas com unidades, canais de candidatura e contagem de vagas |
 
