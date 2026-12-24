@@ -3213,24 +3213,6 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
-   ],
-   [
-    "C451",
-    "Portal de vagas",
-    "https://www.baerlocher.com/company/career/jobs/online-application/",
-    1,
-    1,
-    "Validado (200 + nome)",
-    "Cadastro no portal de vagas"
-   ],
-   [
-    "C452",
-    "Página de carreiras",
-    "https://www.baerlocher.com/career/",
-    0,
-    2,
-    "Validado (auditoria 13/10/2026)",
-    "Página de carreiras da empresa"
    ]
   ],
   "n_vagas": 0
@@ -6935,7 +6917,7 @@
    [
     "C642",
     "ATS – Pandapé",
-    "https://milplan-engenhariaconstrucoesemontagens.pandape.infojobs.com.br/",
+    "https://milplan-engenharia.pandape.infojobs.com.br/",
     0,
     1,
     "Validado (200 + nome)",
