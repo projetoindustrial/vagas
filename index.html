@@ -405,5 +405,15 @@ if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.
   fetch('dados-vagas.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(d){window.__DADOS_VAGAS=d;var s=document.createElement('script');s.text=document.getElementById('app-code').textContent;document.body.appendChild(s)}).catch(erro);
 })();
 </script>
+<script id="email-protegido">
+(function(){var R=/⟦e:([A-Za-z0-9+\/=]+)⟧/,FORM='https://docs.google.com/forms/d/e/1FAIpQLSfci4dAM8Vs1s7pJ-fkXPms-cF_tmWi26Vh7vbsp4hTykjirQ/viewform';
+function botao(t){var s=document.createElement('span'),b=document.createElement('button');b.type='button';b.className='lk';b.textContent='Mostrar e-mail';
+b.addEventListener('click',function(ev){ev.stopPropagation();var e=atob(t).split('').reverse().join(''),a=document.createElement('a'),p=document.createElement('a');
+a.href='mailto:'+e;a.textContent=e;p.href=FORM;p.target='_blank';p.rel='noopener noreferrer';p.textContent='pedir remoção';p.style.fontSize='12px';s.textContent='';s.append(a,' · ',p)});s.append(b);return s}
+function varre(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),l=[],n;while(n=w.nextNode())if(R.test(n.data)&&!/^(SCRIPT|STYLE)$/.test(n.parentNode.tagName))l.push(n);
+l.forEach(function(n){var m;while(n&&(m=R.exec(n.data))){var r=n.splitText(m.index);n=r.splitText(m[0].length);r.replaceWith(botao(m[1]))}});
+document.querySelectorAll('a[href^="⟦e:"]').forEach(function(a){var m=R.exec(a.getAttribute('href'));if(m)a.replaceWith(botao(m[1]))})}
+new MutationObserver(varre).observe(document.body,{childList:true,subtree:true});varre()})();
+</script>
 </body>
 </html>
