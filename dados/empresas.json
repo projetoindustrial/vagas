@@ -12698,9 +12698,18 @@
     null,
     "Não validado (e-mail da planilha de contatos)",
     "Enviar currículo por e-mail"
+   ],
+   [
+    "C702",
+    "ATS – Pandapé",
+    "https://applusqualitec.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 6
  },
  {
   "id": 333,
@@ -12725,8 +12734,18 @@
     "A definir"
    ]
   ],
-  "canais": [],
-  "n_vagas": 2
+  "canais": [
+   [
+    "C703",
+    "ATS – Pandapé",
+    "https://bureauveritasbrasil.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 22
  },
  {
   "id": 334,
@@ -13847,11 +13866,21 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
-  "slug": null,
-  "pagina": null,
+  "slug": "363-friboi-jbs",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/363-friboi-jbs.html",
   "unidades": [],
-  "canais": [],
-  "n_vagas": 0
+  "canais": [
+   [
+    "C704",
+    "ATS – Gupy",
+    "https://grupojbs.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 166
  },
  {
   "id": 364,
@@ -13964,8 +13993,18 @@
   "slug": "369-kaefer",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/369-kaefer.html",
   "unidades": [],
-  "canais": [],
-  "n_vagas": 9
+  "canais": [
+   [
+    "C701",
+    "ATS – Gupy",
+    "https://kaeferbrasil.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 17
  },
  {
   "id": 370,
@@ -14629,8 +14668,18 @@
   "slug": "404-ambev",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/404-ambev.html",
   "unidades": [],
-  "canais": [],
-  "n_vagas": 2
+  "canais": [
+   [
+    "C705",
+    "ATS – Gupy",
+    "https://ambev.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 51
  },
  {
   "id": 405,
@@ -14764,7 +14813,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 128
+  "n_vagas": 21
  },
  {
   "id": 411,
@@ -14953,8 +15002,8 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
-  "slug": null,
-  "pagina": null,
+  "slug": "417-engeman",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/417-engeman.html",
   "unidades": [],
   "canais": [
    [
@@ -14967,7 +15016,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 204
  },
  {
   "id": 418,
