@@ -121,9 +121,18 @@
     1,
     "Validado (200 + nome)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C594",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 2
+  "n_vagas": 3
  },
  {
   "id": 4,
@@ -280,9 +289,18 @@
     null,
     "Não validado",
     "Ver observação"
+   ],
+   [
+    "C574",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 20
+  "n_vagas": 23
  },
  {
   "id": 6,
@@ -350,7 +368,7 @@
     "https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/CX_1/jobs",
     1,
     1,
-    "Validado (200 + nome)",
+    "Duplicado (le o mesmo conteudo que C376; status anterior: Validado (200 + nome))",
     "Cadastro no portal de vagas"
    ],
    [
@@ -359,7 +377,7 @@
     "https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/CX_1/jobs",
     0,
     1,
-    "Validado (200 + nome)",
+    "Duplicado (le o mesmo conteudo que C376; status anterior: Validado (200 + nome))",
     "Cadastro no portal de vagas"
    ],
    [
@@ -377,11 +395,11 @@
     "https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/CX_1/jobs",
     0,
     1,
-    "Validado (200 + nome)",
+    "Duplicado (le o mesmo conteudo que C376; status anterior: Validado (200 + nome))",
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 62
+  "n_vagas": 55
  },
  {
   "id": 7,
@@ -423,7 +441,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 30
+  "n_vagas": 25
  },
  {
   "id": 8,
@@ -459,7 +477,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 3
+  "n_vagas": 2
  },
  {
   "id": 9,
@@ -555,7 +573,7 @@
     "Site da empresa: procure Trabalhe conosco"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 2
  },
  {
   "id": 11,
@@ -643,9 +661,18 @@
     2,
     "Validado (conferido no navegador pelo usuário)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C670",
+    "ATS – Workday",
+    "https://dow.wd1.myworkdayjobs.com/ExternalCareers",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 4
  },
  {
   "id": 12,
@@ -727,9 +754,18 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C684",
+    "ATS – Workday",
+    "https://evonik.wd3.myworkdayjobs.com/External_Careers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 11/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 29
  },
  {
   "id": 13,
@@ -765,7 +801,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 9
+  "n_vagas": 6
  },
  {
   "id": 14,
@@ -834,7 +870,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 140
+  "n_vagas": 5
  },
  {
   "id": 15,
@@ -886,6 +922,24 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C577",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ],
+   [
+    "C688",
+    "ATS – TOTVS",
+    "https://atracaodetalentos.totvs.app/bravantevagas",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 11/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
   "n_vagas": 0
@@ -984,7 +1038,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 2
  },
  {
   "id": 18,
@@ -1029,7 +1083,7 @@
     "Busca em site de terceiros"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 4
  },
  {
   "id": 19,
@@ -1152,7 +1206,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 20
+  "n_vagas": 111
  },
  {
   "id": 21,
@@ -1192,9 +1246,27 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C595",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ],
+   [
+    "C665",
+    "ATS – Gupy",
+    "https://modec-br.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 8
  },
  {
   "id": 22,
@@ -1320,9 +1392,18 @@
     2,
     "Validado (auditoria 13/10/2026)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C564",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 58
+  "n_vagas": 62
  },
  {
   "id": 24,
@@ -1394,7 +1475,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 63
  },
  {
   "id": 25,
@@ -1436,7 +1517,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 47
+  "n_vagas": 40
  },
  {
   "id": 26,
@@ -1472,7 +1553,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 14
+  "n_vagas": 10
  },
  {
   "id": 27,
@@ -1554,8 +1635,18 @@
   "slug": "29-oxiteno-indovinya-indorama",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/29-oxiteno-indovinya-indorama.html",
   "unidades": [],
-  "canais": [],
-  "n_vagas": 0
+  "canais": [
+   [
+    "C679",
+    "ATS – Workday",
+    "https://ivlglobaliod.wd1.myworkdayjobs.com/en-US/indovinya",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 12
  },
  {
   "id": 30,
@@ -1591,7 +1682,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 20
+  "n_vagas": 43
  },
  {
   "id": 31,
@@ -1633,7 +1724,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 10
+  "n_vagas": 7
  },
  {
   "id": 32,
@@ -1685,9 +1776,18 @@
     1,
     "Validado (200 + nome)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C672",
+    "Portal de carreiras (SuccessFactors)",
+    "https://career2.successfactors.eu/careers?company=solvaysa",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 10
  },
  {
   "id": 33,
@@ -1730,6 +1830,15 @@
     null,
     "Não validado",
     "Busca em site de terceiros"
+   ],
+   [
+    "C590",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 1
@@ -1778,6 +1887,15 @@
     1,
     "Validado (200 + nome)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C591",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -1814,9 +1932,18 @@
     1,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C676",
+    "Portal de vagas",
+    "https://careers.sbmoffshore.com/",
+    1,
+    1,
+    "Duplicado (le o mesmo conteudo que C048; status anterior: Validado (verificação no celular 09/12/2026))",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 4
  },
  {
   "id": 36,
@@ -1868,9 +1995,27 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C575",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ],
+   [
+    "C685",
+    "ATS – Workday",
+    "https://seatrium.wd3.myworkdayjobs.com/SeatriumCareers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 11/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 68
  },
  {
   "id": 37,
@@ -1964,9 +2109,18 @@
     1,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C675",
+    "Portal de vagas",
+    "https://careers.subsea7.com/",
+    1,
+    1,
+    "Duplicado (le o mesmo conteudo que C051; status anterior: Validado (verificação no celular 09/12/2026))",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 10
  },
  {
   "id": 39,
@@ -2002,7 +2156,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 48
+  "n_vagas": 65
  },
  {
   "id": 40,
@@ -2047,7 +2201,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 2
  },
  {
   "id": 41,
@@ -2234,9 +2388,18 @@
     1,
     "Validado (200 + nome)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C671",
+    "ATS – Workday",
+    "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 9
  },
  {
   "id": 44,
@@ -2296,7 +2459,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 15
+  "n_vagas": 16
  },
  {
   "id": 45,
@@ -2383,7 +2546,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 30
+  "n_vagas": 43
  },
  {
   "id": 46,
@@ -2741,9 +2904,18 @@
     1,
     "Validado (conferido no navegador pelo usuário)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C692",
+    "Portal de vagas",
+    "https://jobs.arkema.com/go/All-Jobs-with-Arkema-in-the-Americas/371138/",
+    1,
+    1,
+    "Duplicado (le o mesmo conteudo que C394; status anterior: Validado (verificação no GitHub Actions 11/12/2026))",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 6
  },
  {
   "id": 51,
@@ -2905,7 +3077,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 65
+  "n_vagas": 1
  },
  {
   "id": 54,
@@ -2956,7 +3128,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 72
+  "n_vagas": 0
  },
  {
   "id": 55,
@@ -3256,7 +3428,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 22
+  "n_vagas": 12
  },
  {
   "id": 61,
@@ -3332,9 +3504,18 @@
     2,
     "Validado (auditoria 13/10/2026)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C694",
+    "Portal de vagas (sitemap)",
+    "https://jobs.bayer.com/",
+    1,
+    1,
+    "Validado (sitemap + JSON-LD verificado 11/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 10
  },
  {
   "id": 62,
@@ -3571,7 +3752,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 14
+  "n_vagas": 34
  },
  {
   "id": 67,
@@ -3880,7 +4061,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 49
+  "n_vagas": 35
  },
  {
   "id": 74,
@@ -3916,7 +4097,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 91
+  "n_vagas": 7
  },
  {
   "id": 75,
@@ -4172,7 +4353,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 11
+  "n_vagas": 9
  },
  {
   "id": 81,
@@ -4323,6 +4504,15 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
+   ],
+   [
+    "C507",
+    "E-mail RH + Portal grupo",
+    null,
+    1,
+    2,
+    "Validado (e-mail + portal grupo)",
+    "Enviar currículo por e-mail"
    ],
    [
     "C508",
@@ -4733,6 +4923,15 @@
     "Busca em site de terceiros"
    ],
    [
+    "C441",
+    "E-mail de recrutamento",
+    null,
+    1,
+    2,
+    "Validado (auditoria 13/10/2026)",
+    "Enviar currículo por e-mail"
+   ],
+   [
     "C442",
     "Site institucional / carreiras",
     "https://www.cooperliquidos.com.br/",
@@ -4931,7 +5130,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 189
+  "n_vagas": 5
  },
  {
   "id": 96,
@@ -4991,7 +5190,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 6
+  "n_vagas": 3
  },
  {
   "id": 97,
@@ -5175,6 +5374,15 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C674",
+    "Portal de carreiras (SuccessFactors)",
+    "https://career4.successfactors.com/career?company=eastmanprd",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
   "n_vagas": 0
@@ -6056,7 +6264,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 139
+  "n_vagas": 1
  },
  {
   "id": 125,
@@ -6161,7 +6369,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 151
+  "n_vagas": 4
  },
  {
   "id": 127,
@@ -6227,7 +6435,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 26
+  "n_vagas": 27
  },
  {
   "id": 128,
@@ -6437,7 +6645,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 49
+  "n_vagas": 11
  },
  {
   "id": 131,
@@ -6854,7 +7062,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 8
+  "n_vagas": 9
  },
  {
   "id": 139,
@@ -7080,6 +7288,15 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
+   ],
+   [
+    "C503",
+    "E-mail RH",
+    null,
+    1,
+    2,
+    "Validado (e-mail)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -7257,6 +7474,15 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C682",
+    "ATS – Vagas.com",
+    "https://site.vagas.com.br/unigel",
+    0,
+    1,
+    "Validado (sondagem de carreiras 10/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
   "n_vagas": 0
@@ -7548,9 +7774,18 @@
     1,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C693",
+    "Portal de vagas",
+    "https://jobs-sf.amcor.com/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 11/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 26
  },
  {
   "id": 155,
@@ -7649,7 +7884,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 1
  },
  {
   "id": 159,
@@ -7698,9 +7933,18 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C689",
+    "ATS – Gupy",
+    "https://alplacarreiras.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 11/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 12
  },
  {
   "id": 161,
@@ -7743,9 +7987,18 @@
     2,
     "Validado (auditoria 13/10/2026)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C683",
+    "ATS – Pandapé",
+    "https://envases.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (sondagem de carreiras 10/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 22
  },
  {
   "id": 162,
@@ -7788,6 +8041,24 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
+   ],
+   [
+    "C511",
+    "E-mail RH",
+    null,
+    1,
+    2,
+    "Validado (e-mail)",
+    "Enviar currículo por e-mail"
+   ],
+   [
+    "C600",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -8168,7 +8439,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 41
+  "n_vagas": 30
  },
  {
   "id": 171,
@@ -8238,6 +8509,15 @@
     2,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C604",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -8283,6 +8563,15 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
+   ],
+   [
+    "C490",
+    "E-mail de recrutamento",
+    null,
+    1,
+    2,
+    "Validado (auditoria 13/10/2026)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -8339,7 +8628,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 17
+  "n_vagas": 26
  },
  {
   "id": 175,
@@ -8402,7 +8691,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 25
+  "n_vagas": 63
  },
  {
   "id": 176,
@@ -8456,7 +8745,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 28
+  "n_vagas": 14
  },
  {
   "id": 178,
@@ -8519,7 +8808,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 48
+  "n_vagas": 66
  },
  {
   "id": 179,
@@ -8582,7 +8871,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 67
+  "n_vagas": 73
  },
  {
   "id": 180,
@@ -8654,7 +8943,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 114
+  "n_vagas": 117
  },
  {
   "id": 182,
@@ -8789,7 +9078,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 60
+  "n_vagas": 106
  },
  {
   "id": 190,
@@ -9041,7 +9330,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 14
+  "n_vagas": 18
  },
  {
   "id": 199,
@@ -9094,6 +9383,15 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
+   ],
+   [
+    "C510",
+    "E-mail RH",
+    null,
+    1,
+    2,
+    "Validado (e-mail)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -9304,6 +9602,15 @@
     2,
     "Validado (conferido no navegador pelo usuário)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C572",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -9340,9 +9647,18 @@
     1,
     "Validado (conferido no navegador pelo usuário)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C687",
+    "ATS – Oracle",
+    "https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 11/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 13
  },
  {
   "id": 218,
@@ -9384,7 +9700,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 1
  },
  {
   "id": 219,
@@ -9477,7 +9793,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 425
+  "n_vagas": 1
  },
  {
   "id": 221,
@@ -9528,7 +9844,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 117
+  "n_vagas": 0
  },
  {
   "id": 222,
@@ -9573,7 +9889,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 718
+  "n_vagas": 20
  },
  {
   "id": 223,
@@ -9618,7 +9934,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 31
+  "n_vagas": 0
  },
  {
   "id": 224,
@@ -9690,7 +10006,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 32
+  "n_vagas": 1
  },
  {
   "id": 225,
@@ -9735,7 +10051,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 59
+  "n_vagas": 3
  },
  {
   "id": 226,
@@ -9771,6 +10087,15 @@
     "Página de carreiras da empresa"
    ],
    [
+    "C593",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ],
+   [
     "C648",
     "ATS – Oracle",
     "https://fa-eykz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
@@ -9778,9 +10103,18 @@
     1,
     "Validado (200 + nome)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C678",
+    "ATS – Oracle",
+    "https://fa-eykz-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+    1,
+    1,
+    "Duplicado (le o mesmo conteudo que C648; status anterior: Validado (verificação no celular 09/12/2026))",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 15
+  "n_vagas": 0
  },
  {
   "id": 227,
@@ -9825,7 +10159,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 23
+  "n_vagas": 0
  },
  {
   "id": 228,
@@ -10059,7 +10393,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 16
+  "n_vagas": 10
  },
  {
   "id": 233,
@@ -10135,9 +10469,18 @@
     1,
     "Validado (200 + nome)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C602",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 55
+  "n_vagas": 33
  },
  {
   "id": 235,
@@ -10171,9 +10514,18 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C686",
+    "ATS – Gupy",
+    "https://or.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 11/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 14
  },
  {
   "id": 236,
@@ -10207,6 +10559,15 @@
     2,
     "Validado (200 + nome)",
     "Busca em site de terceiros"
+   ],
+   [
+    "C603",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -10279,6 +10640,15 @@
     3,
     "Validado (200 + nome)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C504",
+    "E-mail RH",
+    null,
+    1,
+    2,
+    "Validado (e-mail)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -10330,6 +10700,15 @@
     1,
     "Validado (ATS)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C606",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -10539,7 +10918,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 103
+  "n_vagas": 24
  },
  {
   "id": 253,
@@ -10581,7 +10960,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 8
+  "n_vagas": 10
  },
  {
   "id": 266,
@@ -10828,9 +11207,18 @@
     1,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C695",
+    "Portal de vagas (sitemap)",
+    "https://career.lanxess.com/sitemap.xml",
+    1,
+    1,
+    "Validado (sitemap + JSON-LD verificado 11/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 18
  },
  {
   "id": 290,
@@ -10866,7 +11254,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 12
+  "n_vagas": 5
  },
  {
   "id": 299,
@@ -10917,7 +11305,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 1000
+  "n_vagas": 9
  },
  {
   "id": 300,
@@ -10972,6 +11360,15 @@
     1,
     "Validado (site oficial)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C597",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11028,7 +11425,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 52
+  "n_vagas": 42
  },
  {
   "id": 303,
@@ -11136,7 +11533,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 11
+  "n_vagas": 2
  },
  {
   "id": 305,
@@ -11193,6 +11590,15 @@
     1,
     1,
     "Validado (200 + nome)",
+    "Cadastro no portal de vagas"
+   ],
+   [
+    "C690",
+    "ATS – TOTVS",
+    "https://atracaodetalentos.totvs.app/talentosgrupoep/extended",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 11/12/2026)",
     "Cadastro no portal de vagas"
    ]
   ],
@@ -11281,9 +11687,18 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C691",
+    "Portal de vagas",
+    "https://recruitment.tenaris.com/go/Professional-technical-opportunities/8969600",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 11/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 1
  },
  {
   "id": 308,
@@ -11350,7 +11765,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C563",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -11385,6 +11810,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C570",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11412,7 +11846,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C571",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -11449,6 +11893,15 @@
     "Site da empresa: procure Trabalhe conosco"
    ],
    [
+    "C573",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ],
+   [
     "C621",
     "ATS – Gupy",
     "https://baruoffshore.gupy.io/",
@@ -11458,7 +11911,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 11
  },
  {
   "id": 313,
@@ -11518,6 +11971,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C578",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11554,6 +12016,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C579",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11581,7 +12052,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C596",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -11607,7 +12088,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C598",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -11695,7 +12186,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C599",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -11730,6 +12231,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C584",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11766,6 +12276,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C582",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11873,6 +12392,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C586",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11909,6 +12437,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C567",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11945,6 +12482,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C568",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -11981,6 +12527,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C592",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12017,6 +12572,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C566",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12044,7 +12608,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C581",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -12079,6 +12653,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C589",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12106,7 +12689,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C569",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -12133,7 +12726,7 @@
    ]
   ],
   "canais": [],
-  "n_vagas": 0
+  "n_vagas": 2
  },
  {
   "id": 334,
@@ -12229,7 +12822,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 115
+  "n_vagas": 13
  },
  {
   "id": 336,
@@ -12299,6 +12892,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C585",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12335,6 +12937,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C588",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12362,7 +12973,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C580",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -12388,7 +13009,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C576",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -12423,6 +13054,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C583",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -12450,7 +13090,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C605",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -12476,7 +13126,17 @@
     "A definir"
    ]
   ],
-  "canais": [],
+  "canais": [
+   [
+    "C601",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -12511,9 +13171,18 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C562",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 5
  },
  {
   "id": 345,
@@ -12547,9 +13216,18 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C565",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 3
  },
  {
   "id": 346,
@@ -12583,6 +13261,15 @@
     3,
     "Validado (conferido no navegador pelo usuário)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C587",
+    "E-mail de recrutamento",
+    null,
+    0,
+    null,
+    "Não validado (e-mail da planilha de contatos)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -13046,7 +13733,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 19
+  "n_vagas": 20
  },
  {
   "id": 359,
@@ -13089,5 +13776,1168 @@
    ]
   ],
   "n_vagas": 0
+ },
+ {
+  "id": 360,
+  "n": "Techocean",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 6
+ },
+ {
+  "id": 361,
+  "n": "MDE",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 4
+ },
+ {
+  "id": 362,
+  "n": "Maersk",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 1
+ },
+ {
+  "id": 363,
+  "n": "Friboi/JBS",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 0
+ },
+ {
+  "id": 364,
+  "n": "Lojas Renner",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 0
+ },
+ {
+  "id": 365,
+  "n": "Ideal Work",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 1
+ },
+ {
+  "id": 366,
+  "n": "Loquen",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 367,
+  "n": "Priner",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 4
+ },
+ {
+  "id": 368,
+  "n": "ZARPA",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 4
+ },
+ {
+  "id": 369,
+  "n": "KAEFER",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 9
+ },
+ {
+  "id": 370,
+  "n": "Tranship",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 371,
+  "n": "Consórcio HC4 (Heftos / Colares Linhares)",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 1
+ },
+ {
+  "id": 372,
+  "n": "Consórcio HC2 (Heftos)",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 1
+ },
+ {
+  "id": 373,
+  "n": "Vix Logística",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 0
+ },
+ {
+  "id": 374,
+  "n": "BSM",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 6
+ },
+ {
+  "id": 375,
+  "n": "Atlantic Ocean",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 1
+ },
+ {
+  "id": 376,
+  "n": "West Group",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 377,
+  "n": "Viana Offshore",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 378,
+  "n": "R2 Telecom",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 1
+ },
+ {
+  "id": 379,
+  "n": "Solutic",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 380,
+  "n": "NALTIC",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 381,
+  "n": "GranServices",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 7
+ },
+ {
+  "id": 382,
+  "n": "Hirsa",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 383,
+  "n": "Grupo Neffa",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 4
+ },
+ {
+  "id": 384,
+  "n": "Accerth",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 385,
+  "n": "CSN Mineração",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 4
+ },
+ {
+  "id": 386,
+  "n": "Instituto Paraná",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 1
+ },
+ {
+  "id": 387,
+  "n": "Free Flow",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 0
+ },
+ {
+  "id": 388,
+  "n": "Csov",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 0
+ },
+ {
+  "id": 389,
+  "n": "Hornbeck Offshore",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 0
+ },
+ {
+  "id": 390,
+  "n": "Forship",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 8
+ },
+ {
+  "id": 391,
+  "n": "Gp Service Offshore",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 392,
+  "n": "Hypneumat",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 393,
+  "n": "Ib-Ndt Engenharia",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 5
+ },
+ {
+  "id": 394,
+  "n": "V.Group",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 395,
+  "n": "AG3 Solutions",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 396,
+  "n": "Grupo Bk",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 3
+ },
+ {
+  "id": 397,
+  "n": "Texcal",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 1
+ },
+ {
+  "id": 398,
+  "n": "GRSA",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 399,
+  "n": "Shell Life",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 400,
+  "n": "Fireng",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 401,
+  "n": "Conmec Industrial",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 3
+ },
+ {
+  "id": 402,
+  "n": "Grupo Fast",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 403,
+  "n": "Nordeste Emergências",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 404,
+  "n": "Ambev",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 2
+ },
+ {
+  "id": 405,
+  "n": "Open Sea Catering",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 5
+ },
+ {
+  "id": 406,
+  "n": "MSE Log",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 6
+ },
+ {
+  "id": 407,
+  "n": "Breeze Services",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 0
+ },
+ {
+  "id": 408,
+  "n": "Estel Engenharia",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
+  "n_vagas": 0
+ },
+ {
+  "id": 409,
+  "n": "VLI Logística",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C666",
+    "ATS – Gupy",
+    "https://vli-vagas-externas.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 48
+ },
+ {
+  "id": 410,
+  "n": "JSL",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C667",
+    "ATS – Gupy",
+    "https://jsl.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 138
+ },
+ {
+  "id": 411,
+  "n": "Tegma",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C668",
+    "ATS – Gupy",
+    "https://tegma.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 17
+ },
+ {
+  "id": 412,
+  "n": "Log-In Logística",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C669",
+    "ATS – Gupy",
+    "https://loginlogistica.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 18
+ },
+ {
+  "id": 413,
+  "n": "Lubrizol",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C673",
+    "Portal de carreiras (SuccessFactors)",
+    "https://career4.successfactors.com/career?company=Lubrizolprod",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 414,
+  "n": "Syngenta",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C677",
+    "ATS – SmartRecruiters",
+    "https://jobs.smartrecruiters.com/Syngenta",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 415,
+  "n": "Rumo Logística",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C680",
+    "ATS – Gupy",
+    "https://rumolog.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 44
+ },
+ {
+  "id": 416,
+  "n": "Hidrovias do Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C681",
+    "ATS – Gupy",
+    "https://hidrovias.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no celular 09/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 11
  }
 ]
