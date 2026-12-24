@@ -132,7 +132,7 @@
     "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 3
+  "n_vagas": 2
  },
  {
   "id": 4,
@@ -399,7 +399,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 55
+  "n_vagas": 50
  },
  {
   "id": 7,
@@ -441,7 +441,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 25
+  "n_vagas": 27
  },
  {
   "id": 8,
@@ -765,7 +765,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 29
+  "n_vagas": 31
  },
  {
   "id": 13,
@@ -1206,7 +1206,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 111
+  "n_vagas": 122
  },
  {
   "id": 21,
@@ -1266,7 +1266,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 8
+  "n_vagas": 7
  },
  {
   "id": 22,
@@ -1787,7 +1787,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 10
+  "n_vagas": 9
  },
  {
   "id": 33,
@@ -1943,7 +1943,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 4
+  "n_vagas": 5
  },
  {
   "id": 36,
@@ -2015,7 +2015,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 68
+  "n_vagas": 67
  },
  {
   "id": 37,
@@ -2120,7 +2120,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 10
+  "n_vagas": 11
  },
  {
   "id": 39,
@@ -2399,7 +2399,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 9
+  "n_vagas": 10
  },
  {
   "id": 44,
@@ -2915,7 +2915,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 6
+  "n_vagas": 5
  },
  {
   "id": 51,
@@ -3515,7 +3515,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 10
+  "n_vagas": 13
  },
  {
   "id": 62,
@@ -3752,7 +3752,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 34
+  "n_vagas": 33
  },
  {
   "id": 67,
@@ -6435,7 +6435,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 27
+  "n_vagas": 29
  },
  {
   "id": 128,
@@ -7183,9 +7183,18 @@
     2,
     "Validado (auditoria 13/10/2026)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C697",
+    "ATS – Pandapé",
+    "https://paranapanema.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 2
  },
  {
   "id": 141,
@@ -7785,7 +7794,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 26
+  "n_vagas": 27
  },
  {
   "id": 155,
@@ -7944,7 +7953,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 12
+  "n_vagas": 9
  },
  {
   "id": 161,
@@ -7998,7 +8007,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 22
+  "n_vagas": 23
  },
  {
   "id": 162,
@@ -8628,7 +8637,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 26
+  "n_vagas": 28
  },
  {
   "id": 175,
@@ -8691,7 +8700,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 63
+  "n_vagas": 66
  },
  {
   "id": 176,
@@ -8745,7 +8754,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 14
+  "n_vagas": 18
  },
  {
   "id": 178,
@@ -8808,7 +8817,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 66
+  "n_vagas": 58
  },
  {
   "id": 179,
@@ -8943,7 +8952,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 117
+  "n_vagas": 107
  },
  {
   "id": 182,
@@ -9078,7 +9087,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 106
+  "n_vagas": 107
  },
  {
   "id": 190,
@@ -9330,7 +9339,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 18
+  "n_vagas": 16
  },
  {
   "id": 199,
@@ -9611,9 +9620,18 @@
     null,
     "Não validado (e-mail da planilha de contatos)",
     "Enviar currículo por e-mail"
+   ],
+   [
+    "C696",
+    "ATS – Workday",
+    "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 10
  },
  {
   "id": 217,
@@ -9889,7 +9907,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 20
+  "n_vagas": 21
  },
  {
   "id": 223,
@@ -10006,7 +10024,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 1
+  "n_vagas": 2
  },
  {
   "id": 225,
@@ -10480,7 +10498,7 @@
     "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 33
+  "n_vagas": 35
  },
  {
   "id": 235,
@@ -10865,9 +10883,18 @@
     2,
     "Validado (200 + nome)",
     "Página de carreiras da empresa"
+   ],
+   [
+    "C698",
+    "ATS – SuccessFactors",
+    "https://jobs.yara.com/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 17
  },
  {
   "id": 247,
@@ -10918,7 +10945,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 24
+  "n_vagas": 18
  },
  {
   "id": 253,
@@ -11425,7 +11452,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 42
+  "n_vagas": 45
  },
  {
   "id": 303,
@@ -11602,7 +11629,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 18
+  "n_vagas": 24
  },
  {
   "id": 306,
@@ -11911,7 +11938,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 11
+  "n_vagas": 8
  },
  {
   "id": 313,
@@ -13733,7 +13760,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 20
+  "n_vagas": 24
  },
  {
   "id": 359,
@@ -14735,7 +14762,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 48
+  "n_vagas": 49
  },
  {
   "id": 410,
@@ -14764,7 +14791,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 138
+  "n_vagas": 128
  },
  {
   "id": 411,
@@ -14793,7 +14820,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 17
+  "n_vagas": 15
  },
  {
   "id": 412,
@@ -14909,7 +14936,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 44
+  "n_vagas": 58
  },
  {
   "id": 416,
@@ -14938,6 +14965,6 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 11
+  "n_vagas": 15
  }
 ]
