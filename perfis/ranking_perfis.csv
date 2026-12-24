@@ -1,46 +1,46 @@
 ﻿perfil,vagas_validas,empresas,fontes,forca,ultimos_90d,de_91_a_180d,offshore,maior_empresa_pct,data_presumida,escopo
-Supervisor / Coordenador de operações e manutenção,184,48,4,forte,183,1,70,9,32,genérico (balde)
-Mecânico / Técnico mecânico de manutenção,132,35,4,forte,130,2,37,19,20,industrial específico
-Aprendiz / Estágio,121,36,2,forte,106,15,21,13,18,corporativo
-Administrativo / Financeiro / RH / Jurídico,113,30,4,forte,112,1,29,11,21,corporativo
-"Engenheiro (elétrico, mecânico, produção, outros)",96,28,3,forte,91,5,34,12,5,genérico (balde)
-Analista / Especialista corporativo (outros),95,34,4,forte,91,4,7,12,20,corporativo
-Técnico de segurança do trabalho,79,26,4,forte,78,1,29,5,13,industrial específico
-Marítimo / Offshore (outros),78,22,4,forte,78,0,76,6,8,genérico (balde)
-Motorista,55,9,3,forte,55,0,5,36,5,industrial específico
-Soldador,55,17,4,forte,54,1,26,13,4,industrial específico
-Montador / Andaimeiro / Acesso por corda,53,13,4,forte,53,0,33,9,2,industrial específico
-Operador (outros),53,17,2,forte,53,0,0,26,11,genérico (balde)
-Comprador / Suprimentos,50,18,2,forte,49,1,19,30,5,industrial específico
-Caldeireiro / Serralheiro,47,16,3,forte,47,0,24,11,3,industrial específico
-Operador de guindaste / Munck / Ajudante de carga,47,19,4,forte,47,0,16,15,4,industrial específico
-Operador de produção / processo,47,17,4,forte,47,0,5,17,7,industrial específico
-Logística (outros),46,13,3,forte,43,3,13,26,8,genérico (balde)
-Marinheiro / Oficial de náutica / Comandante,45,16,4,forte,45,0,29,7,6,industrial específico
-Técnico (outros),44,13,4,forte,43,1,1,48,3,genérico (balde)
-Eletricista,44,20,4,forte,42,2,9,20,11,industrial específico
-Comercial / Vendas,42,13,2,forte,40,2,12,24,4,corporativo
-Analista/Especialista SMS-HSE,40,12,3,forte,40,0,22,20,3,industrial específico
-Instrumentista / Técnico de automação,38,15,4,forte,38,0,20,16,3,industrial específico
-Planejador / PCM de manutenção,38,15,4,forte,38,0,11,13,4,industrial específico
-Auxiliar / Ajudante geral,30,11,2,forte,29,1,0,40,9,genérico (balde)
-Almoxarife / Auxiliar de estoque,29,15,4,forte,29,0,7,14,6,industrial específico
-"Inspetor (qualidade, soldagem, equipamentos)",27,8,3,forte,26,1,11,26,1,industrial específico
-Mergulhador,27,2,2,fraco,27,0,26,93,0,industrial específico
-Hotelaria e saúde embarcada,26,8,3,forte,26,0,17,8,2,industrial específico
-Pintor industrial / Jateador,24,9,4,médio,24,0,8,8,1,industrial específico
-TI / Dados,24,15,3,médio,24,0,5,8,3,corporativo
-Brigada / Resposta a emergência,22,4,2,fraco,22,0,19,55,12,industrial específico
-Encanador / Tubulação,17,3,3,fraco,17,0,3,76,13,industrial específico
-Projetista / Desenhista,16,4,2,médio,16,0,3,19,2,industrial específico
-Analista de qualidade,16,7,2,médio,16,0,2,12,1,industrial específico
-Analista de laboratório / Químico,14,9,3,médio,14,0,1,21,1,industrial específico
-Engenheiro de processos,9,2,2,fraco,9,0,2,56,0,industrial específico
-Pedreiro / Armador / Carpinteiro,8,4,3,fraco,7,1,3,25,0,industrial específico
+Supervisor / Coordenador de operações e manutenção,238,66,4,forte,232,6,70,7,44,genérico (balde)
+Analista / Especialista corporativo (outros),183,55,4,forte,176,7,7,7,36,corporativo
+Aprendiz / Estágio,180,50,2,forte,164,16,21,8,34,corporativo
+Mecânico / Técnico mecânico de manutenção,153,40,4,forte,151,2,33,12,39,industrial específico
+Administrativo / Financeiro / RH / Jurídico,149,48,4,forte,143,6,29,8,27,corporativo
+"Engenheiro (elétrico, mecânico, produção, outros)",107,34,3,forte,96,11,34,11,10,genérico (balde)
+Motorista,95,13,3,forte,94,1,5,39,5,industrial específico
+Técnico de segurança do trabalho,85,28,4,forte,84,1,29,8,19,industrial específico
+Marítimo / Offshore (outros),82,22,4,forte,82,0,74,7,14,genérico (balde)
+Comercial / Vendas,78,22,2,forte,78,0,14,33,8,corporativo
+Operador (outros),69,29,2,forte,67,2,0,14,19,genérico (balde)
+Soldador,62,20,4,forte,60,2,26,11,4,industrial específico
+Operador de produção / processo,60,24,4,forte,60,0,6,13,13,industrial específico
+Montador / Andaimeiro / Acesso por corda,57,15,4,forte,57,0,33,9,2,industrial específico
+Logística (outros),57,24,3,forte,54,3,13,21,11,genérico (balde)
+Comprador / Suprimentos,56,25,2,forte,55,1,19,27,8,industrial específico
+Operador de guindaste / Munck / Ajudante de carga,54,19,4,forte,52,2,16,15,6,industrial específico
+Eletricista,54,22,4,forte,52,2,9,19,20,industrial específico
+Técnico (outros),53,22,4,forte,52,1,1,21,3,genérico (balde)
+Caldeireiro / Serralheiro,50,17,3,forte,49,1,24,10,6,industrial específico
+Marinheiro / Oficial de náutica / Comandante,48,17,4,forte,48,0,29,6,6,industrial específico
+Auxiliar / Ajudante geral,47,17,2,forte,45,2,0,34,17,genérico (balde)
+Instrumentista / Técnico de automação,46,21,4,forte,46,0,19,13,6,industrial específico
+Planejador / PCM de manutenção,46,21,4,forte,45,1,11,11,7,industrial específico
+Analista/Especialista SMS-HSE,42,13,3,forte,42,0,22,21,6,industrial específico
+Almoxarife / Auxiliar de estoque,41,21,4,forte,40,1,7,10,9,industrial específico
+TI / Dados,36,22,3,forte,36,0,5,8,4,corporativo
+"Inspetor (qualidade, soldagem, equipamentos)",31,10,3,forte,29,2,11,23,3,industrial específico
+Mergulhador,27,2,2,fraco,26,1,26,93,0,industrial específico
+Hotelaria e saúde embarcada,26,9,3,forte,25,1,17,8,2,industrial específico
+Pintor industrial / Jateador,26,10,4,forte,26,0,8,12,2,industrial específico
+Encanador / Tubulação,24,5,3,fraco,24,0,3,62,16,industrial específico
+Analista de qualidade,23,12,2,médio,23,0,2,13,6,industrial específico
+Brigada / Resposta a emergência,21,3,2,fraco,21,0,19,57,12,industrial específico
+Projetista / Desenhista,20,6,2,médio,17,3,3,20,2,industrial específico
+Maquinista / Oficial de máquinas,17,4,2,médio,16,1,3,35,1,industrial específico
+Analista de laboratório / Químico,16,11,3,médio,15,1,1,25,3,industrial específico
+Usinagem / CNC,10,4,3,médio,10,0,2,20,1,industrial específico
+Pedreiro / Armador / Carpinteiro,9,4,3,fraco,8,1,3,22,2,industrial específico
 Operador de ROV / Rádio operador,7,4,3,fraco,7,0,7,29,1,industrial específico
-Servente / Mestre de obras / Topógrafo,6,3,3,fraco,5,1,0,50,0,industrial específico
-Engenheiro de segurança do trabalho,5,3,3,fraco,5,0,1,20,0,industrial específico
-Engenheiro de projetos / obras,5,5,2,fraco,3,2,1,20,0,industrial específico
-Maquinista / Oficial de máquinas,5,1,2,fraco,5,0,3,40,1,industrial específico
-Usinagem / CNC,5,1,3,fraco,5,0,1,20,0,industrial específico
+Engenheiro de processos,5,2,2,fraco,5,0,2,20,0,industrial específico
+Engenheiro de projetos / obras,5,4,2,fraco,4,1,1,40,0,industrial específico
+Engenheiro de segurança do trabalho,4,2,3,fraco,4,0,1,25,0,industrial específico
+Servente / Mestre de obras / Topógrafo,4,3,3,fraco,3,1,0,25,0,industrial específico
 Engenheiro de manutenção / confiabilidade,3,2,3,fraco,3,0,1,33,0,industrial específico
