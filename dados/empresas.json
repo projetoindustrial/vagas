@@ -14939,5 +14939,63 @@
    ]
   ],
   "n_vagas": 15
+ },
+ {
+  "id": 417,
+  "n": "Engeman",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C699",
+    "ATS – RHGestor",
+    "https://talentosengeman.rhgestor.com.br/vagas",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 418,
+  "n": "Vertical Group",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C700",
+    "ATS – RHGestor",
+    "https://verticalgroup.rhgestor.com.br/vagas",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
  }
 ]
