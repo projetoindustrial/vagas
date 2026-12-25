@@ -190,7 +190,7 @@ function cargoDe(t){let s=String(t).replace(/\((?:a|o|as|os|a\/o|o\/a)\)/gi,'').
 function eixoDe(c){if(/^Hotelaria/.test(c))return 3;if(/[Ll]ogística|Almoxarife|Motorista|Comprador/.test(c))return 2;if(/^(Outros|Aviso|Banco)/.test(c))return 6;
   if(EXB.B0.includes(c)||/^(Encarregado|Usinagem)/.test(c))return 0;if(EXB.B1.includes(c)||/^(Pedreiro|Servente|Auxiliar|Mergulhador)/.test(c))return 1;return EXB.B2.includes(c)?4:5}
 const EXC=new Map(),eixo=v=>{let e=EXC.get(v[2]);if(e===undefined)EXC.set(v[2],e=eixoDe(cargoDe(v[2])));return e};
-const exHtml=()=>'<div class="qf" role="group" aria-label="Eixos" style="flex-wrap:nowrap;overflow-x:auto;white-space:nowrap">'+EX.map((n,i)=>{const on=F.ex===String(i);return '<button type="button" class="btn'+(on?' p':'')+'" data-qf="ex" data-v="'+i+'" aria-pressed="'+on+'">'+n+'</button>'}).join('')+'</div>';
+const exHtml=()=>'<div class="qf" role="group" aria-label="Eixos">'+EX.map((n,i)=>{const on=F.ex===String(i);return '<button type="button" class="btn'+(on?' p':'')+'" data-qf="ex" data-v="'+i+'" aria-pressed="'+on+'">'+n+'</button>'}).join('')+'</div>';
 function vagasFiltradas(lista){
   const q=norm(F.q);
   let r=lista.filter(v=>{
@@ -256,7 +256,7 @@ function cardVaga(v){
   (!f&&v[15]?'<details class="dt"><summary>Detalhes da vaga</summary><div class="desc">'+esc(v[15])+'</div></details>':'')+
   '<div class="mini">'+(f?'<button class="lk" data-d="'+id+'">▸ Detalhes da vaga</button>':'')+'<button class="lk" data-c="'+id+'">'+(CAN[id]?'✓ Candidatei':'Candidatei')+'</button><button class="lk" data-e="'+v[1]+'">Empresa</button></div>'+
   '<div class="row">'+(v[7]?'<a class="btn p" target="_blank" rel="noopener noreferrer" href="'+esc(v[7])+'">'+(v[8]?'Abrir vaga ↗':'Abrir portal ↗')+'</a>':'')+'<button class="btn'+(REV[id]?' on':'')+'" data-r="'+id+'">'+(REV[id]?'✓ Conferido':'Marcar conferido')+'</button></div></div>'}
-const QF=[['v7','1','Vencem em 7 dias'],['ds','1','Com descrição'],['br','3','Só Brasil confirmado']];
+const QF=[['v7','1','Vencem em 7 dias'],['ds','1','Com descrição']];
 function kpisVagas(){const ab=D.vag.filter(v=>v[4]>=1&&!VENC(v)),b7=ab.filter(v=>{const e=VEM(v);return e!=null&&e>=0&&e<=7}),em=new Set(ab.map(v=>v[1]));
   const k=(n,l)=>'<div class="kpi"><b>'+n.toLocaleString('pt-BR')+'</b><span>'+l+'</span></div>';
   return '<div class="kpis" role="group" aria-label="Resumo do painel">'+k(ab.length,'vagas no Brasil dentro do prazo')+k(b7.length,'vencem em até 7 dias')+k(em.size,'empresas com vaga')+'</div>'}
