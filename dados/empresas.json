@@ -135,7 +135,7 @@
     "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 2
+  "n_vagas": 1
  },
  {
   "id": 4,
@@ -448,7 +448,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 23
+  "n_vagas": 21
  },
  {
   "id": 8,
@@ -583,7 +583,7 @@
     "Site da empresa: procure Trabalhe conosco"
    ]
   ],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 11,
@@ -1055,7 +1055,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 18,
@@ -1101,7 +1101,7 @@
     "Busca em site de terceiros"
    ]
   ],
-  "n_vagas": 4
+  "n_vagas": 0
  },
  {
   "id": 19,
@@ -1426,7 +1426,7 @@
     "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 62
+  "n_vagas": 60
  },
  {
   "id": 24,
@@ -1499,7 +1499,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 63
+  "n_vagas": 0
  },
  {
   "id": 25,
@@ -1542,7 +1542,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 40
+  "n_vagas": 39
  },
  {
   "id": 26,
@@ -1712,7 +1712,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 43
+  "n_vagas": 42
  },
  {
   "id": 31,
@@ -1755,7 +1755,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 7
+  "n_vagas": 6
  },
  {
   "id": 32,
@@ -2051,7 +2051,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 67
+  "n_vagas": 64
  },
  {
   "id": 37,
@@ -2195,7 +2195,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 65
+  "n_vagas": 57
  },
  {
   "id": 40,
@@ -2241,7 +2241,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 41,
@@ -8009,7 +8009,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 1
+  "n_vagas": 0
  },
  {
   "id": 159,
@@ -9872,7 +9872,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 1
+  "n_vagas": 0
  },
  {
   "id": 219,
@@ -10579,7 +10579,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 10
+  "n_vagas": 9
  },
  {
   "id": 233,
@@ -12994,7 +12994,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 22
+  "n_vagas": 20
  },
  {
   "id": 334,
@@ -13461,7 +13461,7 @@
     "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 5
+  "n_vagas": 0
  },
  {
   "id": 345,
@@ -13507,7 +13507,7 @@
     "Enviar currículo por e-mail"
    ]
   ],
-  "n_vagas": 3
+  "n_vagas": 0
  },
  {
   "id": 346,
@@ -14089,7 +14089,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/360-techocean.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 6
+  "n_vagas": 0
  },
  {
   "id": 361,
@@ -14109,7 +14109,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/361-mde.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 4
+  "n_vagas": 0
  },
  {
   "id": 362,
@@ -14129,7 +14129,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/362-maersk.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 1
+  "n_vagas": 0
  },
  {
   "id": 363,
@@ -14199,7 +14199,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/365-ideal-work.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 1
+  "n_vagas": 0
  },
  {
   "id": 366,
@@ -14219,7 +14219,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/366-loquen.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 367,
@@ -14239,7 +14239,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/367-priner.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 4
+  "n_vagas": 0
  },
  {
   "id": 368,
@@ -14259,7 +14259,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/368-zarpa.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 4
+  "n_vagas": 0
  },
  {
   "id": 369,
@@ -14289,7 +14289,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 17
+  "n_vagas": 8
  },
  {
   "id": 370,
@@ -14309,7 +14309,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/370-tranship.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 371,
@@ -14329,7 +14329,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/371-consorcio-hc4-heftos-colares-linhares.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 1
+  "n_vagas": 0
  },
  {
   "id": 372,
@@ -14349,7 +14349,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/372-consorcio-hc2-heftos.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 1
+  "n_vagas": 0
  },
  {
   "id": 373,
@@ -14389,7 +14389,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/374-bsm.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 6
+  "n_vagas": 0
  },
  {
   "id": 375,
@@ -14409,7 +14409,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/375-atlantic-ocean.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 1
+  "n_vagas": 0
  },
  {
   "id": 376,
@@ -14429,7 +14429,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/376-west-group.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 377,
@@ -14449,7 +14449,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/377-viana-offshore.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 378,
@@ -14469,7 +14469,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/378-r2-telecom.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 1
+  "n_vagas": 0
  },
  {
   "id": 379,
@@ -14489,7 +14489,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/379-solutic.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 380,
@@ -14509,7 +14509,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/380-naltic.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 381,
@@ -14529,7 +14529,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/381-granservices.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 7
+  "n_vagas": 0
  },
  {
   "id": 382,
@@ -14549,7 +14549,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/382-hirsa.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 383,
@@ -14569,7 +14569,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/383-grupo-neffa.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 4
+  "n_vagas": 0
  },
  {
   "id": 384,
@@ -14589,7 +14589,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/384-accerth.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 385,
@@ -14609,7 +14609,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/385-csn-mineracao.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 4
+  "n_vagas": 0
  },
  {
   "id": 386,
@@ -14629,7 +14629,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/386-instituto-parana.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 1
+  "n_vagas": 0
  },
  {
   "id": 387,
@@ -14709,7 +14709,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/390-forship.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 8
+  "n_vagas": 0
  },
  {
   "id": 391,
@@ -14729,7 +14729,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/391-gp-service-offshore.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 392,
@@ -14749,7 +14749,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/392-hypneumat.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 393,
@@ -14769,7 +14769,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/393-ib-ndt-engenharia.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 5
+  "n_vagas": 0
  },
  {
   "id": 394,
@@ -14789,7 +14789,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/394-v-group.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 395,
@@ -14809,7 +14809,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/395-ag3-solutions.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 396,
@@ -14829,7 +14829,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/396-grupo-bk.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 3
+  "n_vagas": 0
  },
  {
   "id": 397,
@@ -14849,7 +14849,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/397-texcal.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 1
+  "n_vagas": 0
  },
  {
   "id": 398,
@@ -14869,7 +14869,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/398-grsa.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 399,
@@ -14889,7 +14889,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/399-shell-life.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 400,
@@ -14909,7 +14909,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/400-fireng.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 401,
@@ -14929,7 +14929,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/401-conmec-industrial.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 3
+  "n_vagas": 0
  },
  {
   "id": 402,
@@ -14949,7 +14949,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/402-grupo-fast.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 403,
@@ -14969,7 +14969,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/403-nordeste-emergencias.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 2
+  "n_vagas": 0
  },
  {
   "id": 404,
@@ -14999,7 +14999,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 381
+  "n_vagas": 379
  },
  {
   "id": 405,
@@ -15019,7 +15019,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/405-open-sea-catering.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 5
+  "n_vagas": 0
  },
  {
   "id": 406,
@@ -15039,7 +15039,7 @@
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/406-mse-log.html",
   "unidades": [],
   "canais": [],
-  "n_vagas": 6
+  "n_vagas": 0
  },
  {
   "id": 407,
