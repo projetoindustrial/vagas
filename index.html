@@ -173,7 +173,7 @@ const UFS=[...new Set(D.vag.map(v=>v[18]).filter(Boolean))].sort(),RGS=[...new S
 const HOJE=(()=>{const d=new Date();return d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')})();
 const VENC=v=>!!v[19]&&v[19]<HOJE;
 const fdm=k=>k.slice(6,8)+'/'+k.slice(4,6)+'/'+k.slice(0,4);
-const F={fr:'',q:'',pz:'',v7:'',sn:'',sg:'',ds:'',dp:'',rv:'',br:'2',niv:'',are:'',ex:'',polo:'',emp:'',tp:'',uf:'',lk:'',rg:'',fo:'',fe:'',no:'',id:'',ord:'pub',apenasSalvas:false,n:40};
+const F={fr:'',q:'',pz:'',v7:'',sn:'',sg:'',ds:'',dp:'',rv:'',br:'2',niv:'',are:'',ex:'',polo:'',emp:'',tp:'',uf:'',lk:'',rg:'',fo:'',fe:'',no:'',id:'',ord:'anel',apenasSalvas:false,n:40};
 let aba='vagas',EF={q:'',cat:'',polo:'',n:60};
 const AV='<details class="golpe"><summary>⚠ Cuidado com golpe</summary><p style="margin:6px 0 0">Vaga séria não cobra taxa de inscrição, curso, exame, uniforme ou “taxa de contratação”. Desconfie de contato só por WhatsApp/Telegram, de proposta fácil demais e de pedido de dados bancários ou senha. Candidate-se só pelo site oficial da empresa (confira o endereço do link) e confirme a vaga no portal antes de enviar documentos.</p></details>';
 document.getElementById('sub').textContent=D.vag.length.toLocaleString('pt-BR')+' vagas · até '+ultimaPub().slice(0,5);
@@ -190,6 +190,9 @@ function cargoDe(t){let s=String(t).replace(/\((?:a|o|as|os|a\/o|o\/a)\)/gi,'').
 function eixoDe(c){if(/^Hotelaria/.test(c))return 3;if(/[Ll]ogística|Almoxarife|Motorista|Comprador/.test(c))return 2;if(/^(Outros|Aviso|Banco)/.test(c))return 6;
   if(EXB.B0.includes(c)||/^(Encarregado|Usinagem)/.test(c))return 0;if(EXB.B1.includes(c)||/^(Pedreiro|Servente|Auxiliar|Mergulhador)/.test(c))return 1;return EXB.B2.includes(c)?4:5}
 const EXC=new Map(),eixo=v=>{let e=EXC.get(v[2]);if(e===undefined)EXC.set(v[2],e=eixoDe(cargoDe(v[2])));return e};
+// Anéis: ordem por proximidade ao núcleo (empresa x cargo). Nada é escondido.
+const MAT={"A0":{"B0":0,"B1":1,"B2":1,"B3":2},"A1":{"B0":0,"B1":1,"B2":2,"B3":3},"A2":{"B0":1,"B1":2,"B2":2,"B3":3},"A3":{"B0":1,"B1":2,"B2":3,"B3":3}};
+const anel=v=>{const c=cargoDe(v[2]),b=['B0','B1','B2'].find(k=>EXB[k].includes(c))||'B3';return MAT[(EMP[v[1]]||{}).na||'A2'][b]};
 const exHtml=()=>'<div class="qf" role="group" aria-label="Eixos">'+EX.map((n,i)=>{const on=F.ex===String(i);return '<button type="button" class="btn'+(on?' p':'')+'" data-qf="ex" data-v="'+i+'" aria-pressed="'+on+'">'+n+'</button>'}).join('')+'</div>';
 function vagasFiltradas(lista){
   const q=norm(F.q);
@@ -213,11 +216,11 @@ function vagasFiltradas(lista){
     if(F.polo&&!(POLO_E[v[1]]&&POLO_E[v[1]].has(F.polo)))return false;
     if(q&&!(norm(v[2]+' '+v[3]+' '+(EMP[v[1]]||{}).n+' '+v[14]+' '+((EMP[v[1]]||{}).cat||'')+' '+((EMP[v[1]]||{}).setor||'')).includes(q)))return false;
     return true});
-  if(F.ord==='ader')r.sort((a,b)=>(ader(b)??-1)-(ader(a)??-1)||(b._t||0)-(a._t||0)||(b[6]||'').localeCompare(a[6]||''));else if(F.ord==='pub')r.sort((a,b)=>(b[6]||'').localeCompare(a[6]||''));
+  if(F.ord==='anel')r.sort((a,b)=>anel(a)-anel(b)||(b[6]||'').localeCompare(a[6]||''));else if(F.ord==='ader')r.sort((a,b)=>(ader(b)??-1)-(ader(a)??-1)||(b._t||0)-(a._t||0)||(b[6]||'').localeCompare(a[6]||''));else if(F.ord==='pub')r.sort((a,b)=>(b[6]||'').localeCompare(a[6]||''));
   else if(F.ord==='emp')r.sort((a,b)=>((EMP[a[1]]||{}).n||'').localeCompare((EMP[b[1]]||{}).n||''));
   return r}
 function opt(arr,sel,todas){return '<option value="">'+todas+'</option>'+arr.map((x,i)=>'<option value="'+(typeof x==='object'?x[0]:i)+'"'+((typeof x==='object'?x[0]:i)==sel&&sel!==''?' selected':'')+'>'+esc(typeof x==='object'?x[1]:x)+'</option>').join('')}
-const FDEF={br:'2',ord:'pub'},NSEL=['fr','br','uf','polo','emp','sg','niv','are','ex','sn','tp','rg','fo','fe','no','id','pz','v7','lk','ds','rv','dp','ord'];
+const FDEF={br:'2',ord:'anel'},NSEL=['fr','br','uf','polo','emp','sg','niv','are','ex','sn','tp','rg','fo','fe','no','id','pz','v7','lk','ds','rv','dp','ord'];
 const GRP=[['Onde',['br','uf','polo']],['Empresa',['emp','sg']],['Perfil',['niv','are','ex','sn','tp','rg']],['Requisitos',['fo','fe','no','id']],['Oportunidade',['pz','v7','fr','lk','ds']],['Controle',['rv','dp','ord']]];
 function defs(){
   const ix=a=>a.map((x,i)=>[String(i),x]),ss=a=>a.map(x=>[x,x]),sn=(l,o,t)=>({l,o,t:t||'Qualquer'});
@@ -228,7 +231,7 @@ function defs(){
   tp:sn('Tipo de vaga',ix(D.tipos)),rg:sn('Regime',ss(RGS)),fo:sn('Formação',ix(D.fac.for)),fe:sn('Ferramenta',ix(D.fac.fer)),no:sn('Norma',ix(D.fac.nor)),id:sn('Idioma',ix(D.fac.idi)),
   fr:sn('Frescor',[['7','Publicadas há ≤ 7 dias'],['30','Publicadas há ≤ 30 dias'],['v7','Prazo vence em ≤ 7 dias'],['n90','Excluir vagas com mais de 90 dias']],'Qualquer'),pz:sn('Prazo de inscrição',[['t','Incluir prazo encerrado'],['v','Só prazo encerrado']],'Dentro do prazo'),v7:sn('Vence em breve',[['1','Vence em até 7 dias']]),lk:sn('Link',[['1','Com link da vaga'],['0','Só página de carreiras']]),ds:sn('Descrição',[['1','Com descrição'],['0','Sem descrição']]),
   rv:sn('Conferência do link',[['1','Links conferidos'],['0','Links não conferidos']],'Todas'),dp:sn('Duplicidade',[['1','Possíveis duplicadas'],['0','Sem duplicidade']],'Todas'),
-  ord:{l:'Ordenar',s:1,o:[['pub','Mais recentes primeiro'],['ader','Aderência ao meu perfil'],['emp','Empresa (A–Z)']]}}}
+  ord:{l:'Ordenar',s:1,o:[['anel','Mais próximas da indústria'],['pub','Mais recentes primeiro'],['ader','Aderência ao meu perfil'],['emp','Empresa (A–Z)']]}}}
 const ativos=()=>NSEL.filter(k=>k!=='ord'&&F[k]!==(FDEF[k]||''));
 const resumo=()=>{const d=defs();return ativos().map(k=>{const o=d[k].o.find(x=>x[0]===String(F[k]));return d[k].l+': '+(o?o[1]:F[k])}).join(' · ')};
 function abrirFiltros(){
