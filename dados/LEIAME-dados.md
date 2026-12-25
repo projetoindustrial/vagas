@@ -1,11 +1,11 @@
 # Dados abertos do Painel de Vagas
 
-Gerados a partir do mesmo banco do painel (https://projetoindustrial.github.io/vagas/). Leituras das vagas: entre 13/10/2026 e 24/12/2026. Só vagas do Brasil. Gerado em 2026-12-24.
+Gerados a partir do mesmo banco do painel (https://projetoindustrial.github.io/vagas/). Leituras das vagas: entre 13/10/2026 e 25/12/2026. Só vagas do Brasil. Gerado em 2026-12-25.
 
 | Arquivo | Conteúdo |
 |---|---|
-| `vagas.csv` | 2596 vagas, uma por linha (UTF-8, vírgula). Em 24/12/2026: 197 com prazo de inscrição vencido, 1263 em aberto e 1136 sem prazo informado |
+| `vagas.csv` | 3232 vagas, uma por linha (UTF-8, vírgula). Em 25/12/2026: 200 com prazo de inscrição vencido, 1272 em aberto e 1760 sem prazo informado |
 | `vagas.jsonl` | as mesmas vagas, um objeto JSON por linha, com requisitos estimados e o texto da vaga (descrição, responsabilidades, requisitos) quando lido |
-| `empresas.json` | 334 empresas com unidades, canais de candidatura e contagem de vagas |
+| `empresas.json` | 368 empresas com unidades, canais de candidatura e contagem de vagas |
 
 Campos `nivel_estimado` e `area_estimada` vêm de palavras-chave do título e podem errar. `requisitos` (formação, ferramentas, normas, idiomas, experiência) vêm de regras de palavras-chave sobre o texto da vaga e existem só para vagas do Brasil lidas em detalhe. Fonte de cada vaga: página pública de carreiras da empresa (`url_oficial`). Projeto independente, sem vínculo com as empresas.

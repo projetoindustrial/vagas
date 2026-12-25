@@ -6,8 +6,8 @@ Gerado em 18/12/2026 a partir do conteúdo do repositório (varredura automátic
 
 ## Vagas
 
-- `dados/vagas.jsonl` e `dados/vagas.csv`: 2.596 vagas de 140 empresas (334 empresas monitoradas em `dados/empresas.json`). Títulos, trechos de descrição (campo `descricao_trecho`, até 320 caracteres), locais e links pertencem às empresas ou às plataformas de origem; cada vaga traz `url_oficial`.
-- `detalhes.json`: descrições completas de 2.297 vagas, redigidas pelas empresas. **Texto de terceiros, não relicenciado por este projeto** (mantido por decisão do mantenedor em 19/12/2026; veja o pedido de remoção abaixo).
+- `dados/vagas.jsonl` e `dados/vagas.csv`: 3.232 vagas de 171 empresas (368 empresas monitoradas em `dados/empresas.json`). Títulos, trechos de descrição (campo `descricao_trecho`, até 320 caracteres), locais e links pertencem às empresas ou às plataformas de origem; cada vaga traz `url_oficial`.
+- `detalhes.json`: descrições completas de 2.309 vagas, redigidas pelas empresas. **Texto de terceiros, não relicenciado por este projeto** (mantido por decisão do mantenedor em 19/12/2026; veja o pedido de remoção abaixo).
 - Nomes e marcas das empresas pertencem aos titulares.
 - `dados/empresas.json`: inclui e-mails corporativos de recrutamento publicados pelas próprias empresas (revisão em vagas#11).
 

@@ -441,7 +441,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 27
+  "n_vagas": 23
  },
  {
   "id": 8,
@@ -672,7 +672,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 4
+  "n_vagas": 3
  },
  {
   "id": 12,
@@ -2399,7 +2399,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 10
+  "n_vagas": 9
  },
  {
   "id": 44,
@@ -7767,7 +7767,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 27
+  "n_vagas": 28
  },
  {
   "id": 155,
@@ -8673,7 +8673,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 66
+  "n_vagas": 69
  },
  {
   "id": 176,
@@ -8727,7 +8727,7 @@
     "Página de carreiras da empresa"
    ]
   ],
-  "n_vagas": 18
+  "n_vagas": 17
  },
  {
   "id": 178,
@@ -8925,7 +8925,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 107
+  "n_vagas": 106
  },
  {
   "id": 182,
@@ -9604,7 +9604,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 10
+  "n_vagas": 9
  },
  {
   "id": 217,
@@ -10516,7 +10516,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 14
+  "n_vagas": 9
  },
  {
   "id": 236,
@@ -10918,7 +10918,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 18
+  "n_vagas": 17
  },
  {
   "id": 253,
@@ -11425,7 +11425,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 45
+  "n_vagas": 44
  },
  {
   "id": 303,
@@ -13880,7 +13880,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 166
+  "n_vagas": 178
  },
  {
   "id": 364,
@@ -14679,7 +14679,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 51
+  "n_vagas": 66
  },
  {
   "id": 405,
@@ -14784,7 +14784,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 49
+  "n_vagas": 50
  },
  {
   "id": 410,
@@ -14813,7 +14813,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 21
+  "n_vagas": 24
  },
  {
   "id": 411,
@@ -15031,8 +15031,8 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
-  "slug": null,
-  "pagina": null,
+  "slug": "418-vertical-group",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/418-vertical-group.html",
   "unidades": [],
   "canais": [
    [
@@ -15042,6 +15042,1010 @@
     1,
     1,
     "Validado (verificação no GitHub Actions 24/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 6
+ },
+ {
+  "id": 419,
+  "n": "Votorantim Cimentos",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "419-votorantim-cimentos",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/419-votorantim-cimentos.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C706",
+    "ATS – Gupy",
+    "https://votorantimcimentos.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 47
+ },
+ {
+  "id": 420,
+  "n": "ArcelorMittal Tubarão",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "420-arcelormittal-tubarao",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/420-arcelormittal-tubarao.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C707",
+    "ATS – Oracle",
+    "https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/CX_4001",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 34
+ },
+ {
+  "id": 421,
+  "n": "ArcelorMittal Tuper",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "421-arcelormittal-tuper",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/421-arcelormittal-tuper.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C708",
+    "ATS – Gupy",
+    "https://tuper.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 6
+ },
+ {
+  "id": 422,
+  "n": "Usiminas",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "422-usiminas",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/422-usiminas.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C709",
+    "ATS – Gupy",
+    "https://usiminas.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 2
+ },
+ {
+  "id": 423,
+  "n": "CSN Siderurgia",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "423-csn-siderurgia",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/423-csn-siderurgia.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C710",
+    "ATS – Gupy",
+    "https://csn.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 13
+ },
+ {
+  "id": 424,
+  "n": "CBA",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "424-cba",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/424-cba.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C711",
+    "ATS – Gupy",
+    "https://cba.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 16
+ },
+ {
+  "id": 425,
+  "n": "Suzano",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "425-suzano",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/425-suzano.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C712",
+    "ATS – Gupy",
+    "https://suzano.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 25
+ },
+ {
+  "id": 426,
+  "n": "Eldorado Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "426-eldorado-brasil",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/426-eldorado-brasil.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C713",
+    "ATS – Gupy",
+    "https://vagaseldoradobrasil.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ],
+   [
+    "C736",
+    "ATS – Gupy",
+    "https://supertalentoseldorado.gupy.io/",
+    0,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 15
+ },
+ {
+  "id": 427,
+  "n": "Dexco",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "427-dexco",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/427-dexco.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C714",
+    "ATS – Gupy",
+    "https://dexco.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 17
+ },
+ {
+  "id": 428,
+  "n": "Minerva Foods",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "428-minerva-foods",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/428-minerva-foods.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C715",
+    "ATS – Gupy",
+    "https://minerva-operacoes.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 6
+ },
+ {
+  "id": 429,
+  "n": "Raízen",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "429-raizen",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/429-raizen.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C716",
+    "ATS – Gupy",
+    "https://genteraizen.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 140
+ },
+ {
+  "id": 430,
+  "n": "Grupo Piracanjuba",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "430-grupo-piracanjuba",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/430-grupo-piracanjuba.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C717",
+    "ATS – Gupy",
+    "https://piracanjuba.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 52
+ },
+ {
+  "id": 431,
+  "n": "Mondelez Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "431-mondelez-brasil",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/431-mondelez-brasil.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C718",
+    "ATS – Gupy",
+    "https://mondelez.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ],
+   [
+    "C719",
+    "ATS – Workday",
+    "https://mdlz.wd3.myworkdayjobs.com/External",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 9
+ },
+ {
+  "id": 432,
+  "n": "Volkswagen do Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "432-volkswagen-do-brasil",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/432-volkswagen-do-brasil.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C720",
+    "ATS – Gupy",
+    "https://vwbrasil.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 3
+ },
+ {
+  "id": 433,
+  "n": "Scania Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "433-scania-brasil",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/433-scania-brasil.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C721",
+    "ATS – Gupy",
+    "https://scania.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 1
+ },
+ {
+  "id": 434,
+  "n": "General Motors Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "434-general-motors-brasil",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/434-general-motors-brasil.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C722",
+    "ATS – Workday",
+    "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 5
+ },
+ {
+  "id": 435,
+  "n": "WEG",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "435-weg",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/435-weg.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C723",
+    "ATS – Gupy",
+    "https://weg.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 38
+ },
+ {
+  "id": 436,
+  "n": "Marcopolo",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "436-marcopolo",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/436-marcopolo.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C724",
+    "ATS – Gupy",
+    "https://carreiramarcopolo.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 3
+ },
+ {
+  "id": 437,
+  "n": "Randoncorp",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "437-randoncorp",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/437-randoncorp.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C725",
+    "ATS – Gupy",
+    "https://randoncorp.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 57
+ },
+ {
+  "id": 438,
+  "n": "Simpress",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "438-simpress",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/438-simpress.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C726",
+    "ATS – Gupy",
+    "https://simpress.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 24
+ },
+ {
+  "id": 439,
+  "n": "Gertec",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "439-gertec",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/439-gertec.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C727",
+    "ATS – Gupy",
+    "https://gertec.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 13
+ },
+ {
+  "id": 440,
+  "n": "Grendene",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "440-grendene",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/440-grendene.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C728",
+    "ATS – Gupy",
+    "https://facapartegrendene.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 6
+ },
+ {
+  "id": 441,
+  "n": "Grupo S2 (Redley/Kenner)",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "441-grupo-s2-redley-kenner",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/441-grupo-s2-redley-kenner.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C729",
+    "ATS – Gupy",
+    "https://grupos2.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 5
+ },
+ {
+  "id": 442,
+  "n": "Alpargatas (Havaianas)",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "442-alpargatas-havaianas",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/442-alpargatas-havaianas.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C730",
+    "ATS – Gupy",
+    "https://alpargatas.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 39
+ },
+ {
+  "id": 443,
+  "n": "Hypera Pharma",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C731",
+    "ATS – Gupy",
+    "https://hyperapharma.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 444,
+  "n": "Natura &Co",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "444-natura-co",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/444-natura-co.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C732",
+    "ATS – Workday",
+    "https://natura.wd501.myworkdayjobs.com/NaturaCarreiras",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 19
+ },
+ {
+  "id": 445,
+  "n": "Grupo Boticário",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "445-grupo-boticario",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/445-grupo-boticario.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C733",
+    "ATS – Gupy",
+    "https://grupoboticario.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 3
+ },
+ {
+  "id": 446,
+  "n": "Grupo Herval",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "446-grupo-herval",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/446-grupo-herval.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C734",
+    "ATS – Gupy",
+    "https://grupoherval.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 2
+ },
+ {
+  "id": 447,
+  "n": "Mercedes-Benz Caminhões e Ônibus",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "447-mercedes-benz-caminhoes-e-onibus",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/447-mercedes-benz-caminhoes-e-onibus.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C735",
+    "ATS – Gupy",
+    "https://mercedes-benzcaminhoeseonibus.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 6
+ },
+ {
+  "id": 448,
+  "n": "Renault do Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C737",
+    "ATS – Workday",
+    "https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 449,
+  "n": "CAOA",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "449-caoa",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/449-caoa.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C738",
+    "ATS – Pandapé",
+    "https://caoa.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 3
+ },
+ {
+  "id": 450,
+  "n": "Lactalis Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": "450-lactalis-brasil",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/450-lactalis-brasil.html",
+  "unidades": [],
+  "canais": [
+   [
+    "C739",
+    "ATS – Pandapé",
+    "https://lactalis-brasil.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 2
+ },
+ {
+  "id": 451,
+  "n": "Valeo Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C740",
+    "ATS – Workday",
+    "https://valeo.wd3.myworkdayjobs.com/valeo_jobs",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 452,
+  "n": "Coca-Cola FEMSA Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C741",
+    "ATS – Pandapé",
+    "https://cocacolafemsa.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 25/12/2026)",
     "Cadastro no portal de vagas"
    ]
   ],
