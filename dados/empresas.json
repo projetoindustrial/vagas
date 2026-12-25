@@ -12,6 +12,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "1-abespetro",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/1-abespetro.html",
   "unidades": [
@@ -48,6 +49,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "2-albras-manutencao-grupo-albras",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/2-albras-manutencao-grupo-albras.html",
   "unidades": [
@@ -102,6 +104,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "3-altera-ocyan",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/3-altera-ocyan.html",
   "unidades": [
@@ -147,6 +150,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "4-basf",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/4-basf.html",
   "unidades": [
@@ -234,6 +238,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "5-belov-engenharia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/5-belov-engenharia.html",
   "unidades": [
@@ -315,6 +320,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "6-braskem",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/6-braskem.html",
   "unidades": [
@@ -414,6 +420,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "7-brava-energia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/7-brava-energia.html",
   "unidades": [
@@ -456,6 +463,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "8-consorcio-ocyan-mota-engil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/8-consorcio-ocyan-mota-engil.html",
   "unidades": [
@@ -492,6 +500,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2023,
+  "na": "A2",
   "slug": "9-cse-mecanica-e-instrumentacao-aker-solutions",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/9-cse-mecanica-e-instrumentacao-aker-solutions.html",
   "unidades": [
@@ -552,6 +561,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2024,
+  "na": "A1",
   "slug": "10-dof",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/10-dof.html",
   "unidades": [
@@ -588,6 +598,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "11-dow-quimica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/11-dow-quimica.html",
   "unidades": [
@@ -687,6 +698,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "12-evonik",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/12-evonik.html",
   "unidades": [
@@ -780,6 +792,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2025,
+  "na": "A1",
   "slug": "13-foresea",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/13-foresea.html",
   "unidades": [
@@ -816,6 +829,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "14-fugro",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/14-fugro.html",
   "unidades": [
@@ -870,7 +884,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 5
+  "n_vagas": 65
  },
  {
   "id": 15,
@@ -885,6 +899,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "15-grupo-bravante",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/15-grupo-bravante.html",
   "unidades": [
@@ -957,6 +972,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "16-grupo-unipar",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/16-grupo-unipar.html",
   "unidades": [
@@ -1017,6 +1033,7 @@
   "cargos2": null,
   "pn": 2,
   "ua": 2024,
+  "na": "A1",
   "slug": "17-halliburton",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/17-halliburton.html",
   "unidades": [
@@ -1053,6 +1070,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "18-imetame",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/18-imetame.html",
   "unidades": [
@@ -1098,6 +1116,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "19-infotec-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/19-infotec-brasil.html",
   "unidades": [
@@ -1143,6 +1162,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "20-manserv",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/20-manserv.html",
   "unidades": [
@@ -1221,6 +1241,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "21-modec",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/21-modec.html",
   "unidades": [
@@ -1281,6 +1302,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "22-niplan-engenharia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/22-niplan-engenharia.html",
   "unidades": [
@@ -1325,6 +1347,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "23-o-engenharia-actemium-vinci",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/23-o-engenharia-actemium-vinci.html",
   "unidades": [
@@ -1418,6 +1441,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "24-oceanpact",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/24-oceanpact.html",
   "unidades": [
@@ -1490,6 +1514,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "25-oceanica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/25-oceanica.html",
   "unidades": [
@@ -1532,6 +1557,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "26-ocyan",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/26-ocyan.html",
   "unidades": [
@@ -1568,6 +1594,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "27-oil-states-industries-do-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/27-oil-states-industries-do-brasil.html",
   "unidades": [
@@ -1613,6 +1640,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "28-onesubsea",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/28-onesubsea.html",
   "unidades": [],
@@ -1632,6 +1660,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "29-oxiteno-indovinya-indorama",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/29-oxiteno-indovinya-indorama.html",
   "unidades": [],
@@ -1661,6 +1690,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "30-perbras",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/30-perbras.html",
   "unidades": [
@@ -1697,6 +1727,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "31-prio",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/31-prio.html",
   "unidades": [
@@ -1739,6 +1770,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2021,
+  "na": "A0",
   "slug": "32-rhodia-solvay",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/32-rhodia-solvay.html",
   "unidades": [
@@ -1802,6 +1834,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "33-rip-servicos-industriais",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/33-rip-servicos-industriais.html",
   "unidades": [
@@ -1856,6 +1889,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "34-rodoflex-offshore",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/34-rodoflex-offshore.html",
   "unidades": [
@@ -1913,6 +1947,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2021,
+  "na": "A1",
   "slug": "35-sbm-offshore",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/35-sbm-offshore.html",
   "unidades": [
@@ -1958,6 +1993,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2021,
+  "na": "A1",
   "slug": "36-seatrium-brasfels",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/36-seatrium-brasfels.html",
   "unidades": [
@@ -2030,6 +2066,7 @@
   "cargos2": null,
   "pn": 10,
   "ua": 2024,
+  "na": "A2",
   "slug": "37-slb-schlumberger",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/37-slb-schlumberger.html",
   "unidades": [
@@ -2066,6 +2103,7 @@
   "cargos2": null,
   "pn": 6,
   "ua": 2026,
+  "na": "A1",
   "slug": "38-subsea7",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/38-subsea7.html",
   "unidades": [
@@ -2135,6 +2173,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "39-tecnogera",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/39-tecnogera.html",
   "unidades": [
@@ -2171,6 +2210,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "40-ventura-offshore",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/40-ventura-offshore.html",
   "unidades": [
@@ -2216,6 +2256,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "41-3m",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/41-3m.html",
   "unidades": [
@@ -2288,6 +2329,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "42-acelen-refinaria-mataripe",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/42-acelen-refinaria-mataripe.html",
   "unidades": [
@@ -2339,6 +2381,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "43-air-liquide",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/43-air-liquide.html",
   "unidades": [
@@ -2414,6 +2457,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "44-air-products",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/44-air-products.html",
   "unidades": [
@@ -2474,6 +2518,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "45-ajinomoto-do-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/45-ajinomoto-do-brasil.html",
   "unidades": [
@@ -2561,6 +2606,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "46-alpek-polyester",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/46-alpek-polyester.html",
   "unidades": [
@@ -2603,6 +2649,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "47-ambipar-logistics",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/47-ambipar-logistics.html",
   "unidades": [
@@ -2666,6 +2713,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "48-ambipar-response",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/48-ambipar-response.html",
   "unidades": [
@@ -2747,6 +2795,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "49-amino",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/49-amino.html",
   "unidades": [
@@ -2801,6 +2850,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "50-arkema",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/50-arkema.html",
   "unidades": [
@@ -2930,6 +2980,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "51-arlanxeo",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/51-arlanxeo.html",
   "unidades": [
@@ -2987,6 +3038,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "52-artecola-quimica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/52-artecola-quimica.html",
   "unidades": [
@@ -3038,6 +3090,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "53-arxada",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/53-arxada.html",
   "unidades": [
@@ -3077,7 +3130,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 1
+  "n_vagas": 18
  },
  {
   "id": 54,
@@ -3092,6 +3145,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "54-ashland",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/54-ashland.html",
   "unidades": [
@@ -3128,7 +3182,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 26
  },
  {
   "id": 55,
@@ -3143,6 +3197,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "55-avco",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/55-avco.html",
   "unidades": [
@@ -3194,6 +3249,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "56-baerlocher",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/56-baerlocher.html",
   "unidades": [
@@ -3230,6 +3286,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "57-bahiagas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/57-bahiagas.html",
   "unidades": [
@@ -3284,6 +3341,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "58-bann",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/58-bann.html",
   "unidades": [
@@ -3329,6 +3387,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "60-bauminas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/60-bauminas.html",
   "unidades": [
@@ -3425,6 +3484,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "61-bayer",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/61-bayer.html",
   "unidades": [
@@ -3512,6 +3572,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "62-birla-carbon",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/62-birla-carbon.html",
   "unidades": [
@@ -3563,6 +3624,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "63-borelli",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/63-borelli.html",
   "unidades": [
@@ -3599,6 +3661,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "64-bostik",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/64-bostik.html",
   "unidades": [
@@ -3650,6 +3713,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "65-bracell",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/65-bracell.html",
   "unidades": [
@@ -3686,6 +3750,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "66-brado-logistica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/66-brado-logistica.html",
   "unidades": [
@@ -3749,6 +3814,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "67-brancotex",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/67-brancotex.html",
   "unidades": [
@@ -3794,6 +3860,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "69-bravolog",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/69-bravolog.html",
   "unidades": [
@@ -3845,6 +3912,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "70-brucai",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/70-brucai.html",
   "unidades": [
@@ -3893,6 +3961,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "71-brucker",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/71-brucker.html",
   "unidades": [
@@ -3959,6 +4028,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "72-buckman",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/72-buckman.html",
   "unidades": [
@@ -4013,6 +4083,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "73-byd",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/73-byd.html",
   "unidades": [
@@ -4058,6 +4129,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "74-cabot",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/74-cabot.html",
   "unidades": [
@@ -4079,7 +4151,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 7
+  "n_vagas": 32
  },
  {
   "id": 75,
@@ -4094,6 +4166,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "75-cape-igarassu",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/75-cape-igarassu.html",
   "unidades": [],
@@ -4113,6 +4186,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "76-carbonor",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/76-carbonor.html",
   "unidades": [
@@ -4155,6 +4229,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "77-cargomodal",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/77-cargomodal.html",
   "unidades": [
@@ -4215,6 +4290,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "78-cbsi-e-outras-grandes-de-manutencao-industrial",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/78-cbsi-e-outras-grandes-de-manutencao-industrial.html",
   "unidades": [
@@ -4269,6 +4345,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "79-cemulti",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/79-cemulti.html",
   "unidades": [
@@ -4314,6 +4391,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "80-cetrel",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/80-cetrel.html",
   "unidades": [
@@ -4350,6 +4428,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "81-chemours",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/81-chemours.html",
   "unidades": [
@@ -4416,6 +4495,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "82-chemtrade",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/82-chemtrade.html",
   "unidades": [
@@ -4461,6 +4541,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "83-chevron-oronite",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/83-chevron-oronite.html",
   "unidades": [
@@ -4521,6 +4602,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "84-chlorum-solutions",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/84-chlorum-solutions.html",
   "unidades": [
@@ -4584,6 +4666,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2024,
+  "na": "A2",
   "slug": "85-clariant",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/85-clariant.html",
   "unidades": [
@@ -4650,6 +4733,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "86-cmoc-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/86-cmoc-brasil.html",
   "unidades": [
@@ -4713,6 +4797,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "87-coim",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/87-coim.html",
   "unidades": [
@@ -4749,6 +4834,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "88-compass",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/88-compass.html",
   "unidades": [
@@ -4785,6 +4871,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "89-concordia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/89-concordia.html",
   "unidades": [
@@ -4821,6 +4908,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "90-continental-bridgestone",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/90-continental-bridgestone.html",
   "unidades": [
@@ -4878,6 +4966,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "91-cooperliquidos",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/91-cooperliquidos.html",
   "unidades": [
@@ -4947,6 +5036,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "92-coopertrans",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/92-coopertrans.html",
   "unidades": [
@@ -4983,6 +5073,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "93-copenor",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/93-copenor.html",
   "unidades": [
@@ -5037,6 +5128,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "94-corporate",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/94-corporate.html",
   "unidades": [
@@ -5073,6 +5165,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "95-covestro",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/95-covestro.html",
   "unidades": [
@@ -5112,7 +5205,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 5
+  "n_vagas": 66
  },
  {
   "id": 96,
@@ -5127,6 +5220,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "96-croda",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/96-croda.html",
   "unidades": [
@@ -5187,6 +5281,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "97-denver-especialidades",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/97-denver-especialidades.html",
   "unidades": [
@@ -5229,6 +5324,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "99-deten-moeve",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/99-deten-moeve.html",
   "unidades": [
@@ -5274,6 +5370,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "102-dynatech",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/102-dynatech.html",
   "unidades": [
@@ -5322,6 +5419,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "103-eastman",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/103-eastman.html",
   "unidades": [
@@ -5382,6 +5480,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "104-ebmac",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/104-ebmac.html",
   "unidades": [
@@ -5433,6 +5532,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "105-elekeiroz",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/105-elekeiroz.html",
   "unidades": [
@@ -5478,6 +5578,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "106-elkem",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/106-elkem.html",
   "unidades": [
@@ -5547,6 +5648,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "108-emergenciall",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/108-emergenciall.html",
   "unidades": [
@@ -5589,6 +5691,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "111-enaval",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/111-enaval.html",
   "unidades": [
@@ -5625,6 +5728,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "112-erca",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/112-erca.html",
   "unidades": [
@@ -5670,6 +5774,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "113-ergotrans",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/113-ergotrans.html",
   "unidades": [
@@ -5721,6 +5826,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "114-expresso-sao-paulo",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/114-expresso-sao-paulo.html",
   "unidades": [
@@ -5757,6 +5863,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "115-exxonmobil-quimica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/115-exxonmobil-quimica.html",
   "unidades": [
@@ -5835,6 +5942,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "116-fermaflex",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/116-fermaflex.html",
   "unidades": [
@@ -5898,6 +6006,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "117-flexsys",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/117-flexsys.html",
   "unidades": [
@@ -5943,6 +6052,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "118-gac",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/118-gac.html",
   "unidades": [
@@ -5979,6 +6089,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "119-gelog",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/119-gelog.html",
   "unidades": [
@@ -6048,6 +6159,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "120-gh-neves",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/120-gh-neves.html",
   "unidades": [
@@ -6084,6 +6196,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "121-givaudan",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/121-givaudan.html",
   "unidades": [
@@ -6135,6 +6248,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "122-granel-quimica-ltda",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/122-granel-quimica-ltda.html",
   "unidades": [
@@ -6171,6 +6285,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "123-green-road",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/123-green-road.html",
   "unidades": [
@@ -6207,6 +6322,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "124-hb-fuller",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/124-hb-fuller.html",
   "unidades": [
@@ -6246,7 +6362,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 1
+  "n_vagas": 39
  },
  {
   "id": 125,
@@ -6261,6 +6377,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "125-henkel",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/125-henkel.html",
   "unidades": [
@@ -6312,6 +6429,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "126-huntsman",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/126-huntsman.html",
   "unidades": [
@@ -6351,7 +6469,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 4
+  "n_vagas": 36
  },
  {
   "id": 127,
@@ -6366,6 +6484,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "127-ibq",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/127-ibq.html",
   "unidades": [
@@ -6432,6 +6551,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "128-icl",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/128-icl.html",
   "unidades": [
@@ -6504,6 +6624,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "129-indorama",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/129-indorama.html",
   "unidades": [
@@ -6627,7 +6748,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 11
+  "n_vagas": 24
  },
  {
   "id": 131,
@@ -6642,6 +6763,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "131-infineum-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/131-infineum-brasil.html",
   "unidades": [
@@ -6687,6 +6809,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "132-innova",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/132-innova.html",
   "unidades": [
@@ -6723,6 +6846,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "133-kimberly-clark",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/133-kimberly-clark.html",
   "unidades": [
@@ -6759,6 +6883,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "134-knauf",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/134-knauf.html",
   "unidades": [
@@ -6831,6 +6956,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "135-mazza-engenharia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/135-mazza-engenharia.html",
   "unidades": [
@@ -6879,6 +7005,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2024,
+  "na": "A1",
   "slug": "136-milplan-engenharia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/136-milplan-engenharia.html",
   "unidades": [
@@ -6930,6 +7057,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "137-mip-engenharia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/137-mip-engenharia.html",
   "unidades": [
@@ -6966,6 +7094,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "138-nitro-quimica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/138-nitro-quimica.html",
   "unidades": [
@@ -7050,6 +7179,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "139-norteng-engenharia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/139-norteng-engenharia.html",
   "unidades": [
@@ -7107,6 +7237,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "140-paranapanema",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/140-paranapanema.html",
   "unidades": [
@@ -7182,6 +7313,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "141-petrom-petroquimica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/141-petrom-petroquimica.html",
   "unidades": [
@@ -7245,6 +7377,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "144-snf",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/144-snf.html",
   "unidades": [
@@ -7296,6 +7429,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "145-sumitomo-chemical",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/145-sumitomo-chemical.html",
   "unidades": [
@@ -7353,6 +7487,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "146-tronox",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/146-tronox.html",
   "unidades": [
@@ -7398,6 +7533,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "147-unigel",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/147-unigel.html",
   "unidades": [
@@ -7482,6 +7618,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "148-vopak",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/148-vopak.html",
   "unidades": [
@@ -7527,6 +7664,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "149-votorantim",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/149-votorantim.html",
   "unidades": [
@@ -7581,6 +7719,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "150-white-martins",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/150-white-martins.html",
   "unidades": [
@@ -7644,6 +7783,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "153-refinaria-abreu-e-lima-rnest",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/153-refinaria-abreu-e-lima-rnest.html",
   "unidades": [
@@ -7704,6 +7844,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "154-amcor-do-nordeste",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/154-amcor-do-nordeste.html",
   "unidades": [
@@ -7782,6 +7923,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "155-refinaria-duque-de-caxias-reduc",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/155-refinaria-duque-de-caxias-reduc.html",
   "unidades": [
@@ -7836,6 +7978,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "157-complexo-de-energias-boaventura-ex-comperj",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/157-complexo-de-energias-boaventura-ex-comperj.html",
   "unidades": [
@@ -7881,6 +8024,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "159-alpla",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/159-alpla.html",
   "unidades": [
@@ -7941,6 +8085,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "161-cristalpet-do-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/161-cristalpet-do-brasil.html",
   "unidades": [
@@ -7995,6 +8140,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "162-estaleiro-atlantico-sul-eas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/162-estaleiro-atlantico-sul-eas.html",
   "unidades": [
@@ -8058,6 +8204,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "163-estaleiro-vard-promar",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/163-estaleiro-vard-promar.html",
   "unidades": [
@@ -8121,6 +8268,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "164-nitriflex-entorno-reduc",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/164-nitriflex-entorno-reduc.html",
   "unidades": [
@@ -8166,6 +8314,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "165-geotank-solucoes-em-logistica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/165-geotank-solucoes-em-logistica.html",
   "unidades": [
@@ -8202,6 +8351,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "166-tenenge-engenharia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/166-tenenge-engenharia.html",
   "unidades": [
@@ -8247,6 +8397,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "167-egtc-infra",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/167-egtc-infra.html",
   "unidades": [
@@ -8283,6 +8434,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "168-heftos-oleo-e-gas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/168-heftos-oleo-e-gas.html",
   "unidades": [
@@ -8328,6 +8480,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "169-construtora-colares-linhares",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/169-construtora-colares-linhares.html",
   "unidades": [
@@ -8373,6 +8526,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "170-monto-industrial",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/170-monto-industrial.html",
   "unidades": [
@@ -8436,6 +8590,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "171-mendes-junior",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/171-mendes-junior.html",
   "unidades": [
@@ -8472,6 +8627,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "172-utc-oleo-e-gas-engenharia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/172-utc-oleo-e-gas-engenharia.html",
   "unidades": [
@@ -8517,6 +8673,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "173-empresa-construtora-brasil-ecb",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/173-empresa-construtora-brasil-ecb.html",
   "unidades": [
@@ -8571,6 +8728,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "174-alesat-combustiveis",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/174-alesat-combustiveis.html",
   "unidades": [
@@ -8625,6 +8783,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "175-copa-energia-liquigas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/175-copa-energia-liquigas.html",
   "unidades": [
@@ -8688,6 +8847,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "176-ipiranga-ultrapar",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/176-ipiranga-ultrapar.html",
   "unidades": [
@@ -8742,6 +8902,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "178-petrobras-distribuidora-vibra",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/178-petrobras-distribuidora-vibra.html",
   "unidades": [
@@ -8805,6 +8966,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "179-supergasbras",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/179-supergasbras.html",
   "unidades": [
@@ -8868,6 +9030,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "180-transpetro",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/180-transpetro.html",
   "unidades": [
@@ -8904,6 +9067,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "181-ultragaz",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/181-ultragaz.html",
   "unidades": [
@@ -8940,6 +9104,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "182-ute-termorio-petrobras-ute",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/182-ute-termorio-petrobras-ute.html",
   "unidades": [
@@ -8985,6 +9150,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "183-minasgas-nacional-gas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/183-minasgas-nacional-gas.html",
   "unidades": [
@@ -9039,6 +9205,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "188-gs-inima-brasil-triunfo",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/188-gs-inima-brasil-triunfo.html",
   "unidades": [
@@ -9075,6 +9242,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "190-recap-petrobras-capuava",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/190-recap-petrobras-capuava.html",
   "unidades": [
@@ -9120,6 +9288,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "192-akzonobel-capuava",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/192-akzonobel-capuava.html",
   "unidades": [
@@ -9156,6 +9325,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "193-bandeirante-quimica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/193-bandeirante-quimica.html",
   "unidades": [
@@ -9201,6 +9371,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "194-vitopel",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/194-vitopel.html",
   "unidades": [
@@ -9237,6 +9408,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "196-aquapolo",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/196-aquapolo.html",
   "unidades": [
@@ -9282,6 +9454,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "197-caldic",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/197-caldic.html",
   "unidades": [
@@ -9327,6 +9500,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "199-unipar-camacari",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/199-unipar-camacari.html",
   "unidades": [],
@@ -9346,6 +9520,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "200-proquigel-unigel",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/200-proquigel-unigel.html",
   "unidades": [
@@ -9391,6 +9566,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "205-petrobras-refinarias-replan-revap-repar-refap-regap-rpbc-rem",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/205-petrobras-refinarias-replan-revap-repar-refap-regap-rpbc-rem.html",
   "unidades": [
@@ -9493,6 +9669,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "213-refinaria-riograndense",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/213-refinaria-riograndense.html",
   "unidades": [
@@ -9529,6 +9706,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "214-refinaria-de-manguinhos",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/214-refinaria-de-manguinhos.html",
   "unidades": [
@@ -9565,6 +9743,7 @@
   "cargos2": null,
   "pn": 2,
   "ua": 2023,
+  "na": "A1",
   "slug": "216-baker-hughes",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/216-baker-hughes.html",
   "unidades": [
@@ -9619,6 +9798,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "217-weatherford",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/217-weatherford.html",
   "unidades": [
@@ -9664,6 +9844,7 @@
   "cargos2": null,
   "pn": 2,
   "ua": 2022,
+  "na": "A1",
   "slug": "218-technipfmc",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/218-technipfmc.html",
   "unidades": [
@@ -9706,6 +9887,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "219-saipem",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/219-saipem.html",
   "unidades": [
@@ -9748,6 +9930,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "220-mcdermott",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/220-mcdermott.html",
   "unidades": [
@@ -9784,7 +9967,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 1
+  "n_vagas": 182
  },
  {
   "id": 221,
@@ -9799,6 +9982,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "221-technipenergies",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/221-technipenergies.html",
   "unidades": [
@@ -9835,7 +10019,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 25
  },
  {
   "id": 222,
@@ -9850,6 +10034,7 @@
   "cargos2": null,
   "pn": 2,
   "ua": 2024,
+  "na": "A1",
   "slug": "222-nov-national-oilwell-varco",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/222-nov-national-oilwell-varco.html",
   "unidades": [
@@ -9880,7 +10065,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 21
+  "n_vagas": 232
  },
  {
   "id": 223,
@@ -9895,6 +10080,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "223-valaris",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/223-valaris.html",
   "unidades": [
@@ -9925,7 +10111,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 8
  },
  {
   "id": 224,
@@ -9940,6 +10126,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2021,
+  "na": "A1",
   "slug": "224-transocean",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/224-transocean.html",
   "unidades": [
@@ -9997,7 +10184,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 2
+  "n_vagas": 16
  },
  {
   "id": 225,
@@ -10012,6 +10199,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "225-noble-corporation",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/225-noble-corporation.html",
   "unidades": [
@@ -10042,7 +10230,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 3
+  "n_vagas": 32
  },
  {
   "id": 226,
@@ -10057,6 +10245,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2024,
+  "na": "A1",
   "slug": "226-seadrill",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/226-seadrill.html",
   "unidades": [
@@ -10120,6 +10309,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "227-borr-drilling",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/227-borr-drilling.html",
   "unidades": [
@@ -10150,7 +10340,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 15
  },
  {
   "id": 228,
@@ -10165,6 +10355,7 @@
   "cargos2": null,
   "pn": 2,
   "ua": 2023,
+  "na": "A2",
   "slug": "228-helix-energy-solutions",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/228-helix-energy-solutions.html",
   "unidades": [
@@ -10207,6 +10398,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "229-bw-offshore",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/229-bw-offshore.html",
   "unidades": [
@@ -10273,6 +10465,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2024,
+  "na": "A2",
   "slug": "230-yinson-production",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/230-yinson-production.html",
   "unidades": [
@@ -10315,6 +10508,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "231-sapura-energy",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/231-sapura-energy.html",
   "unidades": [
@@ -10363,6 +10557,7 @@
   "cargos2": null,
   "pn": 3,
   "ua": 2026,
+  "na": "A1",
   "slug": "232-constellation-ex-queiroz-galvao-o-g",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/232-constellation-ex-queiroz-galvao-o-g.html",
   "unidades": [
@@ -10399,6 +10594,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "233-etesco",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/233-etesco.html",
   "unidades": [
@@ -10435,6 +10631,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "234-andrade-gutierrez",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/234-andrade-gutierrez.html",
   "unidades": [
@@ -10486,6 +10683,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "235-novonor-ex-odebrecht",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/235-novonor-ex-odebrecht.html",
   "unidades": [
@@ -10531,6 +10729,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "236-camargo-correa",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/236-camargo-correa.html",
   "unidades": [
@@ -10576,6 +10775,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "237-queiroz-galvao",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/237-queiroz-galvao.html",
   "unidades": [
@@ -10612,6 +10812,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "238-toyo-setal",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/238-toyo-setal.html",
   "unidades": [
@@ -10657,6 +10858,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "239-promon-engenharia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/239-promon-engenharia.html",
   "unidades": [
@@ -10717,6 +10919,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "241-teixeira-duarte",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/241-teixeira-duarte.html",
   "unidades": [
@@ -10759,6 +10962,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "243-soares-da-costa",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/243-soares-da-costa.html",
   "unidades": [
@@ -10795,6 +10999,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "244-fitesa",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/244-fitesa.html",
   "unidades": [
@@ -10831,6 +11036,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "246-yara-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/246-yara-brasil.html",
   "unidades": [
@@ -10882,6 +11088,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "247-fosfertil-mosaic",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/247-fosfertil-mosaic.html",
   "unidades": [
@@ -10918,7 +11125,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 17
+  "n_vagas": 49
  },
  {
   "id": 253,
@@ -10933,6 +11140,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "253-ultracargo",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/253-ultracargo.html",
   "unidades": [
@@ -10975,6 +11183,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "266-dax-oil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/266-dax-oil.html",
   "unidades": [
@@ -11020,6 +11229,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "267-univen-refinaria",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/267-univen-refinaria.html",
   "unidades": [
@@ -11056,6 +11266,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "268-ssoil-energy",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/268-ssoil-energy.html",
   "unidades": [
@@ -11101,6 +11312,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "269-alvopetro",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/269-alvopetro.html",
   "unidades": [
@@ -11146,6 +11358,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "271-acrinor",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/271-acrinor.html",
   "unidades": [
@@ -11182,6 +11395,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "280-lanxess",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/280-lanxess.html",
   "unidades": [
@@ -11233,6 +11447,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "290-messer-gases",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/290-messer-gases.html",
   "unidades": [
@@ -11269,6 +11484,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "299-wood",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/299-wood.html",
   "unidades": [
@@ -11305,7 +11521,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 9
+  "n_vagas": 310
  },
  {
   "id": 300,
@@ -11320,6 +11536,7 @@
   "cargos2": null,
   "pn": 2,
   "ua": 2022,
+  "na": "A1",
   "slug": "300-bram-offshore-edison-chouest",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/300-bram-offshore-edison-chouest.html",
   "unidades": [
@@ -11386,6 +11603,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2024,
+  "na": "A1",
   "slug": "301-wilson-sons",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/301-wilson-sons.html",
   "unidades": [
@@ -11440,6 +11658,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "303-trident-energy",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/303-trident-energy.html",
   "unidades": [
@@ -11491,6 +11710,7 @@
   "cargos2": null,
   "pn": 1,
   "ua": 2022,
+  "na": "A1",
   "slug": "304-ge-vernova-ex-ge-power",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/304-ge-vernova-ex-ge-power.html",
   "unidades": [
@@ -11533,7 +11753,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 2
+  "n_vagas": 7
  },
  {
   "id": 305,
@@ -11548,6 +11768,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "305-grupo-ep",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/305-grupo-ep.html",
   "unidades": [
@@ -11617,6 +11838,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "306-mipe-construcoes-e-montagens",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/306-mipe-construcoes-e-montagens.html",
   "unidades": [
@@ -11668,6 +11890,7 @@
   "cargos2": null,
   "pn": 3,
   "ua": 2024,
+  "na": "A2",
   "slug": "307-confab-tenaris-confab",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/307-confab-tenaris-confab.html",
   "unidades": [
@@ -11713,6 +11936,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "308-nts-nova-transportadora-do-sudeste",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/308-nts-nova-transportadora-do-sudeste.html",
   "unidades": [
@@ -11755,6 +11979,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "309-acamim",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/309-acamim.html",
   "unidades": [
@@ -11791,6 +12016,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "310-asgaard-bourbon",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/310-asgaard-bourbon.html",
   "unidades": [
@@ -11836,6 +12062,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "311-astromaritima",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/311-astromaritima.html",
   "unidades": [
@@ -11872,6 +12099,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "312-baru-offshore",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/312-baru-offshore.html",
   "unidades": [
@@ -11926,6 +12154,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "313-bj-services",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/313-bj-services.html",
   "unidades": [
@@ -11952,6 +12181,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "314-breeze-servicos",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/314-breeze-servicos.html",
   "unidades": [
@@ -11997,6 +12227,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "315-cis-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/315-cis-brasil.html",
   "unidades": [
@@ -12042,6 +12273,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "316-cbo",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/316-cbo.html",
   "unidades": [
@@ -12078,6 +12310,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "317-norskan",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/317-norskan.html",
   "unidades": [
@@ -12114,6 +12347,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "318-maersk-supply-service",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/318-maersk-supply-service.html",
   "unidades": [
@@ -12140,6 +12374,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "319-solstad",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/319-solstad.html",
   "unidades": [
@@ -12176,6 +12411,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "320-flumar",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/320-flumar.html",
   "unidades": [
@@ -12212,6 +12448,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "321-posidonia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/321-posidonia.html",
   "unidades": [
@@ -12257,6 +12494,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "322-pacific-ship-chandler",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/322-pacific-ship-chandler.html",
   "unidades": [
@@ -12302,6 +12540,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "323-rs-navegacao",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/323-rs-navegacao.html",
   "unidades": [
@@ -12347,6 +12586,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "324-sealion-cargo",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/324-sealion-cargo.html",
   "unidades": [
@@ -12373,6 +12613,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "325-perenco",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/325-perenco.html",
   "unidades": [
@@ -12418,6 +12659,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "326-alphatec",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/326-alphatec.html",
   "unidades": [
@@ -12463,6 +12705,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "327-amsouza",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/327-amsouza.html",
   "unidades": [
@@ -12508,6 +12751,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "328-seachiller",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/328-seachiller.html",
   "unidades": [
@@ -12553,6 +12797,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "329-alfa-solucoes-termicas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/329-alfa-solucoes-termicas.html",
   "unidades": [
@@ -12598,6 +12843,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "330-fusao-offshore",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/330-fusao-offshore.html",
   "unidades": [
@@ -12634,6 +12880,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "331-relyon-nutec",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/331-relyon-nutec.html",
   "unidades": [
@@ -12679,6 +12926,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "332-applus",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/332-applus.html",
   "unidades": [
@@ -12724,6 +12972,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "333-bureau-veritas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/333-bureau-veritas.html",
   "unidades": [
@@ -12760,6 +13009,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "334-dnv",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/334-dnv.html",
   "unidades": [
@@ -12811,6 +13061,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "335-abs-american-bureau-of-shipping",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/335-abs-american-bureau-of-shipping.html",
   "unidades": [
@@ -12841,7 +13092,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 13
+  "n_vagas": 42
  },
  {
   "id": 336,
@@ -12856,6 +13107,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "336-lloyd-s-register",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/336-lloyd-s-register.html",
   "unidades": [
@@ -12892,6 +13144,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "337-qualitech",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/337-qualitech.html",
   "unidades": [
@@ -12937,6 +13190,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "338-rcq",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/338-rcq.html",
   "unidades": [
@@ -12982,6 +13236,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "339-codimar",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/339-codimar.html",
   "unidades": [
@@ -13018,6 +13273,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "340-braslectra",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/340-braslectra.html",
   "unidades": [
@@ -13054,6 +13310,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "341-petrogotas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/341-petrogotas.html",
   "unidades": [
@@ -13099,6 +13356,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "342-engevix",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/342-engevix.html",
   "unidades": [
@@ -13135,6 +13393,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "343-enseada",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/343-enseada.html",
   "unidades": [
@@ -13171,6 +13430,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "344-abz",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/344-abz.html",
   "unidades": [
@@ -13216,6 +13476,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "345-aldelia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/345-aldelia.html",
   "unidades": [
@@ -13261,6 +13522,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "346-rb-rh",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/346-rb-rh.html",
   "unidades": [
@@ -13306,6 +13568,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "347-brunel",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/347-brunel.html",
   "unidades": [
@@ -13342,6 +13605,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "348-adecco",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/348-adecco.html",
   "unidades": [
@@ -13378,6 +13642,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "349-michael-page",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/349-michael-page.html",
   "unidades": [
@@ -13414,6 +13679,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "350-robert-half",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/350-robert-half.html",
   "unidades": [
@@ -13450,6 +13716,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "351-hays",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/351-hays.html",
   "unidades": [
@@ -13486,6 +13753,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "352-page-personnel",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/352-page-personnel.html",
   "unidades": [
@@ -13522,6 +13790,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "353-randstad",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/353-randstad.html",
   "unidades": [
@@ -13558,6 +13827,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "354-manpower",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/354-manpower.html",
   "unidades": [
@@ -13584,6 +13854,7 @@
   "cargos2": null,
   "pn": 3,
   "ua": 2026,
+  "na": "A2",
   "slug": "355-chc-do-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/355-chc-do-brasil.html",
   "unidades": [
@@ -13626,6 +13897,7 @@
   "cargos2": null,
   "pn": 3,
   "ua": 2024,
+  "na": "A2",
   "slug": "356-brasil-port",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/356-brasil-port.html",
   "unidades": [
@@ -13662,6 +13934,7 @@
   "cargos2": null,
   "pn": 2,
   "ua": 2024,
+  "na": "A2",
   "slug": "357-marine-production-systems-do-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/357-marine-production-systems-do-brasil.html",
   "unidades": [
@@ -13710,6 +13983,7 @@
   "cargos2": "Administrative Intern; Almoxarife Auxiliary; Analista de Contratos Pleno; Apprentice; Especialista Tributário (Reforma Tributária e SAP S/4HANA); IT Business Partner (Tax Solutions Brazil); Intern; Intern Commercial & Market Development– LATAM; Intern Quality; Latam HV System Analyst (+5 outras; 15 no total)",
   "pn": 2,
   "ua": 2024,
+  "na": "A2",
   "slug": "358-prysmian-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/358-prysmian-brasil.html",
   "unidades": [
@@ -13752,7 +14026,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 24
+  "n_vagas": 25
  },
  {
   "id": 359,
@@ -13767,6 +14041,7 @@
   "cargos2": null,
   "pn": 3,
   "ua": 2024,
+  "na": "A2",
   "slug": "359-dorf-ketal-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/359-dorf-ketal-brasil.html",
   "unidades": [
@@ -13809,6 +14084,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "360-techocean",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/360-techocean.html",
   "unidades": [],
@@ -13828,6 +14104,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "361-mde",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/361-mde.html",
   "unidades": [],
@@ -13847,6 +14124,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "362-maersk",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/362-maersk.html",
   "unidades": [],
@@ -13866,6 +14144,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "363-friboi-jbs",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/363-friboi-jbs.html",
   "unidades": [],
@@ -13880,7 +14159,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 175
+  "n_vagas": 361
  },
  {
   "id": 364,
@@ -13895,6 +14174,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": null,
   "pagina": null,
   "unidades": [],
@@ -13914,6 +14194,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "365-ideal-work",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/365-ideal-work.html",
   "unidades": [],
@@ -13933,6 +14214,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "366-loquen",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/366-loquen.html",
   "unidades": [],
@@ -13952,6 +14234,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "367-priner",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/367-priner.html",
   "unidades": [],
@@ -13971,6 +14254,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "368-zarpa",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/368-zarpa.html",
   "unidades": [],
@@ -13990,6 +14274,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "369-kaefer",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/369-kaefer.html",
   "unidades": [],
@@ -14019,6 +14304,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "370-tranship",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/370-tranship.html",
   "unidades": [],
@@ -14038,6 +14324,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "371-consorcio-hc4-heftos-colares-linhares",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/371-consorcio-hc4-heftos-colares-linhares.html",
   "unidades": [],
@@ -14057,6 +14344,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "372-consorcio-hc2-heftos",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/372-consorcio-hc2-heftos.html",
   "unidades": [],
@@ -14076,6 +14364,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": null,
   "pagina": null,
   "unidades": [],
@@ -14095,6 +14384,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "374-bsm",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/374-bsm.html",
   "unidades": [],
@@ -14114,6 +14404,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "375-atlantic-ocean",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/375-atlantic-ocean.html",
   "unidades": [],
@@ -14133,6 +14424,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "376-west-group",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/376-west-group.html",
   "unidades": [],
@@ -14152,6 +14444,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "377-viana-offshore",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/377-viana-offshore.html",
   "unidades": [],
@@ -14171,6 +14464,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "378-r2-telecom",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/378-r2-telecom.html",
   "unidades": [],
@@ -14190,6 +14484,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "379-solutic",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/379-solutic.html",
   "unidades": [],
@@ -14209,6 +14504,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "380-naltic",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/380-naltic.html",
   "unidades": [],
@@ -14228,6 +14524,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "381-granservices",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/381-granservices.html",
   "unidades": [],
@@ -14247,6 +14544,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "382-hirsa",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/382-hirsa.html",
   "unidades": [],
@@ -14266,6 +14564,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "383-grupo-neffa",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/383-grupo-neffa.html",
   "unidades": [],
@@ -14285,6 +14584,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "384-accerth",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/384-accerth.html",
   "unidades": [],
@@ -14304,6 +14604,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "385-csn-mineracao",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/385-csn-mineracao.html",
   "unidades": [],
@@ -14323,6 +14624,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "386-instituto-parana",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/386-instituto-parana.html",
   "unidades": [],
@@ -14342,6 +14644,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": null,
   "pagina": null,
   "unidades": [],
@@ -14361,6 +14664,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": null,
   "pagina": null,
   "unidades": [],
@@ -14380,6 +14684,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": null,
   "pagina": null,
   "unidades": [],
@@ -14399,6 +14704,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "390-forship",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/390-forship.html",
   "unidades": [],
@@ -14418,6 +14724,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "391-gp-service-offshore",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/391-gp-service-offshore.html",
   "unidades": [],
@@ -14437,6 +14744,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "392-hypneumat",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/392-hypneumat.html",
   "unidades": [],
@@ -14456,6 +14764,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "393-ib-ndt-engenharia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/393-ib-ndt-engenharia.html",
   "unidades": [],
@@ -14475,6 +14784,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "394-v-group",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/394-v-group.html",
   "unidades": [],
@@ -14494,6 +14804,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "395-ag3-solutions",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/395-ag3-solutions.html",
   "unidades": [],
@@ -14513,6 +14824,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "396-grupo-bk",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/396-grupo-bk.html",
   "unidades": [],
@@ -14532,6 +14844,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "397-texcal",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/397-texcal.html",
   "unidades": [],
@@ -14551,6 +14864,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "398-grsa",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/398-grsa.html",
   "unidades": [],
@@ -14570,6 +14884,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "399-shell-life",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/399-shell-life.html",
   "unidades": [],
@@ -14589,6 +14904,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "400-fireng",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/400-fireng.html",
   "unidades": [],
@@ -14608,6 +14924,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "401-conmec-industrial",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/401-conmec-industrial.html",
   "unidades": [],
@@ -14627,6 +14944,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "402-grupo-fast",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/402-grupo-fast.html",
   "unidades": [],
@@ -14646,6 +14964,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "403-nordeste-emergencias",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/403-nordeste-emergencias.html",
   "unidades": [],
@@ -14665,6 +14984,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "404-ambev",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/404-ambev.html",
   "unidades": [],
@@ -14679,7 +14999,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 66
+  "n_vagas": 381
  },
  {
   "id": 405,
@@ -14694,6 +15014,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "405-open-sea-catering",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/405-open-sea-catering.html",
   "unidades": [],
@@ -14713,6 +15034,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "406-mse-log",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/406-mse-log.html",
   "unidades": [],
@@ -14732,6 +15054,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": null,
   "pagina": null,
   "unidades": [],
@@ -14751,6 +15074,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": null,
   "pagina": null,
   "unidades": [],
@@ -14770,6 +15094,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "409-vli-logistica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/409-vli-logistica.html",
   "unidades": [],
@@ -14799,6 +15124,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "410-jsl",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/410-jsl.html",
   "unidades": [],
@@ -14813,7 +15139,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 23
+  "n_vagas": 128
  },
  {
   "id": 411,
@@ -14828,6 +15154,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "411-tegma",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/411-tegma.html",
   "unidades": [],
@@ -14857,6 +15184,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "412-log-in-logistica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/412-log-in-logistica.html",
   "unidades": [],
@@ -14886,6 +15214,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": null,
   "pagina": null,
   "unidades": [],
@@ -14915,6 +15244,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": null,
   "pagina": null,
   "unidades": [],
@@ -14944,6 +15274,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "415-rumo-logistica",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/415-rumo-logistica.html",
   "unidades": [],
@@ -14973,6 +15304,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "416-hidrovias-do-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/416-hidrovias-do-brasil.html",
   "unidades": [],
@@ -15002,6 +15334,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "417-engeman",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/417-engeman.html",
   "unidades": [],
@@ -15031,6 +15364,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A1",
   "slug": "418-vertical-group",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/418-vertical-group.html",
   "unidades": [],
@@ -15060,6 +15394,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "419-votorantim-cimentos",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/419-votorantim-cimentos.html",
   "unidades": [],
@@ -15074,7 +15409,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 46
+  "n_vagas": 89
  },
  {
   "id": 420,
@@ -15089,6 +15424,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "420-arcelormittal-tubarao",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/420-arcelormittal-tubarao.html",
   "unidades": [],
@@ -15103,7 +15439,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 34
+  "n_vagas": 64
  },
  {
   "id": 421,
@@ -15118,6 +15454,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "421-arcelormittal-tuper",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/421-arcelormittal-tuper.html",
   "unidades": [],
@@ -15132,7 +15469,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 6
+  "n_vagas": 13
  },
  {
   "id": 422,
@@ -15147,6 +15484,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "422-usiminas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/422-usiminas.html",
   "unidades": [],
@@ -15161,7 +15499,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 2
+  "n_vagas": 6
  },
  {
   "id": 423,
@@ -15176,6 +15514,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "423-csn-siderurgia",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/423-csn-siderurgia.html",
   "unidades": [],
@@ -15190,7 +15529,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 13
+  "n_vagas": 43
  },
  {
   "id": 424,
@@ -15205,6 +15544,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "424-cba",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/424-cba.html",
   "unidades": [],
@@ -15219,7 +15559,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 16
+  "n_vagas": 21
  },
  {
   "id": 425,
@@ -15234,6 +15574,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "425-suzano",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/425-suzano.html",
   "unidades": [],
@@ -15248,7 +15589,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 25
+  "n_vagas": 56
  },
  {
   "id": 426,
@@ -15263,6 +15604,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "426-eldorado-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/426-eldorado-brasil.html",
   "unidades": [],
@@ -15286,7 +15628,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 15
+  "n_vagas": 46
  },
  {
   "id": 427,
@@ -15301,6 +15643,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "427-dexco",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/427-dexco.html",
   "unidades": [],
@@ -15315,7 +15658,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 17
+  "n_vagas": 66
  },
  {
   "id": 428,
@@ -15330,6 +15673,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "428-minerva-foods",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/428-minerva-foods.html",
   "unidades": [],
@@ -15344,7 +15688,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 6
+  "n_vagas": 28
  },
  {
   "id": 429,
@@ -15359,6 +15703,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A0",
   "slug": "429-raizen",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/429-raizen.html",
   "unidades": [],
@@ -15373,7 +15718,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 141
+  "n_vagas": 254
  },
  {
   "id": 430,
@@ -15388,6 +15733,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "430-grupo-piracanjuba",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/430-grupo-piracanjuba.html",
   "unidades": [],
@@ -15402,7 +15748,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 52
+  "n_vagas": 106
  },
  {
   "id": 431,
@@ -15417,6 +15763,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "431-mondelez-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/431-mondelez-brasil.html",
   "unidades": [],
@@ -15440,7 +15787,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 9
+  "n_vagas": 27
  },
  {
   "id": 432,
@@ -15455,6 +15802,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "432-volkswagen-do-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/432-volkswagen-do-brasil.html",
   "unidades": [],
@@ -15469,7 +15817,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 3
+  "n_vagas": 15
  },
  {
   "id": 433,
@@ -15484,6 +15832,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "433-scania-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/433-scania-brasil.html",
   "unidades": [],
@@ -15498,7 +15847,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 1
+  "n_vagas": 10
  },
  {
   "id": 434,
@@ -15513,6 +15862,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "434-general-motors-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/434-general-motors-brasil.html",
   "unidades": [],
@@ -15527,7 +15877,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 5
+  "n_vagas": 25
  },
  {
   "id": 435,
@@ -15542,6 +15892,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "435-weg",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/435-weg.html",
   "unidades": [],
@@ -15556,7 +15907,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 39
+  "n_vagas": 77
  },
  {
   "id": 436,
@@ -15571,6 +15922,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "436-marcopolo",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/436-marcopolo.html",
   "unidades": [],
@@ -15585,7 +15937,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 3
+  "n_vagas": 11
  },
  {
   "id": 437,
@@ -15600,6 +15952,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "437-randoncorp",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/437-randoncorp.html",
   "unidades": [],
@@ -15614,7 +15967,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 57
+  "n_vagas": 116
  },
  {
   "id": 438,
@@ -15629,6 +15982,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A3",
   "slug": "438-simpress",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/438-simpress.html",
   "unidades": [],
@@ -15643,7 +15997,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 24
+  "n_vagas": 51
  },
  {
   "id": 439,
@@ -15658,6 +16012,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "439-gertec",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/439-gertec.html",
   "unidades": [],
@@ -15672,7 +16027,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 13
+  "n_vagas": 29
  },
  {
   "id": 440,
@@ -15687,6 +16042,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "440-grendene",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/440-grendene.html",
   "unidades": [],
@@ -15701,7 +16057,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 6
+  "n_vagas": 21
  },
  {
   "id": 441,
@@ -15716,6 +16072,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "441-grupo-s2-redley-kenner",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/441-grupo-s2-redley-kenner.html",
   "unidades": [],
@@ -15730,7 +16087,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 5
+  "n_vagas": 15
  },
  {
   "id": 442,
@@ -15745,6 +16102,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "442-alpargatas-havaianas",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/442-alpargatas-havaianas.html",
   "unidades": [],
@@ -15759,7 +16117,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 39
+  "n_vagas": 92
  },
  {
   "id": 443,
@@ -15774,8 +16132,9 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
-  "slug": null,
-  "pagina": null,
+  "na": "A2",
+  "slug": "443-hypera-pharma",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/443-hypera-pharma.html",
   "unidades": [],
   "canais": [
    [
@@ -15788,7 +16147,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 10
  },
  {
   "id": 444,
@@ -15803,6 +16162,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "444-natura-co",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/444-natura-co.html",
   "unidades": [],
@@ -15817,7 +16177,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 19
+  "n_vagas": 71
  },
  {
   "id": 445,
@@ -15832,6 +16192,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "445-grupo-boticario",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/445-grupo-boticario.html",
   "unidades": [],
@@ -15846,7 +16207,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 3
+  "n_vagas": 180
  },
  {
   "id": 446,
@@ -15861,6 +16222,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "446-grupo-herval",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/446-grupo-herval.html",
   "unidades": [],
@@ -15875,7 +16237,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 2
+  "n_vagas": 19
  },
  {
   "id": 447,
@@ -15890,6 +16252,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "447-mercedes-benz-caminhoes-e-onibus",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/447-mercedes-benz-caminhoes-e-onibus.html",
   "unidades": [],
@@ -15904,7 +16267,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 6
+  "n_vagas": 10
  },
  {
   "id": 448,
@@ -15919,6 +16282,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "448-renault-do-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/448-renault-do-brasil.html",
   "unidades": [],
@@ -15933,7 +16297,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 8
+  "n_vagas": 24
  },
  {
   "id": 449,
@@ -15948,6 +16312,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "449-caoa",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/449-caoa.html",
   "unidades": [],
@@ -15962,7 +16327,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 3
+  "n_vagas": 20
  },
  {
   "id": 450,
@@ -15977,6 +16342,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "450-lactalis-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/450-lactalis-brasil.html",
   "unidades": [],
@@ -15991,7 +16357,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 2
+  "n_vagas": 20
  },
  {
   "id": 451,
@@ -16006,6 +16372,7 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
+  "na": "A2",
   "slug": "451-valeo-brasil",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/451-valeo-brasil.html",
   "unidades": [],
@@ -16020,7 +16387,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 1
+  "n_vagas": 9
  },
  {
   "id": 452,
@@ -16035,8 +16402,9 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
-  "slug": null,
-  "pagina": null,
+  "na": "A2",
+  "slug": "452-coca-cola-femsa-brasil",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/452-coca-cola-femsa-brasil.html",
   "unidades": [],
   "canais": [
    [
@@ -16049,6 +16417,6 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 20
  }
 ]
