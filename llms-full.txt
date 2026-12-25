@@ -1,9 +1,9 @@
 # Vagas no Brasil — leituras entre 13/10/2026 e 25/12/2026
 
-3232 vagas; formato: título | empresa | local | publicada | link oficial
+3238 vagas; formato: título | empresa | local | publicada | link oficial
 
 
-## São Paulo (874)
+## São Paulo (873)
 
 - Mecânico / São Bernardo do Campo / SP | Tecnogera | São Bernardo do Campo, SP | 23/12/2026 | https://tecnogera.gupy.io/jobs/12962076
 - Auxiliar Administrativo Aprendiz | INDORAMA | Mauá, SP | 23/12/2026 | https://ivlglobaliod.wd1.myworkdayjobs.com/Indovinya/job/Mau-SP/Auxiliar-Administrativo-Aprendiz_JR101691
@@ -225,7 +225,6 @@
 - Coordenador(a) de Projetos e Interferências | Andrade Gutierrez | São Paulo, SP | 14/12/2026 | https://andradegutierrez.gupy.io/jobs/12995002
 - Estagiário de Engenharia / Qualidade | Andrade Gutierrez | São Paulo, SP | 14/12/2026 | https://andradegutierrez.gupy.io/jobs/12962139
 - Estagiário de Suprimentos | Andrade Gutierrez | São Paulo, SP | 14/12/2026 | https://andradegutierrez.gupy.io/jobs/12961723
-- TECNICO DE ENFERMAGEM | JSL | Lençóis Paulista, SP | 14/12/2026 | https://jsl.gupy.io/jobs/12428901
 - Operador de Produção I | Friboi/JBS | Jundiaí, SP | 14/12/2026 | https://grupojbs.gupy.io/jobs/13031037
 - Supervisor de Produção- Operação Especializada (Nuporanga/SP) - Seara | Friboi/JBS | Nuporanga, SP | 14/12/2026 | https://grupojbs.gupy.io/jobs/13023845
 - Ambev / Técnico(a) de Segurança do Trabalho - F. Jaguariúna | Ambev | Jaguariúna, SP | 14/12/2026 | https://ambev.gupy.io/jobs/13026790
@@ -262,7 +261,6 @@
 - Ajudante de Carga e Descarga - Paulínia/SP | Copa Energia / Liquigás | Paulínia, SP | 10/12/2026 | https://carreirascopaenergia.gupy.io/jobs/13014517
 - Jovem Aprendiz I Ribeirão Preto | Supergasbrás | Ribeirão Preto, SP | 10/12/2026 | https://supergasbras.gupy.io/jobs/13015216
 - Supervisor de Processos | Friboi/JBS | Lins, SP | 10/12/2026 | https://grupojbs.gupy.io/jobs/13017191
-- Técnico de Enfermagem - (Amparo/SP) - Seara | Friboi/JBS | Amparo, SP | 10/12/2026 | https://grupojbs.gupy.io/jobs/13014555
 - Engenheiro(a) Segurança Processos Sênior - Unidade Tarumã | Raízen | Tarumã, SP | 10/12/2026 | https://genteraizen.gupy.io/jobs/12995374
 - Instrumentista Sênior - Unidade Costa Pinto | Raízen | Piracicaba, SP | 10/12/2026 | https://genteraizen.gupy.io/jobs/13015443
 - Operador(a) Produção Açúcar III - Unidade Rafard | Raízen | Rafard, SP | 10/12/2026 | https://genteraizen.gupy.io/jobs/13017029
@@ -449,6 +447,7 @@
 - Médico do Trabalho | O Engenharia / Actemium (Vinci) | Cubatão, SP | 25/11/2026 | https://vinci-energies.gupy.io/jobs/12943836
 - Técnico(a) de Manutenção Jr | Petrobras Distribuidora / Vibra | Barueri, SP | 25/11/2026 | https://vibraenergia.gupy.io/jobs/12946452
 - Técnico(a) de Manutenção Jr | Petrobras Distribuidora / Vibra | São Paulo, SP | 25/11/2026 | https://vibraenergia.gupy.io/jobs/12946457
+- Aux Produção Industrial | Raízen | Valparaíso, SP | 25/11/2026 | https://genteraizen.gupy.io/jobs/12783890
 - Mecânico Manutenção Automotiva Sênior | Raízen | Morro Agudo, SP | 25/11/2026 | https://genteraizen.gupy.io/jobs/12854399
 - Operador(a) Limpeza Operativa | Raízen | Igarapava, SP | 25/11/2026 | https://genteraizen.gupy.io/jobs/12878484
 - Analista de Engenharia de Processos Sênior | Dexco | Jundiaí, SP | 25/11/2026 | https://dexco.gupy.io/jobs/12895140
@@ -880,7 +879,7 @@
 - ENGENHEIRO DE AUTOMAÇÃO SR I Alumínio - SP Presencial Período Integral 1 Posição Efetivo – CLT 15 dez | Bureau Veritas | Alumínio - SP | sem data | https://bureauveritasbrasil.pandape.infojobs.com.br/Detail/4032362
 - OPERADOR DE MAQUINAS OPERATRIZES | Engeman | Paulínia - SP | sem data | https://talentosengeman.rhgestor.com.br/vagas/detalhes/GNWQaaI24050pHEGhMp
 
-## Rio de Janeiro (615)
+## Rio de Janeiro (614)
 
 - Auditor Pleno / Rio de Janeiro, RJ | Wilson Sons | Rio de Janeiro, RJ | 23/12/2026 | https://wilsonsons.gupy.io/jobs/13072148
 - Eletromecânico de Manutenção | Bauminas | Rio de Janeiro, RJ | 23/12/2026 | https://grupobauminas.gupy.io/jobs/13061833
@@ -1180,7 +1179,6 @@
 - VAGAS ABERTAS na Heftos | Complexo de Energias Boaventura (ex-COMPERJ) | Itaboraí, RJ | 04/11/2026 | 
 - VAGAS ABERTAS na Heftos | Consórcio HC2 (Heftos) | Itaboraí, RJ | 04/11/2026 | 
 - LÍDER DE DISCIPLINA DE PROCESSO | Monto Industrial | Rio de Janeiro, RJ | 04/11/2026 | https://grupomonto.gupy.io/jobs/12832360
-- Técnico de Enfermagem do Trabalho I Duque de Caxias RJ - Seara | Friboi/JBS | Duque de Caxias, RJ | 04/11/2026 | https://grupojbs.gupy.io/jobs/12833280
 - Data Governance Specialist | NOV (National Oilwell Varco) | Sao Joao da Barra, RJ, Brasil | 03/11/2026 | https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/44913
 - 2º Oficial de Náutica | Log-In Logística | Rio de Janeiro, RJ | 03/11/2026 | https://loginlogistica.gupy.io/jobs/12825794
 - AMBEV / Supervisor(a) de Envase - Segurança (Filial Cachoeiras de Macacu) | Ambev | Cachoeiras de Macacu, RJ | 03/11/2026 | https://ambev.gupy.io/jobs/12787608
@@ -1498,6 +1496,239 @@
 - PINTOR ESCALADOR | Vertical Group | Rio das Ostras - RJ | sem data | https://verticalgroup.rhgestor.com.br/vagas/detalhes/dnRbZd3199200rPnmH2g
 - INSPETOR DE QUALIDADE ESCALADOR | Vertical Group | Rio das Ostras - RJ | sem data | https://verticalgroup.rhgestor.com.br/vagas/detalhes/Jws0gGW199200h1k9G1h
 
+## UF não identificada (230)
+
+- Senior Environmental Analyst | Baker Hughes | BR-RJ-NITEROI-PRACA ALCIDES PEREIRA | 23/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-NITEROI-PRACA-ALCIDES-PEREIRA/Senior-Environmental-Analyst_R172720
+- Assistente Administrativo Fospar - Paranaguá/PR | Fosfértil / Mosaic | BR - Fospar | 23/12/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Fospar/Assistente-Administrativo-Fospar---Paranagu-PR_65303
+- Senior Sales Manager | Baker Hughes | BR-SP-CAMPINAS-RUA MANUEL THOMAZ 245 | 22/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-SP-CAMPINAS-RUA-MANUEL-THOMAZ-245/Senior-Sales-Manager_R175269
+- Pessoa Estagiária em Engenharia de Manutenção | Air Liquide | Brazil, Paulinia | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Paulinia/Pessoa-Estagiria-em-Engenharia-de-Manuteno_R10107753
+- PESSOA ESTAGIARIA COMERCIAL | Air Liquide | Brazil, Contagem | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Contagem/PESSOA-ESTAGIARIA-COMERCIAL_R10105401
+- AGENTE DE CONTROLE DE ATIVOS | Air Liquide | Brazil, Contagem | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Contagem/AGENTE-DE-CONTROLE-DE-ATIVOS_R10095866
+- Electronic Technician | Transocean | Talent Pool - Brazil | 22/12/2026 | https://deepwater.wd1.myworkdayjobs.com/BrazilExternalCareerSite/job/Talent-Pool---Brazil/Electronic-Technician_R111940-1
+- Sourcing Specialist – NPI & ITO | Baker Hughes | BR-RJ-RIO DE JANEIRO-RETIC-ILHA DO FUNDAO, R.36, 2757 | 21/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-RETIC-ILHA-DO-FUNDAO-R36-2757/Sourcing-Specialist---NPI---ITO_R172434
+- OPERADOR FLUXOS FISICOS III | Renault do Brasil | São José dos Pinhais | 21/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/OPERADOR-FLUXOS-FISICOS-III_JOBREQ_50285934
+- Supervisor(a) de Produção Fospar - Paranaguá/PR | Fosfértil / Mosaic | BR - Fospar | 18/12/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Fospar/Supervisor-a--de-Produo-Fospar---Paranagu-PR_65635
+- OPERADOR DE CNC I (OFE - Flexible Pipe Systems Offshore) | Baker Hughes | BR-RJ-NITEROI-PRACA ALCIDES PEREIRA | 18/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-NITEROI-PRACA-ALCIDES-PEREIRA/OPERADOR-DE-CNC-I--OFE---Flexible-Pipe-Systems-Offshore-_R172611-1
+- Operador(a) | Dow Química | Bahia Blanca (ARG) | 17/12/2026 | https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Bahia-Blanca-ARG/Operador-a-_R2067318
+- Lider De Operacoes Vitalaire - Aparecida de Goiânia | Air Liquide | Brazil, Aparecida de Goiânia | 17/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Aparecida-de-Goinia/Lider-De-Operacoes-Vitalaire---Aparecida-de-Goinia_R10107039
+- Technical Support Specialist | Baker Hughes | BR-RJ-MACAE-BELA VISTA-AREA 19, 1600 | 17/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-BELA-VISTA-AREA-19-1600/Technical-Support-Specialist_R173041
+- Técnico de Manutenção I ADR - Utilidades (Afirmativa para Pessoa com Deficiência) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-I-ADR---Utilidades--Afirmativa-para-Pessoa-com-Deficincia-_JR41197
+- OPERADOR DE MANUTENÇÃO - SERTÃOZINHO/SP | Air Liquide | Brazil, Sertãozinho | 16/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Sertozinho/OPERADOR-DE-MANUTENO---SERTOZINHO-SP_R10106646
+- Estágio Laboratório R&D | Valeo Brasil | Campinas | 16/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Laboratrio-R-D_REQ2026084934
+- Engenheiro de Planejamento | O Engenharia / Actemium (Vinci) |  | 14/12/2026 | https://vinci-energies.gupy.io/jobs/13030060
+- Técnico de Manutenção II - ADR | Natura &Co | Natura Murici (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41491
+- Analista Senior de Manutenção e Facilities | Natura &Co | Natura Murici (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Analista-Senior-de-Manuteno-e-Facilities_JR39934
+- Oficial de Manutenção Predial | Natura &Co | Indústria Cajamar (Natura, Brazil) | 11/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Oficial-de-Manuteno-Predial_JR41556
+- Digital Technology Senior Specialist - Software Engineering | Baker Hughes | BR-RJ-RIO DE JANEIRO-VENTURA-AV REPUBLICA DO CHILE 330 | 10/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-VENTURA-AV-REPUBLICA-DO-CHILE-330/Digital-Technology-Senior-Specialist---Software-Engineering_R173682-1
+- Financial Specialist | ARXADA | BR - Salto | 09/12/2026 | https://lsi.wd3.myworkdayjobs.com/Arxada_Careers/job/BR---Salto/Financial-Specialist_R54125
+- Técnico Manutenção II - ADR (Afirmativa para Pessoa com Deficiência) | Natura &Co | HUB Itupeva - Indústria (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/HUB-Itupeva---Indstria-Natura-Brazil/Tcnico-Manuteno-II---ADR--Afirmativa-para-Pessoa-com-Deficincia-_JR41499
+- Técnico de Manutenção I - ADR | Natura &Co | Indústria Cajamar (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-I---ADR_JR41555
+- Operador Técnico Logístico | Natura &Co | Indústria Cajamar (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Operador-Tcnico-Logstico_JR41520-1
+- Técnico Manutenção II - ADR | Natura &Co | HUB Itupeva - Indústria (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/HUB-Itupeva---Indstria-Natura-Brazil/Tcnico-Manuteno-II---ADR_JR41497
+- Estágio em Manutenção | Renault do Brasil | São José dos Pinhais | 09/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Manuteno_JOBREQ_50287718-1
+- Técnico de Manutenção II - ADR (Afirmativa para Pessoa com Deficiência) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 08/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-II---ADR--Afirmativa-para-Pessoa-com-Deficincia-_JR41380
+- Técnico Manutenção I - ADR | Natura &Co | Natura Cabreúva (Natura, Brazil) | 07/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Cabreva-Natura-Brazil/Tcnico-Manuteno-I---ADR_JR41453
+- Técnico de Manutenção II - ADR | Natura &Co | Natura Cabreúva (Natura, Brazil) | 07/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Cabreva-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41399
+- Pessoa Estagiária em Engenharia Mecânica - JUNDIAÍ | Air Liquide | Brazil, Jundiai | 04/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Jundiai/Pessoa-Estagiria-em-Engenharia-Mecnica_R10099604
+- Cased Hole Geoscientist Advisor | Baker Hughes | BR-RJ-MACAE-BELA VISTA-AREA 19, 1600 | 04/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-BELA-VISTA-AREA-19-1600/Cased-Hole-Geoscientist-Advisor_R172695
+- Técnico de Manutenção II - ADR | Natura &Co | Indústria Cajamar (Natura, Brazil) | 04/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41376
+- Estágio em Manutenção Industrial | Renault do Brasil | São José dos Pinhais | 03/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Manuteno-Industrial_JOBREQ_50286379-1
+- Estágio em Qualidade | Renault do Brasil | São José dos Pinhais | 02/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Qualidade_JOBREQ_50289078-1
+- Técnico de Manutenção I | Natura &Co | Natura Murici (Natura, Brazil) | 01/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Tcnico-de-Manuteno-I_JR41075
+- Analista Sênior de Planejamento (Transformação de Atendimento & Produto) | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 30/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Sr-de-Planejamento_JR41358
+- Estágio em Analytics e Indicadores de Qualidade | Renault do Brasil | São José dos Pinhais | 27/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Analytics-e-Indicadores-de-Qualidade_JOBREQ_50288872-1
+- Estágio em Qualidade Industrial | Renault do Brasil | São José dos Pinhais | 27/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Qualidade-Industrial_JOBREQ_50288643-1
+- Pessoa Estagiária em Comercial | Air Liquide | Brazil, Canoas | 26/11/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Canoas/Pessoa-Estagiria-em-Comercial_R10104089
+- Auxiliar de Produção I - Afirmativa para Pessoas com Deficiência | Natura &Co | Benevides (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Benevides-Natura-Brazil/Auxiliar-de-Produo-I---Afirmativa-para-Pessoas-com-Deficincia_JR38260
+- Técnico Qualidade I - Afirmativa para Pessoa com Deficiência | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-Qualidade-I---Afirmativa-para-Pessoa-com-Deficincia_JR37770
+- Analista Pleno de Planejamento de Distribuição (DRP) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Analista-Pleno-de-Planejamento-de-Distribuio--DRP-_JR41012
+- Técnico de Manutenção II ADR | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Tcnico-de-Manuteno-II-ADR_JR40675
+- Técnico Qualidade I | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-Qualidade-I_JR37771
+- Supervisor (a) de Produção - Banco de Talentos / VSA - PE | Mondelez Brasil | Vitoria De Santo Antao, Brazil | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Vitoria-De-Santo-Antao-Brazil/Supervisor--a--de-Produo---Banco-de-Talentos---VSA---PE_R-107779
+- BANCO DE TALENTOS - Operador Fabricação I | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/BANCO-DE-TALENTOS---Operador-Fabricao-I_JOBREQ_50236740
+- BANCO DE TALENTOS - OPERADOR FABRICAÇÃO I - (EXCLUSIVO PARA PCD) | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/BANCO-DE-TALENTOS---OPERADOR-FABRICAO-I----EXCLUSIVO-PARA-PCD-_JOBREQ_50234207
+- ⚓ Venha fazer parte da DOF! | DOF |  | 24/11/2026 | 
+- 📢 OPORTUNIDADE / AUDITOR ANP | Bureau Veritas |  | 24/11/2026 | 
+- Ventura Offshore | Ventura Offshore |  | 24/11/2026 | https://venturaoffshore.inhire.app/vagas
+- AUDITOR ANP | Bureau Veritas |  | 24/11/2026 | 
+- Analista de Comunicação Jr. | OceanPact |  | 24/11/2026 | 
+- Analista de Faturamento Pl | OceanPact |  | 24/11/2026 | 
+- Analista de Inteligência de Mercado Pl. | OceanPact |  | 24/11/2026 | 
+- Analista de Planejamento Financeiro (FP&A) Jr. | OceanPact |  | 24/11/2026 | 
+- Analista de Planejamento Financeiro (FP&A) Pl | OceanPact |  | 24/11/2026 | 
+- Assistente Administrativo - Rio de Janeiro | OceanPact |  | 24/11/2026 | 
+- Assistente de Recrutamento e Seleção | OceanPact |  | 24/11/2026 | 
+- Coordenador de Operações Offshore - Subsea | OceanPact |  | 24/11/2026 | 
+- Coordenador(a) Comercial - Rio de Janeiro | OceanPact |  | 24/11/2026 | 
+- Encarregado de Convés Offshore - Subsea | OceanPact |  | 24/11/2026 | 
+- Engenheiro de Campo Offshore – Subsea | OceanPact |  | 24/11/2026 | 
+- Especialista de Mecânica/T4 - Subsea / Rio de Janeiro | OceanPact |  | 24/11/2026 | 
+- Especialista em Elétrica e Eletrônica - Subsea / Rio de Janeiro | OceanPact |  | 24/11/2026 | 
+- Estagiário de Pesquisa e Desenvolvimento - OceanPact Tech | OceanPact |  | 24/11/2026 | 
+- Estagiário(a) de Compras | OceanPact |  | 24/11/2026 | 
+- Estagiário(a) de Negócios - OceanPact Tech | OceanPact |  | 24/11/2026 | 
+- Estagiário(a) de Organização de Processos - OceanPact Tech | OceanPact |  | 24/11/2026 | 
+- Gerente de Contratos - Subsea - Rio de Janeiro | OceanPact |  | 24/11/2026 | 
+- Gerente de Projetos - Subsea - Rio de Janeiro | OceanPact |  | 24/11/2026 | 
+- Offshore Manager - Subsea | OceanPact |  | 24/11/2026 | 
+- Oficial de Quarto de Náutica | OceanPact |  | 24/11/2026 | 
+- Piloto de ROV - Subsea | OceanPact |  | 24/11/2026 | 
+- Programa Jovem Aprendiz 2026 | OceanPact |  | 24/11/2026 | 
+- Supervisor de Manutenção/PCM - Subsea / Rio de Janeiro (Presencial) | OceanPact |  | 24/11/2026 | 
+- Supervisor de Operação e Manutenção da Planta de Recolhimento e Lançamento | OceanPact |  | 24/11/2026 | 
+- Supervisor de Operações Ambientais Offshore – Geociências | OceanPact |  | 24/11/2026 | 
+- Supervisor(a) de ROV - Subsea | OceanPact |  | 24/11/2026 | 
+- Técnico de Operações ROV - Subsea | OceanPact |  | 24/11/2026 | 
+- Técnico de Segurança do Trabalho - (Offshore) | OceanPact |  | 24/11/2026 | 
+- Coordenador de Operações Offshore (Flotel) | MDE |  | 24/11/2026 | 
+- Pintor de Airless | Priner |  | 24/11/2026 | https://www.canvaqr.com/RGVrKZSlDp
+- Enc. Montagem Andaimes | Priner |  | 24/11/2026 | https://www.canvaqr.com/RGVrKZSlDp
+- Operador Máq. Hidrojato | Priner |  | 24/11/2026 | https://www.canvaqr.com/RGVrKZSlDp
+- Operador Líder | Priner |  | 24/11/2026 | https://www.canvaqr.com/RGVrKZSlDp
+- VAGAS ABERTAS | ZARPA |  | 24/11/2026 | 
+- Vaga para início imediato! | ZARPA |  | 24/11/2026 | 
+- Motorista de Carreta | BSM |  | 24/11/2026 | 
+- Motorista de Caminhão Munck | BSM |  | 24/11/2026 | 
+- Motorista de Caminhão Prancha | BSM |  | 24/11/2026 | 
+- Operador de Guindaste | BSM |  | 24/11/2026 | 
+- Rigger | BSM |  | 24/11/2026 | 
+- Temos oportunidades para diferentes funções em diversas cidades do estado. Confira as vagas disponíveis e venh | R2 Telecom | Vitória | 24/11/2026 | 
+- TÉCNICO DE MEDIÇÃO | Hirsa |  | 24/11/2026 | 
+- Ajudante de Cozinha | Grupo Neffa |  | 24/11/2026 | 
+- Cozinheiro | Grupo Neffa |  | 24/11/2026 | 
+- Taifeiro | Grupo Neffa |  | 24/11/2026 | 
+- Supervisor de Dragagem | CSN Mineração |  | 24/11/2026 | https://site.vagas.com.br/v2841551
+- Operador de Dragagem | CSN Mineração |  | 24/11/2026 | https://site.vagas.com.br/v2841558
+- Operador de Embarcação de Apoio | CSN Mineração |  | 24/11/2026 | https://site.vagas.com.br/v2841561
+- Supervisor de Caldeiraria / Solda | MSE Log |  | 24/11/2026 | 
+- Caldeireiros | MSE Log |  | 24/11/2026 | 
+- Soldadores | MSE Log |  | 24/11/2026 | 
+- Esmerilhadores | MSE Log |  | 24/11/2026 | 
+- Maçariqueiro | MSE Log |  | 24/11/2026 | 
+- ⚓ OPORTUNIDADE DE TRABALHO – PORTO DO RIO/RJ ⚓ | MSE Log |  | 24/11/2026 | 
+- VEM SER TECHOCEAN❤️ 💙 | Techocean |  | 24/11/2026 | 
+- Venha fazer parte de nosso time! | Hirsa |  | 24/11/2026 | 
+- As oportunidades continuam abertas na BSM. Ainda temos vagas disponíveis para quem quer fazer parte do nosso time em dif | BSM |  | 24/11/2026 | 
+- Estamos com oportunidade na CSN Mineração, em Congonhas/MG, para atuação na área de dragagem. Abaixo as vagas disponívei | CSN Mineração |  | 24/11/2026 | https://site.vagas.com.br/v2841551
+- 🚨 Oportunidade / Coordenador de Operações Offshore (Flotel) | MDE |  | 24/11/2026 | 
+- Field Specialist - Mechanical Gas Turbine / Compressors - Brazil | Baker Hughes | BR-RJ-MACAE-ESTRADA DE FAZENDA SAO JOSE DO MUTUM 200 | 24/11/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-ESTRADA-DE-FAZENDA-SAO-JOSE-DO-MUTUM-200/Field-Specialist---Mechanical-Gas-Turbine---Compressors---Brazil_R161361
+- Field Specialist - Controls - Gas Turbine / Compressors | Baker Hughes | BR-RJ-MACAE-ESTRADA DE FAZENDA SAO JOSE DO MUTUM 200 | 24/11/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-ESTRADA-DE-FAZENDA-SAO-JOSE-DO-MUTUM-200/Field-Specialist---Controls---Gas-Turbine---Compressors_R161362
+- ⚙️ OPORTUNIDADE OFFSHORE / TÉCNICO DE MECÂNICA — ALDELIA ⚓🔧 | Aldelia |  | 23/11/2026 | https://www.aldelia.com/pt-br
+-  | Aldelia |  | 23/11/2026 | 
+- Operador de Processo | Forship |  | 23/11/2026 | 
+- Inspetor de Equipamentos Escalador N1 | Forship |  | 23/11/2026 | 
+- Técnico de Segurança do Trabalho | Forship |  | 23/11/2026 | 
+- Caldeireiro | Forship |  | 23/11/2026 | 
+- Montador de Andaimes | Forship |  | 23/11/2026 | 
+- Supervisor de Instrumentação e Automação | Forship |  | 23/11/2026 | 
+- Cozinheiro | Open Sea Catering |  | 23/11/2026 | 
+- Ajudante de Cozinha | Open Sea Catering |  | 23/11/2026 | 
+- Saloneiro | Open Sea Catering |  | 23/11/2026 | 
+- Arrumador | Open Sea Catering |  | 23/11/2026 | 
+- [BANCO DE TALENTOS] Auxiliar de Manutenção - TFO - Macaé/RJ | Perbras |  | 20/11/2026 | https://perbras.gupy.io/jobs/7027866
+- Caldeireiro(a) (com experiência em fabricação e montagem) | Conmec Industrial |  | 19/11/2026 | 
+- Meio Oficial | Conmec Industrial |  | 19/11/2026 | 
+- Soldador(a) | Ib-Ndt Engenharia |  | 18/11/2026 | 
+- Mecânico(a) | Ib-Ndt Engenharia |  | 18/11/2026 | 
+- Caldeireiro(a) | Ib-Ndt Engenharia |  | 18/11/2026 | 
+- Vagas extensivas a Pessoas com Deficiência , promovendo inclusão e diversidade. | Ib-Ndt Engenharia |  | 18/11/2026 | 
+- Funileiro Traçador (Offshore) | KAEFER |  | 18/11/2026 | 
+- Funileiro Montador (Offshore) | KAEFER |  | 18/11/2026 | 
+- 📢 OPORTUNIDADES INDUSTRIAIS / IB-NDT ENGENHARIA 🛠️✨ | Ib-Ndt Engenharia |  | 18/11/2026 | 
+- 🚢 OPORTUNIDADE MARÍTIMA / TAIFEIRO — V.GROUP ⚓👨‍🍳 | V.Group |  | 18/11/2026 | https://vgroup.pinpointhq.com/pt-BR/postings/932bf693-95f5-4992-a569-17f7215293a2
+- Envie seu currículo para o e-mail: [e-mail não publicado] | KAEFER |  | 13/11/2026 | 
+- Maintenance Mechanic | Huntsman | USA - AL - McIntosh | 12/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Maintenance-Mechanic_J-020490
+- OPORTUNIDADES PROFISSIONAIS / GP SERVICE OFFSHORE | Gp Service Offshore |  | 11/11/2026 | 
+- OPORTUNIDADES PROFISSIONAIS / GP SERVICE OFFSHORE | Gp Service Offshore |  | 11/11/2026 | 
+- Altera&Ocyan | Altera & Ocyan |  | 10/11/2026 | https://alteraocyan.gupy.io/job/eyJqb2JJZCI6MTI4NDIyNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?j
+- Se candidate por email ou neste link: https://abzservicos.inhire.app/vagas/4e6a5bc0-aa04-40e2-8b06-5ffb8870620 | ABZ |  | 10/11/2026 | 
+- PINTOR INDUSTRIAL | GranServices |  | 10/11/2026 | 
+- MECÂNICO | GranServices |  | 10/11/2026 | 
+- Realizar serviços técnicos de instrumentação em equipamentos e sistemas | GranServices |  | 10/11/2026 | 
+- cortes, modelagens e acabamentos conforme especificações técnicas. | GranServices |  | 10/11/2026 | 
+- ELETRICISTA | GranServices |  | 10/11/2026 | 
+- TÉCNICO DE MANUTENÇÃO MECÂNICA | GranServices |  | 10/11/2026 | 
+- VINCI Energies | O Engenharia / Actemium (Vinci) |  | 09/11/2026 | https://vinci-energies.gupy.io/
+- Envie seu currículo para o e-mail: [e-mail não publicado] | KAEFER |  | 09/11/2026 | 
+- Vaga via WhatsApp (sem título) | Seatrium / BrasFELS |  | 05/11/2026 | https://seatrium.wd3.myworkdayjobs.com/pt-BR/SeatriumCareers?source=LinkedIn&Location_Country=1a29bb1357b240ab99a2fa755cc87c0e
+- Vaga via WhatsApp (sem título) | Seatrium / BrasFELS |  | 03/11/2026 | https://seatrium.wd3.myworkdayjobs.com/pt-BR/SeatriumCareers?Location_Country=1a29bb1357b240ab99a2fa755cc87c0e
+- Process Engineer | Huntsman | USA - AL - McIntosh | 03/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Process-Engineer_J-020424
+- Process Engineer | Huntsman | USA - AL - McIntosh | 03/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Process-Engineer_J-020428
+- Maintenance Planner | Huntsman | USA - AL - McIntosh | 03/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Maintenance-Planner_J-020394
+- 🚨 ESTAMOS COM OPORTUNIDADES OFFSHORE!🚨 | Techocean |  | 29/10/2026 | 
+- Oportunidade no nosso time! 🚢 A Maersk Training está contratando um(a) Operations Manager para liderar nossas operações  | Maersk |  | 29/10/2026 | https://www.linkedin.com/jobs/view/4482971971/?trackingId=yLyxPQzzRISZt9qp1h4WqQ%3D%3D&openBottomSheet=true&isJobSearch=false&ebsKey=JobDetailBottomSheet4482971971&ebsNS=MemoryNamespace
+- 🚨 OPORTUNIDADE OFFSHORE / TÉCNICO DE SEGURANÇA DO TRABALHO PLENO 🚨 | Techocean |  | 29/10/2026 | 
+- 🚨 OPORTUNIDADE / TÉCNICO EM SEGURANÇA DO TRABALHO – OFFSHORE | Ideal Work |  | 29/10/2026 | 
+- PROJETISTA DE INSTRUMENTAÇÃO | O Engenharia / Actemium (Vinci) |  | 26/10/2026 | https://vinci-energies.gupy.io/jobs/12780906
+- PROJETISTA ELETRICO | O Engenharia / Actemium (Vinci) |  | 26/10/2026 | https://vinci-energies.gupy.io/jobs/12780930
+- Especialista Segurança da Informação - (IAM) / SailPoint | Ipiranga (Ultrapar) |  | 05/10/2026 | https://ipiranga.gupy.io/jobs/12676967
+- Engenheiro(a) Sênior/Especialista de Otimização Global Químicos | Braskem | Brasil | 23/09/2026 | https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7152
+- Banco de Talentos / Maquinista - São Paulo | Rumo Logística |  | 18/09/2026 | https://rumolog.gupy.io/jobs/12531960
+- Banco de Talentos - Afirmativo para Mulheres (abrangência nacional) | Fosfértil / Mosaic | BR - Virtual - Brazil Sales | 14/09/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Virtual---Brazil-Sales/Banco-de-Talentos---Afirmativo-para-Mulheres--abrangncia-nacional-_55939
+- Banco de Talentos Afirmativo para Profissionais com Deficiência - PCD | Fosfértil / Mosaic | BR - Virtual - Brazil Sales | 14/09/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Virtual---Brazil-Sales/Banco-de-Talentos-Exclusivo-para-Profissionais-com-Deficincia---PCD_35768
+- Roustabout - EXCLUSIVE FOR PEOPLE WITH DISABILITIES / VAGA EXCLUSIVA PARA PESSOAS COM DEFICIÊNCIA | Transocean | Talent Pool - Brazil | 14/09/2026 | https://deepwater.wd1.myworkdayjobs.com/BrazilExternalCareerSite/job/Talent-Pool---Brazil/Roustabout---EXCLUSIVE-FOR-PERSONS-WITH-DISABILITIES---VAGA-EXCLUSIVA-PARA-PESSOAS-COM-DEFICINCIA_R110375
+- Consultor(a) Comercial - BANCO DE TALENTOS / GOIÁS | Ultragaz |  | 11/02/2026 | https://vagasultragaz.gupy.io/jobs/10842377
+- Aprendiz Administrativo / Escritórios e Obras OR | Novonor (ex-Odebrecht) |  | 07/10/2025 | https://or.gupy.io/jobs/10051703
+- Consultor(a) Comercial - BANCO DE TALENTOS / PARANÁ | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846296
+- Consultor(a) Comercial - BANCO DE TALENTOS / RIO GRANDE DO SUL | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846373
+- Consultor(a) Comercial - BANCO DE TALENTOS / SANTA CATARINA | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846355
+- Consultor(a) Comercial - BANCO DE TALENTOS / ESPÍRITO SANTO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9625486
+- Consultor(a) Comercial - BANCO DE TALENTOS / MATO GROSSO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9626264
+- Consultor(a) Comercial - BANCO DE TALENTOS / MATO GROSSO DO SUL | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9626221
+- Consultor(a) Comercial - BANCO DE TALENTOS / MINAS GERAIS | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9623634
+- Consultor(a) Comercial - BANCO DE TALENTOS / RIO DE JANEIRO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9625585
+- Pessoa Soldadora Equipamentos Móveis | ArcelorMittal Tubarão | Brasil | 09/06/2025 | https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/27055
+- Banco de Talentos - Afirmativa Pessoas com Deficiencia (PCD) | IBQ |  | 28/05/2025 | https://enaexbrasil.gupy.io/jobs/9245121
+- Banco de talentos  /  Programa de Estágio | Log-In Logística |  | 18/03/2025 | https://loginlogistica.gupy.io/jobs/8825292
+- Banco de Talentos - Omexom Brasil | O Engenharia / Actemium (Vinci) |  | 01/10/2024 | https://vinci-energies.gupy.io/jobs/7899315
+- Banco de Talentos - Engenharia de minas | IBQ |  | 21/06/2024 | https://enaexbrasil.gupy.io/jobs/7347711
+- Banco de Talentos / Marítimos | Wilson Sons |  | 30/01/2024 | https://wilsonsons.gupy.io/jobs/6438342
+- Banco de Talentos - Hidrovias do Brasil | Hidrovias do Brasil |  | 18/09/2023 | https://hidrovias.gupy.io/jobs/5376378
+- 100000 - BANCO DE TALENTOS I EXCLUSIVO MULHERES (TODAS AS LOCALIDADES) | VLI Logística |  | 13/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5153703
+- 100000 - BANCO DE TALENTOS I EXCLUSIVO PCD (TODAS AS LOCALIDADES) | VLI Logística |  | 13/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5153131
+- 100000 - BANCO DE TALENTOS I TODAS AS LOCALIDADES | VLI Logística |  | 10/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5141337
+- Banco de Talentos | Tegma |  | 17/05/2023 | https://tegma.gupy.io/jobs/4817356
+- Aprendiz - Banco de Talentos | Tegma |  | 09/05/2023 | https://tegma.gupy.io/jobs/4781336
+- Banco de Talentos | Andrade Gutierrez |  | 22/12/2022 | https://andradegutierrez.gupy.io/jobs/3743507
+- Banco de Talentos OR - Deixe seu CV conosco | Novonor (ex-Odebrecht) |  | 26/10/2022 | https://or.gupy.io/jobs/3286908
+- Banco de Talentos / Cetrel | Cetrel |  | 10/10/2022 | https://cetrel.gupy.io/jobs/3166186
+- 1 - Banco de Talentos | Oceânica |  | 28/06/2022 | https://sejaoceanica.gupy.io/jobs/2422962
+- Banco de Talentos / Pessoas com Deficiência / PCD | Tecnogera | Brasil | 25/11/2021 | https://tecnogera.gupy.io/jobs/1352204
+- Banco de Talentos / Administrativo | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/831339
+- Banco de Talentos / Comercial | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/831004
+- Banco de Talentos / Operacional | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/830641
+- Banco de Talentos | Wilson Sons |  | 14/06/2020 | https://wilsonsons.gupy.io/jobs/228062
+- Auxiliar de Manutenção Predial | GS Inima Brasil (Triunfo) |  | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/497/auxiliar-de-manutencao-predial
+- Vagas disponíveis | GS Inima Brasil (Triunfo) |  | sem data | https://atracaodetalentos.totvs.app/vagasgsinima
+- INSPETOR DIMENSIONAL | Oil States Industries do Brasil |  | sem data | https://prd-pc1.lg.com.br/Vagas/c/AF830EAE-4184-4BBF-A8ED-A4A9EDEE72B4/p/oilstatescareers/pt-BR/Vaga/Divulgacao?codigo=ryMwFqhEoc0%3d
+- Orçamentista | Oil States Industries do Brasil |  | sem data | https://prd-pc1.lg.com.br/Vagas/c/AF830EAE-4184-4BBF-A8ED-A4A9EDEE72B4/p/oilstatescareers/pt-BR/Vaga/Divulgacao?codigo=DMC6sSq1eaw%3d
+- Assistente Administrativo Operacional | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Marinheiro de Máquinas - recém formado CAAQ-CDM | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Mecânico Marítimo | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Jovem Aprendiz | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Contramestre | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Banco de Talentos | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Condutor de Máquinas | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Banco de Talentos 50+: experiência que gera valor. Todo Brasil Presencial Período Integral 1 Posição Efetivo – CLT 07 out | Milplan Engenharia | Todo o Brasil | sem data | https://milplan-engenhariaconstrucoesemontagens.pandape.infojobs.com.br/Detail/3800663
+- Técnico de Manutenção PL Elétrica (H/M/X) | Rhodia / Solvay | Brazil - Paulinia, BR, 13148-914 | sem data | https://careers.solvay.com/job/Brazil-Paulinia-T%C3%A9cnico-de-Manuten%C3%A7%C3%A3o-PL-El%C3%A9trica-%28HMX%29-13148-914/1350406757/
+- Operational Account Manager | Amcor do Nordeste | Other Locations Cachoerinha, PE, BR, 8000 | sem data | https://jobs-sf.amcor.com/job/Cachoerinha-Operational-Account-Manager-PE-8000/1373165655/
+- Facility Analyst II | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Facility-Analyst-II-MG-79613-001/1380526855/
+- Especialista de Remuneração | Amcor do Nordeste | Other Locations São Paulo/SP, BR, 04711-130 | sem data | https://jobs-sf.amcor.com/job/S%C3%A3o-PauloSP-Especialista-de-Remunera%C3%A7%C3%A3o-04711-130/1370091755/
+- Eletricista Manutencao II (Alta Tensao) | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Eletricista-Manutencao-II-%28Alta-Tensao%29-MG-79613-001/1380166855/
+- Aprendiz Industrial | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Aprendiz-Industrial-MG-79613-001/1378524455/
+- Mecanico Mantencao II | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Mecanico-Mantencao-II-MG-79613-001/1378500155/
+- IT Intern | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-IT-Intern-MG-79613-001/1362370055/
+- Tecnico Eletromecanico | Amcor do Nordeste | Other Locations Manaus, Manaus, BR, 69 048 660 | sem data | https://jobs-sf.amcor.com/job/Manaus-Tecnico-Eletromecanico-Mana-69-048-660/1381917355/
+- Tecnico Mecanico de Manutencao | Amcor do Nordeste | Other Locations Manaus, Manaus, BR, 69 048 660 | sem data | https://jobs-sf.amcor.com/job/Manaus-Tecnico-Mecanico-de-Manutencao-Mana-69-048-660/1381917255/
+- Técnico de Qualidade | Amcor do Nordeste | Other Locations Paranagua, Paranagua, BR, 83212-250 | sem data | https://jobs-sf.amcor.com/job/Paranagua-T%C3%A9cnico-de-Qualidade-Para-83212-250/1378318955/
+- Técnico de Inspeção Sênior (H/M/X) | Rhodia / Solvay | Brazil - Paulinia, BR, 13148-914 | sem data | https://careers.solvay.com/job/Brazil-Paulinia-T%C3%A9cnico-de-Inspe%C3%A7%C3%A3o-S%C3%AAnior-%28HMX%29-13148-914/1380841157/
+- Analista de Dados Sênior - Preferencial PcD | Yara Brasil | Porto Alegre, BR +1 more… | sem data | https://jobs.yara.com/job/Porto-Alegre-Analista-de-Dados-S%C3%AAnior-Preferencial-PcD/1468404233/
+- Operador de Produção III | Amcor do Nordeste | Other Locations Pouso Alegre, MG, BR, 37 557 080 | sem data | https://jobs-sf.amcor.com/job/Pouso-Alegre-Operador-de-Produ%C3%A7%C3%A3o-III-MG-37-557-080/1340330255/
+- Oportunidades para Profissionais de Engenharia / Diversas Vagas Todo Brasil Presencial Período Integral 43 Posições Outros 16 dez | Bureau Veritas | Todo o Brasil | sem data | https://bureauveritasbrasil.pandape.infojobs.com.br/Detail/3751885
+- Especialista/Gerente de Estratégia Comercial e Pricing LATAM. Todo Brasil Presencial Período Integral 1 Posição Efetivo – CLT 26 nov | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/3974201
+- Inspetor de Equipamentos Todo Brasil Presencial Período Integral 96 Posições Efetivo – CLT 13 nov | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/3932839
+- Banco de Talentos Todo Brasil Híbrido Período Integral 1 Posição Efetivo – CLT 26 mar | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/976897
+
 ## Minas Gerais (221)
 
 - 329974 - OPERADORA MULTIMODAL I - EXCLUSIVA MULHERES | VLI Logística | Santa Luzia, MG | 24/12/2026 | https://vli-vagas-externas.gupy.io/jobs/13018517
@@ -1721,230 +1952,6 @@
 - Supervisor Manutenção Araxá - MG Presencial Período Integral 1 Posição Efetivo – CLT 21 dez | Manserv | Araxá - MG | sem data | https://manservoficial.pandape.infojobs.com.br/Detail/4050256
 - Auxiliar Eletricista Araxá - MG Presencial Período Integral 1 Posição Efetivo – CLT 21 dez | Manserv | Araxá - MG | sem data | https://manservoficial.pandape.infojobs.com.br/Detail/4050082
 - Auxiliar de Inspeção Belo Horizonte - MG Presencial Período Integral 1 Posição Efetivo – CLT R$ 200,00 03 set | Applus | Belo Horizonte - MG | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/3686275
-
-## UF não identificada (221)
-
-- Senior Environmental Analyst | Baker Hughes | BR-RJ-NITEROI-PRACA ALCIDES PEREIRA | 23/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-NITEROI-PRACA-ALCIDES-PEREIRA/Senior-Environmental-Analyst_R172720
-- Assistente Administrativo Fospar - Paranaguá/PR | Fosfértil / Mosaic | BR - Fospar | 23/12/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Fospar/Assistente-Administrativo-Fospar---Paranagu-PR_65303
-- Senior Sales Manager | Baker Hughes | BR-SP-CAMPINAS-RUA MANUEL THOMAZ 245 | 22/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-SP-CAMPINAS-RUA-MANUEL-THOMAZ-245/Senior-Sales-Manager_R175269
-- Pessoa Estagiária em Engenharia de Manutenção | Air Liquide | Brazil, Paulinia | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Paulinia/Pessoa-Estagiria-em-Engenharia-de-Manuteno_R10107753
-- PESSOA ESTAGIARIA COMERCIAL | Air Liquide | Brazil, Contagem | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Contagem/PESSOA-ESTAGIARIA-COMERCIAL_R10105401
-- AGENTE DE CONTROLE DE ATIVOS | Air Liquide | Brazil, Contagem | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Contagem/AGENTE-DE-CONTROLE-DE-ATIVOS_R10095866
-- Electronic Technician | Transocean | Talent Pool - Brazil | 22/12/2026 | https://deepwater.wd1.myworkdayjobs.com/BrazilExternalCareerSite/job/Talent-Pool---Brazil/Electronic-Technician_R111940-1
-- Sourcing Specialist – NPI & ITO | Baker Hughes | BR-RJ-RIO DE JANEIRO-RETIC-ILHA DO FUNDAO, R.36, 2757 | 21/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-RETIC-ILHA-DO-FUNDAO-R36-2757/Sourcing-Specialist---NPI---ITO_R172434
-- Supervisor(a) de Produção Fospar - Paranaguá/PR | Fosfértil / Mosaic | BR - Fospar | 18/12/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Fospar/Supervisor-a--de-Produo-Fospar---Paranagu-PR_65635
-- OPERADOR DE CNC I (OFE - Flexible Pipe Systems Offshore) | Baker Hughes | BR-RJ-NITEROI-PRACA ALCIDES PEREIRA | 18/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-NITEROI-PRACA-ALCIDES-PEREIRA/OPERADOR-DE-CNC-I--OFE---Flexible-Pipe-Systems-Offshore-_R172611-1
-- Operador(a) | Dow Química | Bahia Blanca (ARG) | 17/12/2026 | https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Bahia-Blanca-ARG/Operador-a-_R2067318
-- Lider De Operacoes Vitalaire - Aparecida de Goiânia | Air Liquide | Brazil, Aparecida de Goiânia | 17/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Aparecida-de-Goinia/Lider-De-Operacoes-Vitalaire---Aparecida-de-Goinia_R10107039
-- Technical Support Specialist | Baker Hughes | BR-RJ-MACAE-BELA VISTA-AREA 19, 1600 | 17/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-BELA-VISTA-AREA-19-1600/Technical-Support-Specialist_R173041
-- Técnico de Manutenção I ADR - Utilidades (Afirmativa para Pessoa com Deficiência) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-I-ADR---Utilidades--Afirmativa-para-Pessoa-com-Deficincia-_JR41197
-- OPERADOR DE MANUTENÇÃO - SERTÃOZINHO/SP | Air Liquide | Brazil, Sertãozinho | 16/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Sertozinho/OPERADOR-DE-MANUTENO---SERTOZINHO-SP_R10106646
-- Engenheiro de Planejamento | O Engenharia / Actemium (Vinci) |  | 14/12/2026 | https://vinci-energies.gupy.io/jobs/13030060
-- Técnico de Manutenção II - ADR | Natura &Co | Natura Murici (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41491
-- Analista Senior de Manutenção e Facilities | Natura &Co | Natura Murici (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Analista-Senior-de-Manuteno-e-Facilities_JR39934
-- Oficial de Manutenção Predial | Natura &Co | Indústria Cajamar (Natura, Brazil) | 11/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Oficial-de-Manuteno-Predial_JR41556
-- Digital Technology Senior Specialist - Software Engineering | Baker Hughes | BR-RJ-RIO DE JANEIRO-VENTURA-AV REPUBLICA DO CHILE 330 | 10/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-VENTURA-AV-REPUBLICA-DO-CHILE-330/Digital-Technology-Senior-Specialist---Software-Engineering_R173682-1
-- Financial Specialist | ARXADA | BR - Salto | 09/12/2026 | https://lsi.wd3.myworkdayjobs.com/Arxada_Careers/job/BR---Salto/Financial-Specialist_R54125
-- Técnico Manutenção II - ADR (Afirmativa para Pessoa com Deficiência) | Natura &Co | HUB Itupeva - Indústria (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/HUB-Itupeva---Indstria-Natura-Brazil/Tcnico-Manuteno-II---ADR--Afirmativa-para-Pessoa-com-Deficincia-_JR41499
-- Técnico de Manutenção I - ADR | Natura &Co | Indústria Cajamar (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-I---ADR_JR41555
-- Operador Técnico Logístico | Natura &Co | Indústria Cajamar (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Operador-Tcnico-Logstico_JR41520-1
-- Técnico Manutenção II - ADR | Natura &Co | HUB Itupeva - Indústria (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/HUB-Itupeva---Indstria-Natura-Brazil/Tcnico-Manuteno-II---ADR_JR41497
-- Técnico de Manutenção II - ADR (Afirmativa para Pessoa com Deficiência) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 08/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-II---ADR--Afirmativa-para-Pessoa-com-Deficincia-_JR41380
-- Técnico Manutenção I - ADR | Natura &Co | Natura Cabreúva (Natura, Brazil) | 07/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Cabreva-Natura-Brazil/Tcnico-Manuteno-I---ADR_JR41453
-- Técnico de Manutenção II - ADR | Natura &Co | Natura Cabreúva (Natura, Brazil) | 07/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Cabreva-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41399
-- Pessoa Estagiária em Engenharia Mecânica - JUNDIAÍ | Air Liquide | Brazil, Jundiai | 04/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Jundiai/Pessoa-Estagiria-em-Engenharia-Mecnica_R10099604
-- Cased Hole Geoscientist Advisor | Baker Hughes | BR-RJ-MACAE-BELA VISTA-AREA 19, 1600 | 04/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-BELA-VISTA-AREA-19-1600/Cased-Hole-Geoscientist-Advisor_R172695
-- Técnico de Manutenção II - ADR | Natura &Co | Indústria Cajamar (Natura, Brazil) | 04/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41376
-- Técnico de Manutenção I | Natura &Co | Natura Murici (Natura, Brazil) | 01/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Tcnico-de-Manuteno-I_JR41075
-- Analista Sênior de Planejamento (Transformação de Atendimento & Produto) | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 30/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Sr-de-Planejamento_JR41358
-- Pessoa Estagiária em Comercial | Air Liquide | Brazil, Canoas | 26/11/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Canoas/Pessoa-Estagiria-em-Comercial_R10104089
-- Auxiliar de Produção I - Afirmativa para Pessoas com Deficiência | Natura &Co | Benevides (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Benevides-Natura-Brazil/Auxiliar-de-Produo-I---Afirmativa-para-Pessoas-com-Deficincia_JR38260
-- Técnico Qualidade I - Afirmativa para Pessoa com Deficiência | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-Qualidade-I---Afirmativa-para-Pessoa-com-Deficincia_JR37770
-- Analista Pleno de Planejamento de Distribuição (DRP) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Analista-Pleno-de-Planejamento-de-Distribuio--DRP-_JR41012
-- Técnico de Manutenção II ADR | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Tcnico-de-Manuteno-II-ADR_JR40675
-- Técnico Qualidade I | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-Qualidade-I_JR37771
-- Supervisor (a) de Produção - Banco de Talentos / VSA - PE | Mondelez Brasil | Vitoria De Santo Antao, Brazil | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Vitoria-De-Santo-Antao-Brazil/Supervisor--a--de-Produo---Banco-de-Talentos---VSA---PE_R-107779
-- ⚓ Venha fazer parte da DOF! | DOF |  | 24/11/2026 | 
-- 📢 OPORTUNIDADE / AUDITOR ANP | Bureau Veritas |  | 24/11/2026 | 
-- Ventura Offshore | Ventura Offshore |  | 24/11/2026 | https://venturaoffshore.inhire.app/vagas
-- AUDITOR ANP | Bureau Veritas |  | 24/11/2026 | 
-- Analista de Comunicação Jr. | OceanPact |  | 24/11/2026 | 
-- Analista de Faturamento Pl | OceanPact |  | 24/11/2026 | 
-- Analista de Inteligência de Mercado Pl. | OceanPact |  | 24/11/2026 | 
-- Analista de Planejamento Financeiro (FP&A) Jr. | OceanPact |  | 24/11/2026 | 
-- Analista de Planejamento Financeiro (FP&A) Pl | OceanPact |  | 24/11/2026 | 
-- Assistente Administrativo - Rio de Janeiro | OceanPact |  | 24/11/2026 | 
-- Assistente de Recrutamento e Seleção | OceanPact |  | 24/11/2026 | 
-- Coordenador de Operações Offshore - Subsea | OceanPact |  | 24/11/2026 | 
-- Coordenador(a) Comercial - Rio de Janeiro | OceanPact |  | 24/11/2026 | 
-- Encarregado de Convés Offshore - Subsea | OceanPact |  | 24/11/2026 | 
-- Engenheiro de Campo Offshore – Subsea | OceanPact |  | 24/11/2026 | 
-- Especialista de Mecânica/T4 - Subsea / Rio de Janeiro | OceanPact |  | 24/11/2026 | 
-- Especialista em Elétrica e Eletrônica - Subsea / Rio de Janeiro | OceanPact |  | 24/11/2026 | 
-- Estagiário de Pesquisa e Desenvolvimento - OceanPact Tech | OceanPact |  | 24/11/2026 | 
-- Estagiário(a) de Compras | OceanPact |  | 24/11/2026 | 
-- Estagiário(a) de Negócios - OceanPact Tech | OceanPact |  | 24/11/2026 | 
-- Estagiário(a) de Organização de Processos - OceanPact Tech | OceanPact |  | 24/11/2026 | 
-- Gerente de Contratos - Subsea - Rio de Janeiro | OceanPact |  | 24/11/2026 | 
-- Gerente de Projetos - Subsea - Rio de Janeiro | OceanPact |  | 24/11/2026 | 
-- Offshore Manager - Subsea | OceanPact |  | 24/11/2026 | 
-- Oficial de Quarto de Náutica | OceanPact |  | 24/11/2026 | 
-- Piloto de ROV - Subsea | OceanPact |  | 24/11/2026 | 
-- Programa Jovem Aprendiz 2026 | OceanPact |  | 24/11/2026 | 
-- Supervisor de Manutenção/PCM - Subsea / Rio de Janeiro (Presencial) | OceanPact |  | 24/11/2026 | 
-- Supervisor de Operação e Manutenção da Planta de Recolhimento e Lançamento | OceanPact |  | 24/11/2026 | 
-- Supervisor de Operações Ambientais Offshore – Geociências | OceanPact |  | 24/11/2026 | 
-- Supervisor(a) de ROV - Subsea | OceanPact |  | 24/11/2026 | 
-- Técnico de Operações ROV - Subsea | OceanPact |  | 24/11/2026 | 
-- Técnico de Segurança do Trabalho - (Offshore) | OceanPact |  | 24/11/2026 | 
-- Coordenador de Operações Offshore (Flotel) | MDE |  | 24/11/2026 | 
-- Pintor de Airless | Priner |  | 24/11/2026 | https://www.canvaqr.com/RGVrKZSlDp
-- Enc. Montagem Andaimes | Priner |  | 24/11/2026 | https://www.canvaqr.com/RGVrKZSlDp
-- Operador Máq. Hidrojato | Priner |  | 24/11/2026 | https://www.canvaqr.com/RGVrKZSlDp
-- Operador Líder | Priner |  | 24/11/2026 | https://www.canvaqr.com/RGVrKZSlDp
-- VAGAS ABERTAS | ZARPA |  | 24/11/2026 | 
-- Vaga para início imediato! | ZARPA |  | 24/11/2026 | 
-- Motorista de Carreta | BSM |  | 24/11/2026 | 
-- Motorista de Caminhão Munck | BSM |  | 24/11/2026 | 
-- Motorista de Caminhão Prancha | BSM |  | 24/11/2026 | 
-- Operador de Guindaste | BSM |  | 24/11/2026 | 
-- Rigger | BSM |  | 24/11/2026 | 
-- Temos oportunidades para diferentes funções em diversas cidades do estado. Confira as vagas disponíveis e venh | R2 Telecom | Vitória | 24/11/2026 | 
-- TÉCNICO DE MEDIÇÃO | Hirsa |  | 24/11/2026 | 
-- Ajudante de Cozinha | Grupo Neffa |  | 24/11/2026 | 
-- Cozinheiro | Grupo Neffa |  | 24/11/2026 | 
-- Taifeiro | Grupo Neffa |  | 24/11/2026 | 
-- Supervisor de Dragagem | CSN Mineração |  | 24/11/2026 | https://site.vagas.com.br/v2841551
-- Operador de Dragagem | CSN Mineração |  | 24/11/2026 | https://site.vagas.com.br/v2841558
-- Operador de Embarcação de Apoio | CSN Mineração |  | 24/11/2026 | https://site.vagas.com.br/v2841561
-- Supervisor de Caldeiraria / Solda | MSE Log |  | 24/11/2026 | 
-- Caldeireiros | MSE Log |  | 24/11/2026 | 
-- Soldadores | MSE Log |  | 24/11/2026 | 
-- Esmerilhadores | MSE Log |  | 24/11/2026 | 
-- Maçariqueiro | MSE Log |  | 24/11/2026 | 
-- ⚓ OPORTUNIDADE DE TRABALHO – PORTO DO RIO/RJ ⚓ | MSE Log |  | 24/11/2026 | 
-- VEM SER TECHOCEAN❤️ 💙 | Techocean |  | 24/11/2026 | 
-- Venha fazer parte de nosso time! | Hirsa |  | 24/11/2026 | 
-- As oportunidades continuam abertas na BSM. Ainda temos vagas disponíveis para quem quer fazer parte do nosso time em dif | BSM |  | 24/11/2026 | 
-- Estamos com oportunidade na CSN Mineração, em Congonhas/MG, para atuação na área de dragagem. Abaixo as vagas disponívei | CSN Mineração |  | 24/11/2026 | https://site.vagas.com.br/v2841551
-- 🚨 Oportunidade / Coordenador de Operações Offshore (Flotel) | MDE |  | 24/11/2026 | 
-- Field Specialist - Mechanical Gas Turbine / Compressors - Brazil | Baker Hughes | BR-RJ-MACAE-ESTRADA DE FAZENDA SAO JOSE DO MUTUM 200 | 24/11/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-ESTRADA-DE-FAZENDA-SAO-JOSE-DO-MUTUM-200/Field-Specialist---Mechanical-Gas-Turbine---Compressors---Brazil_R161361
-- Field Specialist - Controls - Gas Turbine / Compressors | Baker Hughes | BR-RJ-MACAE-ESTRADA DE FAZENDA SAO JOSE DO MUTUM 200 | 24/11/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-ESTRADA-DE-FAZENDA-SAO-JOSE-DO-MUTUM-200/Field-Specialist---Controls---Gas-Turbine---Compressors_R161362
-- ⚙️ OPORTUNIDADE OFFSHORE / TÉCNICO DE MECÂNICA — ALDELIA ⚓🔧 | Aldelia |  | 23/11/2026 | https://www.aldelia.com/pt-br
--  | Aldelia |  | 23/11/2026 | 
-- Operador de Processo | Forship |  | 23/11/2026 | 
-- Inspetor de Equipamentos Escalador N1 | Forship |  | 23/11/2026 | 
-- Técnico de Segurança do Trabalho | Forship |  | 23/11/2026 | 
-- Caldeireiro | Forship |  | 23/11/2026 | 
-- Montador de Andaimes | Forship |  | 23/11/2026 | 
-- Supervisor de Instrumentação e Automação | Forship |  | 23/11/2026 | 
-- Cozinheiro | Open Sea Catering |  | 23/11/2026 | 
-- Ajudante de Cozinha | Open Sea Catering |  | 23/11/2026 | 
-- Saloneiro | Open Sea Catering |  | 23/11/2026 | 
-- Arrumador | Open Sea Catering |  | 23/11/2026 | 
-- [BANCO DE TALENTOS] Auxiliar de Manutenção - TFO - Macaé/RJ | Perbras |  | 20/11/2026 | https://perbras.gupy.io/jobs/7027866
-- Caldeireiro(a) (com experiência em fabricação e montagem) | Conmec Industrial |  | 19/11/2026 | 
-- Meio Oficial | Conmec Industrial |  | 19/11/2026 | 
-- Soldador(a) | Ib-Ndt Engenharia |  | 18/11/2026 | 
-- Mecânico(a) | Ib-Ndt Engenharia |  | 18/11/2026 | 
-- Caldeireiro(a) | Ib-Ndt Engenharia |  | 18/11/2026 | 
-- Vagas extensivas a Pessoas com Deficiência , promovendo inclusão e diversidade. | Ib-Ndt Engenharia |  | 18/11/2026 | 
-- Funileiro Traçador (Offshore) | KAEFER |  | 18/11/2026 | 
-- Funileiro Montador (Offshore) | KAEFER |  | 18/11/2026 | 
-- 📢 OPORTUNIDADES INDUSTRIAIS / IB-NDT ENGENHARIA 🛠️✨ | Ib-Ndt Engenharia |  | 18/11/2026 | 
-- 🚢 OPORTUNIDADE MARÍTIMA / TAIFEIRO — V.GROUP ⚓👨‍🍳 | V.Group |  | 18/11/2026 | https://vgroup.pinpointhq.com/pt-BR/postings/932bf693-95f5-4992-a569-17f7215293a2
-- Envie seu currículo para o e-mail: [e-mail não publicado] | KAEFER |  | 13/11/2026 | 
-- Maintenance Mechanic | Huntsman | USA - AL - McIntosh | 12/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Maintenance-Mechanic_J-020490
-- OPORTUNIDADES PROFISSIONAIS / GP SERVICE OFFSHORE | Gp Service Offshore |  | 11/11/2026 | 
-- OPORTUNIDADES PROFISSIONAIS / GP SERVICE OFFSHORE | Gp Service Offshore |  | 11/11/2026 | 
-- Altera&Ocyan | Altera & Ocyan |  | 10/11/2026 | https://alteraocyan.gupy.io/job/eyJqb2JJZCI6MTI4NDIyNjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?j
-- Se candidate por email ou neste link: https://abzservicos.inhire.app/vagas/4e6a5bc0-aa04-40e2-8b06-5ffb8870620 | ABZ |  | 10/11/2026 | 
-- PINTOR INDUSTRIAL | GranServices |  | 10/11/2026 | 
-- MECÂNICO | GranServices |  | 10/11/2026 | 
-- Realizar serviços técnicos de instrumentação em equipamentos e sistemas | GranServices |  | 10/11/2026 | 
-- cortes, modelagens e acabamentos conforme especificações técnicas. | GranServices |  | 10/11/2026 | 
-- ELETRICISTA | GranServices |  | 10/11/2026 | 
-- TÉCNICO DE MANUTENÇÃO MECÂNICA | GranServices |  | 10/11/2026 | 
-- VINCI Energies | O Engenharia / Actemium (Vinci) |  | 09/11/2026 | https://vinci-energies.gupy.io/
-- Envie seu currículo para o e-mail: [e-mail não publicado] | KAEFER |  | 09/11/2026 | 
-- Vaga via WhatsApp (sem título) | Seatrium / BrasFELS |  | 05/11/2026 | https://seatrium.wd3.myworkdayjobs.com/pt-BR/SeatriumCareers?source=LinkedIn&Location_Country=1a29bb1357b240ab99a2fa755cc87c0e
-- Vaga via WhatsApp (sem título) | Seatrium / BrasFELS |  | 03/11/2026 | https://seatrium.wd3.myworkdayjobs.com/pt-BR/SeatriumCareers?Location_Country=1a29bb1357b240ab99a2fa755cc87c0e
-- Process Engineer | Huntsman | USA - AL - McIntosh | 03/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Process-Engineer_J-020424
-- Process Engineer | Huntsman | USA - AL - McIntosh | 03/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Process-Engineer_J-020428
-- Maintenance Planner | Huntsman | USA - AL - McIntosh | 03/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Maintenance-Planner_J-020394
-- 🚨 ESTAMOS COM OPORTUNIDADES OFFSHORE!🚨 | Techocean |  | 29/10/2026 | 
-- Oportunidade no nosso time! 🚢 A Maersk Training está contratando um(a) Operations Manager para liderar nossas operações  | Maersk |  | 29/10/2026 | https://www.linkedin.com/jobs/view/4482971971/?trackingId=yLyxPQzzRISZt9qp1h4WqQ%3D%3D&openBottomSheet=true&isJobSearch=false&ebsKey=JobDetailBottomSheet4482971971&ebsNS=MemoryNamespace
-- 🚨 OPORTUNIDADE OFFSHORE / TÉCNICO DE SEGURANÇA DO TRABALHO PLENO 🚨 | Techocean |  | 29/10/2026 | 
-- 🚨 OPORTUNIDADE / TÉCNICO EM SEGURANÇA DO TRABALHO – OFFSHORE | Ideal Work |  | 29/10/2026 | 
-- PROJETISTA DE INSTRUMENTAÇÃO | O Engenharia / Actemium (Vinci) |  | 26/10/2026 | https://vinci-energies.gupy.io/jobs/12780906
-- PROJETISTA ELETRICO | O Engenharia / Actemium (Vinci) |  | 26/10/2026 | https://vinci-energies.gupy.io/jobs/12780930
-- Especialista Segurança da Informação - (IAM) / SailPoint | Ipiranga (Ultrapar) |  | 05/10/2026 | https://ipiranga.gupy.io/jobs/12676967
-- Engenheiro(a) Sênior/Especialista de Otimização Global Químicos | Braskem | Brasil | 23/09/2026 | https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7152
-- Banco de Talentos / Maquinista - São Paulo | Rumo Logística |  | 18/09/2026 | https://rumolog.gupy.io/jobs/12531960
-- Banco de Talentos - Afirmativo para Mulheres (abrangência nacional) | Fosfértil / Mosaic | BR - Virtual - Brazil Sales | 14/09/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Virtual---Brazil-Sales/Banco-de-Talentos---Afirmativo-para-Mulheres--abrangncia-nacional-_55939
-- Banco de Talentos Afirmativo para Profissionais com Deficiência - PCD | Fosfértil / Mosaic | BR - Virtual - Brazil Sales | 14/09/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Virtual---Brazil-Sales/Banco-de-Talentos-Exclusivo-para-Profissionais-com-Deficincia---PCD_35768
-- Roustabout - EXCLUSIVE FOR PEOPLE WITH DISABILITIES / VAGA EXCLUSIVA PARA PESSOAS COM DEFICIÊNCIA | Transocean | Talent Pool - Brazil | 14/09/2026 | https://deepwater.wd1.myworkdayjobs.com/BrazilExternalCareerSite/job/Talent-Pool---Brazil/Roustabout---EXCLUSIVE-FOR-PERSONS-WITH-DISABILITIES---VAGA-EXCLUSIVA-PARA-PESSOAS-COM-DEFICINCIA_R110375
-- Consultor(a) Comercial - BANCO DE TALENTOS / GOIÁS | Ultragaz |  | 11/02/2026 | https://vagasultragaz.gupy.io/jobs/10842377
-- Aprendiz Administrativo / Escritórios e Obras OR | Novonor (ex-Odebrecht) |  | 07/10/2025 | https://or.gupy.io/jobs/10051703
-- Consultor(a) Comercial - BANCO DE TALENTOS / PARANÁ | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846296
-- Consultor(a) Comercial - BANCO DE TALENTOS / RIO GRANDE DO SUL | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846373
-- Consultor(a) Comercial - BANCO DE TALENTOS / SANTA CATARINA | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846355
-- Consultor(a) Comercial - BANCO DE TALENTOS / ESPÍRITO SANTO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9625486
-- Consultor(a) Comercial - BANCO DE TALENTOS / MATO GROSSO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9626264
-- Consultor(a) Comercial - BANCO DE TALENTOS / MATO GROSSO DO SUL | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9626221
-- Consultor(a) Comercial - BANCO DE TALENTOS / MINAS GERAIS | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9623634
-- Consultor(a) Comercial - BANCO DE TALENTOS / RIO DE JANEIRO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9625585
-- Pessoa Soldadora Equipamentos Móveis | ArcelorMittal Tubarão | Brasil | 09/06/2025 | https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/27055
-- Banco de Talentos - Afirmativa Pessoas com Deficiencia (PCD) | IBQ |  | 28/05/2025 | https://enaexbrasil.gupy.io/jobs/9245121
-- Banco de talentos  /  Programa de Estágio | Log-In Logística |  | 18/03/2025 | https://loginlogistica.gupy.io/jobs/8825292
-- Banco de Talentos - Omexom Brasil | O Engenharia / Actemium (Vinci) |  | 01/10/2024 | https://vinci-energies.gupy.io/jobs/7899315
-- Banco de Talentos - Engenharia de minas | IBQ |  | 21/06/2024 | https://enaexbrasil.gupy.io/jobs/7347711
-- Banco de Talentos / Marítimos | Wilson Sons |  | 30/01/2024 | https://wilsonsons.gupy.io/jobs/6438342
-- Banco de Talentos - Hidrovias do Brasil | Hidrovias do Brasil |  | 18/09/2023 | https://hidrovias.gupy.io/jobs/5376378
-- 100000 - BANCO DE TALENTOS I EXCLUSIVO MULHERES (TODAS AS LOCALIDADES) | VLI Logística |  | 13/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5153703
-- 100000 - BANCO DE TALENTOS I EXCLUSIVO PCD (TODAS AS LOCALIDADES) | VLI Logística |  | 13/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5153131
-- 100000 - BANCO DE TALENTOS I TODAS AS LOCALIDADES | VLI Logística |  | 10/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5141337
-- Banco de Talentos | Tegma |  | 17/05/2023 | https://tegma.gupy.io/jobs/4817356
-- Aprendiz - Banco de Talentos | Tegma |  | 09/05/2023 | https://tegma.gupy.io/jobs/4781336
-- Banco de Talentos | Andrade Gutierrez |  | 22/12/2022 | https://andradegutierrez.gupy.io/jobs/3743507
-- Banco de Talentos OR - Deixe seu CV conosco | Novonor (ex-Odebrecht) |  | 26/10/2022 | https://or.gupy.io/jobs/3286908
-- Banco de Talentos / Cetrel | Cetrel |  | 10/10/2022 | https://cetrel.gupy.io/jobs/3166186
-- 1 - Banco de Talentos | Oceânica |  | 28/06/2022 | https://sejaoceanica.gupy.io/jobs/2422962
-- Banco de Talentos / Pessoas com Deficiência / PCD | Tecnogera | Brasil | 25/11/2021 | https://tecnogera.gupy.io/jobs/1352204
-- Banco de Talentos / Administrativo | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/831339
-- Banco de Talentos / Comercial | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/831004
-- Banco de Talentos / Operacional | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/830641
-- Banco de Talentos | Wilson Sons |  | 14/06/2020 | https://wilsonsons.gupy.io/jobs/228062
-- Auxiliar de Manutenção Predial | GS Inima Brasil (Triunfo) |  | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/497/auxiliar-de-manutencao-predial
-- Vagas disponíveis | GS Inima Brasil (Triunfo) |  | sem data | https://atracaodetalentos.totvs.app/vagasgsinima
-- INSPETOR DIMENSIONAL | Oil States Industries do Brasil |  | sem data | https://prd-pc1.lg.com.br/Vagas/c/AF830EAE-4184-4BBF-A8ED-A4A9EDEE72B4/p/oilstatescareers/pt-BR/Vaga/Divulgacao?codigo=ryMwFqhEoc0%3d
-- Orçamentista | Oil States Industries do Brasil |  | sem data | https://prd-pc1.lg.com.br/Vagas/c/AF830EAE-4184-4BBF-A8ED-A4A9EDEE72B4/p/oilstatescareers/pt-BR/Vaga/Divulgacao?codigo=DMC6sSq1eaw%3d
-- Assistente Administrativo Operacional | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Marinheiro de Máquinas - recém formado CAAQ-CDM | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Mecânico Marítimo | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Jovem Aprendiz | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Contramestre | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Banco de Talentos | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Condutor de Máquinas | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Banco de Talentos 50+: experiência que gera valor. Todo Brasil Presencial Período Integral 1 Posição Efetivo – CLT 07 out | Milplan Engenharia | Todo o Brasil | sem data | https://milplan-engenhariaconstrucoesemontagens.pandape.infojobs.com.br/Detail/3800663
-- Técnico de Manutenção PL Elétrica (H/M/X) | Rhodia / Solvay | Brazil - Paulinia, BR, 13148-914 | sem data | https://careers.solvay.com/job/Brazil-Paulinia-T%C3%A9cnico-de-Manuten%C3%A7%C3%A3o-PL-El%C3%A9trica-%28HMX%29-13148-914/1350406757/
-- Operational Account Manager | Amcor do Nordeste | Other Locations Cachoerinha, PE, BR, 8000 | sem data | https://jobs-sf.amcor.com/job/Cachoerinha-Operational-Account-Manager-PE-8000/1373165655/
-- Facility Analyst II | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Facility-Analyst-II-MG-79613-001/1380526855/
-- Especialista de Remuneração | Amcor do Nordeste | Other Locations São Paulo/SP, BR, 04711-130 | sem data | https://jobs-sf.amcor.com/job/S%C3%A3o-PauloSP-Especialista-de-Remunera%C3%A7%C3%A3o-04711-130/1370091755/
-- Eletricista Manutencao II (Alta Tensao) | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Eletricista-Manutencao-II-%28Alta-Tensao%29-MG-79613-001/1380166855/
-- Aprendiz Industrial | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Aprendiz-Industrial-MG-79613-001/1378524455/
-- Mecanico Mantencao II | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Mecanico-Mantencao-II-MG-79613-001/1378500155/
-- IT Intern | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-IT-Intern-MG-79613-001/1362370055/
-- Tecnico Eletromecanico | Amcor do Nordeste | Other Locations Manaus, Manaus, BR, 69 048 660 | sem data | https://jobs-sf.amcor.com/job/Manaus-Tecnico-Eletromecanico-Mana-69-048-660/1381917355/
-- Tecnico Mecanico de Manutencao | Amcor do Nordeste | Other Locations Manaus, Manaus, BR, 69 048 660 | sem data | https://jobs-sf.amcor.com/job/Manaus-Tecnico-Mecanico-de-Manutencao-Mana-69-048-660/1381917255/
-- Técnico de Qualidade | Amcor do Nordeste | Other Locations Paranagua, Paranagua, BR, 83212-250 | sem data | https://jobs-sf.amcor.com/job/Paranagua-T%C3%A9cnico-de-Qualidade-Para-83212-250/1378318955/
-- Técnico de Inspeção Sênior (H/M/X) | Rhodia / Solvay | Brazil - Paulinia, BR, 13148-914 | sem data | https://careers.solvay.com/job/Brazil-Paulinia-T%C3%A9cnico-de-Inspe%C3%A7%C3%A3o-S%C3%AAnior-%28HMX%29-13148-914/1380841157/
-- Analista de Dados Sênior - Preferencial PcD | Yara Brasil | Porto Alegre, BR +1 more… | sem data | https://jobs.yara.com/job/Porto-Alegre-Analista-de-Dados-S%C3%AAnior-Preferencial-PcD/1468404233/
-- Operador de Produção III | Amcor do Nordeste | Other Locations Pouso Alegre, MG, BR, 37 557 080 | sem data | https://jobs-sf.amcor.com/job/Pouso-Alegre-Operador-de-Produ%C3%A7%C3%A3o-III-MG-37-557-080/1340330255/
-- Oportunidades para Profissionais de Engenharia / Diversas Vagas Todo Brasil Presencial Período Integral 43 Posições Outros 16 dez | Bureau Veritas | Todo o Brasil | sem data | https://bureauveritasbrasil.pandape.infojobs.com.br/Detail/3751885
-- Especialista/Gerente de Estratégia Comercial e Pricing LATAM. Todo Brasil Presencial Período Integral 1 Posição Efetivo – CLT 26 nov | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/3974201
-- Inspetor de Equipamentos Todo Brasil Presencial Período Integral 96 Posições Efetivo – CLT 13 nov | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/3932839
-- Banco de Talentos Todo Brasil Híbrido Período Integral 1 Posição Efetivo – CLT 26 mar | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/976897
 
 ## Rio Grande do Sul (174)
 
@@ -2609,6 +2616,7 @@
 - Vendedor - Vendas Indiretas - Chapecó | Ajinomoto do Brasil | Chapecó, SC | 17/12/2026 | https://ajinomotoabr.gupy.io/jobs/12966058
 - Motorista Ultrasystem / Chapecó | Ultragaz | Chapecó, SC | 17/12/2026 | https://vagasultragaz.gupy.io/jobs/13023317
 - OPERADOR DE PRODUÇÃO | ArcelorMittal Tuper | São Bento do Sul, SC | 17/12/2026 | https://tuper.gupy.io/jobs/13048281
+- 397292 - ITAJAI - OP PRODUCAO | WEG | Itajaí, SC | 17/12/2026 | https://weg.gupy.io/jobs/12994752
 - Analista de Processos - Frasle Mobility - Site Fremax / Joinville/SC | Randoncorp | Joinville, SC | 17/12/2026 | https://randoncorp.gupy.io/jobs/13038367
 - Operadora (or) de produção C | Dexco | Criciúma, SC | 17/12/2026 | https://dexco.gupy.io/jobs/13048828
 - [Assistente de Manutenção] - Seara | Friboi/JBS | Gaspar, SC | 16/12/2026 | https://grupojbs.gupy.io/jobs/13040977
@@ -2626,7 +2634,6 @@
 - 396992 - ITAJAI - AJUDANTE CALDEIREIRO | WEG | Itajaí, SC | 11/12/2026 | https://weg.gupy.io/jobs/12994665
 - 403037 - ITAJAI - TECNICO ENSAIOS | WEG | Itajaí, SC | 11/12/2026 | https://weg.gupy.io/jobs/13022138
 - OPERADOR DE ETA/ETE / São José/SC - Seara | Friboi/JBS | São José, SC | 10/12/2026 | https://grupojbs.gupy.io/jobs/13014375
-- Técnico de Enfermagem - Itajaí/SC | Friboi/JBS | Itajaí, SC | 10/12/2026 | https://grupojbs.gupy.io/jobs/13015326
 - ELETRICISTA MANUTENÇÃO 4x4 (05h às 17h) | ArcelorMittal Tuper | São Bento do Sul, SC | 10/12/2026 | https://tuper.gupy.io/jobs/13017414
 - RE 390357 - BLUMENAU - MECÂNICO MANUTENÇÃO - 2º TURNO | WEG | Blumenau, SC | 09/12/2026 | https://weg.gupy.io/jobs/13009266
 - RE 402842 - BLUMENAU - LABORATORISTA ENSAIOS/TESTES - GERAL | WEG | Blumenau, SC | 09/12/2026 | https://weg.gupy.io/jobs/13009771
@@ -2795,7 +2802,7 @@
 - Candidatura rápida Supervisor de Processos Anápolis - GO Presencial Período Integral 1 Posição Efetivo – CLT 23 dez | CAOA | Anápolis - GO | sem data | https://caoa.pandape.infojobs.com.br/Detail/4056875
 - ANALISTA DE QUALIDADE - SISTEMA DE GESTÃO DE QUALIDADE Anápolis - GO Presencial Período Integral 1 Posição Efetivo – CLT 23 dez | CAOA | Anápolis - GO | sem data | https://caoa.pandape.infojobs.com.br/Detail/4056380
 
-## Mato Grosso (70)
+## Mato Grosso (69)
 
 - Mecânico de Manutenção I - Rondonópolis | Rumo Logística | Rondonópolis, MT | 23/12/2026 | https://rumolog.gupy.io/jobs/13042563
 - Técnico Administrativo de Operação Jr. - Vaga Afirmativa para Mulheres | Rumo Logística | ARAGUAIA, MT | 23/12/2026 | https://rumolog.gupy.io/jobs/13042551
@@ -2805,7 +2812,6 @@
 - Tecnico Seguranca Meio Ambiente I | Supergasbrás | Cuiabá, MT | 22/12/2026 | https://supergasbras.gupy.io/jobs/13066439
 - Supervisora/Supervisor Produção - Área Argamassa | Votorantim Cimentos | Cuiabá, MT | 22/12/2026 | https://votorantimcimentos.gupy.io/jobs/13029983
 - Supervisora/Supervisor Produção - Área Moagem de Cimento | Votorantim Cimentos | Cuiabá, MT | 22/12/2026 | https://votorantimcimentos.gupy.io/jobs/13028839
-- Técnica/Técnico de Enfermagem do Trabalho | Votorantim Cimentos | Cuiabá, MT | 16/12/2026 | https://votorantimcimentos.gupy.io/jobs/12953864
 - Ajudante de Motorista Granel - CUIABÁ/MT | Copa Energia / Liquigás | Cuiabá, MT | 14/12/2026 | https://carreirascopaenergia.gupy.io/jobs/13025646
 - Motorista Granel - CO CUIABÁ/MT | Copa Energia / Liquigás | Cuiabá, MT | 14/12/2026 | https://carreirascopaenergia.gupy.io/jobs/13025641
 - Supervisor de Meio Ambiente - JBS Couros | Friboi/JBS | Barra do Garças, MT | 11/12/2026 | https://grupojbs.gupy.io/jobs/13024305

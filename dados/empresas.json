@@ -13880,7 +13880,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 178
+  "n_vagas": 175
  },
  {
   "id": 364,
@@ -14813,7 +14813,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 24
+  "n_vagas": 23
  },
  {
   "id": 411,
@@ -15074,7 +15074,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 47
+  "n_vagas": 46
  },
  {
   "id": 420,
@@ -15373,7 +15373,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 140
+  "n_vagas": 141
  },
  {
   "id": 430,
@@ -15556,7 +15556,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 38
+  "n_vagas": 39
  },
  {
   "id": 436,
@@ -15919,8 +15919,8 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
-  "slug": null,
-  "pagina": null,
+  "slug": "448-renault-do-brasil",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/448-renault-do-brasil.html",
   "unidades": [],
   "canais": [
    [
@@ -15933,7 +15933,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 8
  },
  {
   "id": 449,
@@ -16006,8 +16006,8 @@
   "cargos2": null,
   "pn": 0,
   "ua": null,
-  "slug": null,
-  "pagina": null,
+  "slug": "451-valeo-brasil",
+  "pagina": "https://projetoindustrial.github.io/vagas/empresas/451-valeo-brasil.html",
   "unidades": [],
   "canais": [
    [
@@ -16020,7 +16020,7 @@
     "Cadastro no portal de vagas"
    ]
   ],
-  "n_vagas": 0
+  "n_vagas": 1
  },
  {
   "id": 452,
