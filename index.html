@@ -367,16 +367,22 @@ function stats(){const base=D.vag.filter(v=>v[16]&&v[4]>0&&!v[17].includes(5)),g
 const pc=(a,b)=>Math.round(100*a/b);
 function bars(tit,L,mx){const m=Math.max(1,...L.map(x=>x[1]));return '<div class="card"><h3 role="heading" aria-level="2">'+tit+'</h3>'+L.slice(0,mx||10).map(x=>'<button class="b2" data-fl="'+esc(x[2]||'')+'"><span>'+esc(x[0])+'</span><i style="width:'+Math.round(100*x[1]/m)+'%"></i><b>'+x[1]+'</b></button>').join('')+'</div>'}
 const topN=(m,n)=>Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,n);
-function insPan(){const br=D.vag.filter(v=>v[4]>0),cnt=(fn)=>{const m={};br.forEach(v=>{const k=fn(v);if(k!=null&&k!=='')m[k]=(m[k]||0)+1});return m};
-  const cid={};br.forEach(v=>{const c=cidadeDe(v);if(c.length>2){const k=norm(c);(cid[k]=cid[k]||{n:0,t:c}).n++}});
+let XE='';
+function insPan(tela){const br=D.vag.filter(v=>v[4]>0),cnt=(fn)=>{const m={};br.forEach(v=>{const k=fn(v);if(k!=null&&k!=='')m[k]=(m[k]||0)+1});return m};
+  const base='<div class="sub">Base: '+br.length.toLocaleString('pt-BR')+' vagas do Brasil em '+new Set(br.map(v=>v[1])).size+' empresas. Toque numa barra para filtrar as vagas.</div>';
+  if(tela==='emp')return base+bars('Empresas que mais anunciam',topN(cnt(v=>v[1]),20).map(x=>[(EMP[x[0]]||{}).n,x[1],'emp|'+x[0]]),20);
+  if(tela==='onde'){const r=XE===''?br:br.filter(v=>eixo(v)==XE),c=fn=>{const m={};r.forEach(v=>{const k=fn(v);if(k)m[k]=(m[k]||0)+1});return m},ex=XE===''?'':'|ex|'+XE;
+    const cid={};r.forEach(v=>{const n=cidadeDe(v);if(n.length>2){const k=norm(n);(cid[k]=cid[k]||{n:0,t:n}).n++}});
+    return '<div class="qf" role="group" aria-label="Eixo">'+['Todos',...EX].map((n,i)=>{const k=i?String(i-1):'';return '<button type="button" class="btn'+(XE===k?' p':'')+'" data-xe="'+k+'">'+n+'</button>'}).join('')+'</div>'+
+    '<div class="sub">'+r.length.toLocaleString('pt-BR')+' vagas do Brasil neste recorte.</div>'+
+    bars('Estado (UF)',topN(c(v=>v[18]),10).map(x=>[x[0],x[1],'uf|'+x[0]+ex]))+bars('Cidade',Object.values(cid).sort((a,b)=>b.n-a.n).slice(0,10).map(x=>[x.t,x.n,'q|'+x.t+ex]))+
+    bars('Polos conhecidos',topN(c(v=>v[20]>=0?D.pol[v[20]]:''),8).map(x=>[x[0],x[1],'polo|'+x[0]+ex]))+'<div class="sub">Só as vagas cujo local casa com um polo cadastrado; o resto fica fora.</div>'}
+  const tp={};br.forEach(v=>v[17].forEach(i=>tp[i]=(tp[i]||0)+1));
   const dd=br.map(DIAS).filter(x=>x!=null),venc=br.filter(v=>{const e=VEM(v);return e!=null&&e>=0&&e<=7}).length;
   const fr=[['Publicadas há ≤ 7 dias',dd.filter(x=>x<=7).length,'fr|7'],['≤ 30 dias',dd.filter(x=>x<=30).length,'fr|30'],['Prazo vence em ≤ 7 dias',venc,'fr|v7'],['Mais de 90 dias',dd.filter(x=>x>90).length,''],['Sem data de publicação',br.length-dd.length,'']];
-  return '<div class="sub">Base: '+br.length.toLocaleString('pt-BR')+' vagas do Brasil em '+new Set(br.map(v=>v[1])).size+' empresas. Toque numa barra para filtrar as vagas.</div>'+
-  bars('Estado (UF)',topN(cnt(v=>v[18]),10).map(x=>[x[0],x[1],'uf|'+x[0]]))+bars('Cidade',Object.values(cid).sort((a,b)=>b.n-a.n).slice(0,10).map(x=>[x.t,x.n,'q|'+x.t]))+
-  bars('Polos conhecidos',topN(cnt(v=>v[20]>=0?D.pol[v[20]]:''),8).map(x=>[x[0],x[1],'polo|'+x[0]]))+'<div class="sub">Só as vagas cujo local casa com um polo cadastrado (≈ 1 em 5); o resto fica fora dos polos.</div>'+
-  bars('Empresas que mais anunciam',topN(cnt(v=>v[1]),10).map(x=>[(EMP[x[0]]||{}).n,x[1],'emp|'+x[0]]))+bars('Nível',topN(cnt(v=>v[10]),8).map(x=>[D.niv[x[0]],x[1],'niv|'+x[0]]))+
-  bars('Área',topN(cnt(v=>v[11]),8).filter(x=>D.are[x[0]]!=='—').map(x=>[D.are[x[0]],x[1],'are|'+x[0]]))+bars('Frescor',fr,5)+
-  '<div class="sub">Frescor usa a data de publicação do portal (disponível em '+pc(dd.length,br.length)+'% das vagas). Vaga antiga, banco de talentos e possível duplicidade aparecem como selo no cartão.</div>'}
+  return base+bars('Vagas por eixo',topN(cnt(eixo),8).map(x=>[EX[x[0]],x[1],'ex|'+x[0]]))+bars('Nível',topN(cnt(v=>v[10]),9).map(x=>[D.niv[x[0]],x[1],'niv|'+x[0]]))+
+  bars('Tipo de vaga',topN(tp,8).map(x=>[D.tipos[x[0]],x[1],'tp|'+x[0]]))+bars('Regime informado',topN(cnt(v=>v[12]),6).map(x=>[x[0],x[1],'rg|'+x[0]]))+bars('Frescor',fr,5)+
+  '<div class="sub">Frescor usa a data de publicação do portal (disponível em '+pc(dd.length,br.length)+'% das vagas).</div>'}
 function insSkill(){const {base,g}=stats(),mn=GB==='Empresa'?5:8,ks=Object.entries(g).filter(x=>x[1].n>=mn).sort((a,b)=>b[1].n-a[1].n);
   const all={};base.forEach(v=>[...new Set(itens(v))].forEach(x=>all[x]=(all[x]||0)+1));const sk=topN(all,40).map(x=>x[0]);if(!SK||!all[SK])SK=sk[0]||'';
   const lin=ks.slice(0,12).map(x=>'<div class="card"><button class="lk" data-fl="'+GF[GB][0]+'|'+x[1].fk+'" style="font-weight:700;text-align:left">'+esc(x[0])+' · '+x[1].n+' vagas ▸</button><div>'+topN(x[1].c,5).map(y=>'<span class="chip">'+esc(y[0])+' '+pc(y[1],x[1].n)+'%</span>').join('')+'</div></div>').join('');
@@ -390,7 +396,7 @@ function insPerfil(){const chips=(arr,cur,k)=>arr.map(x=>'<button class="btn'+(c
   '<label class="lb">Ferramentas que domino</label><div>'+chips(fer,PF.fe,'fe')+'</div><label class="lb">Idiomas</label><div>'+chips(ids,PF.id,'id')+'</div><div class="row"><button class="btn p" data-pf="ver|">Ver vagas por aderência</button><button class="btn" data-pf="lim|">Limpar perfil</button></div>'+
   '<div class="sub" style="margin-top:8px">Só vagas com detalhe lido têm aderência; normas (NR, CREA…) não entram na conta.</div>'}
 function telaInsights(){const m=document.getElementById('m');
-  m.innerHTML='<div class="bar" style="margin-bottom:8px">'+[['pan','Panorama'],['sk','Skills'],['pf','Meu perfil']].map(x=>'<button class="btn'+(ia===x[0]?' p':'')+'" data-ia="'+x[0]+'" style="flex:1">'+x[1]+'</button>').join('')+'</div>'+(ia==='pan'?insPan():ia==='sk'?insSkill():insPerfil());
+  m.innerHTML='<div class="bar" style="margin-bottom:8px;flex-wrap:wrap">'+[['pan','Resumo'],['onde','Onde'],['emp','Empresas'],['sk','Skills'],['pf','Perfil']].map(x=>'<button class="btn'+(ia===x[0]?' p':'')+'" data-ia="'+x[0]+'" style="flex:1;padding-left:4px;padding-right:4px;font-size:14px">'+x[1]+'</button>').join('')+'</div>'+(ia==='pan'||ia==='onde'||ia==='emp'?insPan(ia):ia==='sk'?insSkill():insPerfil());
   const gb=document.getElementById('gb');if(gb)gb.onchange=()=>{GB=gb.value;SK='';render()};const sk=document.getElementById('sk');if(sk)sk.onchange=()=>{SK=sk.value;const y=scrollY;render();scrollTo(0,y)};
   const pf=document.getElementById('pfo');if(pf)pf.onchange=()=>{PF.fo=pf.value;savePF()}}
 // Candidatura direta (25/12/2026): empresas sem vaga lida, com canal próprio, e-mail ou recrutadora.
@@ -426,8 +432,9 @@ document.getElementById('m').onclick=e=>{
   if(t.dataset.s){const k=t.dataset.s;SAL[k]?delete SAL[k]:SAL[k]=1;save();const y=scrollY;render();scrollTo(0,y)}
   else if(t.dataset.c){const k=t.dataset.c;CAN[k]?delete CAN[k]:CAN[k]=1;save();const y=scrollY;render();scrollTo(0,y)}
   else if(t.dataset.r){const k=t.dataset.r;REV[k]?delete REV[k]:REV[k]=1;save();const y=scrollY;render();scrollTo(0,y)}
+  else if(t.dataset.xe!==undefined){XE=t.dataset.xe;render()}
   else if(t.dataset.ia){ia=t.dataset.ia;render()}
-  else if(t.dataset.fl!==undefined){const[k,x]=t.dataset.fl.split('|');if(!k)return;NSEL.forEach(y=>F[y]=FDEF[y]||'');F.q='';F.br='2';if(k==='q')F.q=x;else F[k]=x;F.n=40;aba='vagas';render()}
+  else if(t.dataset.fl!==undefined){const[k,x,k2,x2]=t.dataset.fl.split('|');if(!k)return;NSEL.forEach(y=>F[y]=FDEF[y]||'');F.q='';F.br='2';if(k==='q')F.q=x;else F[k]=x;if(k2)F[k2]=x2;F.n=40;aba='vagas';render()}
   else if(t.dataset.pf){const[k,x]=t.dataset.pf.split('|');if(k==='fe'||k==='id'){const a=PF[k],i=a.indexOf(x);i<0?a.push(x):a.splice(i,1);savePF();render()}else if(k==='lim'){PF={fo:'',fe:[],id:[],uf:''};savePF();render()}else if(k==='ver'){F.ord='ader';aba='vagas';render()}}
   else if(t.dataset.csv)exportarCSV()
   else if(t.dataset.d)abrirVaga(+t.dataset.d)
