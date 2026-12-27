@@ -173,7 +173,7 @@ const UFS=[...new Set(D.vag.map(v=>v[18]).filter(Boolean))].sort(),RGS=[...new S
 const HOJE=(()=>{const d=new Date();return d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')})();
 const VENC=v=>!!v[19]&&v[19]<HOJE;
 const fdm=k=>k.slice(6,8)+'/'+k.slice(4,6)+'/'+k.slice(0,4);
-const F={bt:'',fr:'',q:'',pz:'',v7:'',sn:'',sg:'',ds:'',dp:'',rv:'',br:'2',niv:'',are:'',ex:'',polo:'',emp:'',tp:'',uf:'',lk:'',rg:'',fo:'',fe:'',no:'',id:'',ord:'var',apenasSalvas:false,n:40};
+const F={bt:'',cid:'',pv:'',fr:'',q:'',pz:'',v7:'',sn:'',sg:'',ds:'',dp:'',rv:'',br:'2',niv:'',are:'',ex:'',polo:'',emp:'',tp:'',uf:'',lk:'',rg:'',fo:'',fe:'',no:'',id:'',ord:'var',apenasSalvas:false,n:40};
 let aba='vagas',EF={q:'',cat:'',polo:'',n:60};
 const AV='<details class="golpe"><summary>⚠ Cuidado com golpe</summary><p style="margin:6px 0 0">Vaga séria não cobra taxa de inscrição, curso, exame, uniforme ou “taxa de contratação”. Desconfie de contato só por WhatsApp/Telegram, de proposta fácil demais e de pedido de dados bancários ou senha. Candidate-se só pelo site oficial da empresa (confira o endereço do link) e confirme a vaga no portal antes de enviar documentos.</p></details>';
 document.getElementById('sub').textContent=D.vag.length.toLocaleString('pt-BR')+' vagas · até '+ultimaPub().slice(0,5);
