@@ -152,7 +152,7 @@ header { background: var(--color-brand-petroleum); color: var(--color-text-inver
 
 </head>
 <body>
-<style>.pular{position:absolute;left:8px;top:-99px;z-index:100;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
+<style>.pular{position:absolute;left:8px;top:-99px;z-index:2147483000;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}main,main[id]{scroll-margin-top:calc(var(--pi-h,56px) + 8px)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
 <a class="pular" href="#m" onclick="var m=document.getElementById('m');m.tabIndex=-1;m.focus();m.scrollIntoView();return false">Pular para o conteúdo</a>
 <header><h1>Vagas O&amp;G Brasil</h1><small id="sub"></small><a href="https://projetoindustrial.github.io/" style="margin-left:auto;color:inherit;font-size:12px;white-space:nowrap;text-decoration:none">Projeto Industrial ↗</a><a href="https://projetoindustrial.github.io/privacidade.html" style="color:inherit;font-size:12px;margin-left:10px">Privacidade</a></header>
 <main id="m"><h2>Painel de Vagas — Petroquímica e O&amp;G Brasil</h2><p>368 empresas monitoradas; 4.660 vagas no Brasil ou sem local confirmado (vagas de fora: filtro País). Esta é a versão interativa e exige JavaScript; o mesmo conteúdo está em páginas simples:</p><ul><li><a href="empresas/">Empresas por categoria</a></li><li><a href="brasil/">Vagas no Brasil por estado</a></li><li><a href="dados/vagas.csv">Todas as vagas em CSV</a> · <a href="dados/vagas.jsonl">JSON Lines</a> · <a href="llms.txt">llms.txt</a></li></ul></main>
@@ -203,10 +203,11 @@ function cargoDe(t){const s=sa(t);if(!/vend|comercial|sales|aprendiz|estagi|inte
   const c=cargoRegras(t);if(!c.startsWith('Outros'))return c;const g=EXATO.get(s)||(TERMOS.find(x=>x[1].test(s))||[])[0];return g||c}
 function eixoDe(c){if(/^(Limpeza|Instrutor)/.test(c))return 1;if(/^Geoci/.test(c))return 4;if(/^Cozinha/.test(c))return 3;if(/^Hotelaria/.test(c))return 3;if(/[Ll]ogística|Almoxarife|Motorista|Comprador/.test(c))return 2;if(/^Banco/.test(c))return 7;if(/^(Outros|Aviso)/.test(c))return 6;
   if(EXB.B0.includes(c)||/^(Encarregado|Usinagem)/.test(c))return 0;if(EXB.B1.includes(c)||/^(Pedreiro|Servente|Auxiliar|Mergulhador)/.test(c))return 1;return EXB.B2.includes(c)?4:5}
-const EXC=new Map(),eixo=v=>{let e=EXC.get(v[2]);if(e===undefined)EXC.set(v[2],e=eixoDe(cargoDe(v[2])));return e};
+const cargoV=v=>(D.xcg||{})[v[1]+'|'+v[2]]||cargoDe(v[2]);   // excecoes por empresa+titulo (dados/excecoes_cargo.json)
+const EXC=new Map(),eixo=v=>{let e=EXC.get(v);if(e===undefined)EXC.set(v,e=eixoDe(cargoV(v)));return e};
 // Anéis: ordem por proximidade ao núcleo (empresa x cargo). Nada é escondido.
 const MAT={"A0":{"B0":0,"B1":1,"B2":1,"B3":2},"A1":{"B0":0,"B1":1,"B2":2,"B3":3},"A2":{"B0":1,"B1":2,"B2":2,"B3":3},"A3":{"B0":1,"B1":2,"B2":3,"B3":3}};
-const ANC=new Map(),anel=v=>{let a=ANC.get(v);if(a===undefined)ANC.set(v,a=anel0(v));return a},anel0=v=>{const c=cargoDe(v[2]),b=['B0','B1','B2'].find(k=>EXB[k].includes(c))||'B3';return MAT[(EMP[v[1]]||{}).na||'A2'][b]};
+const ANC=new Map(),anel=v=>{let a=ANC.get(v);if(a===undefined)ANC.set(v,a=anel0(v));return a},anel0=v=>{const c=cargoV(v),b=['B0','B1','B2'].find(k=>EXB[k].includes(c))||'B3';return MAT[(EMP[v[1]]||{}).na||'A2'][b]};
 const exHtml=()=>'<div class="qf" role="group" aria-label="Eixos">'+EX.map((n,i)=>{const on=F.ex===String(i);return '<button type="button" class="btn'+(on?' p':'')+'" data-qf="ex" data-v="'+i+'" aria-pressed="'+on+'">'+n+'</button>'}).join('')+'</div>';
 function vagasFiltradas(lista){
   const q=norm(F.q);

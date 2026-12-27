@@ -1,6 +1,6 @@
 # Painel de Vagas — Petroquímica e O&G Brasil
 
-> Vagas e canais de candidatura de empresas de petroquímica, química, petróleo e gás. 368 empresas monitoradas, das quais 132 têm vaga no painel: 8945 anúncios coletados (4617 no Brasil, 43 sem local confirmado e 4285 fora do Brasil), lidos entre 13/10/2026 e 25/12/2026. Em 26/12/2026, entre as 4660 no Brasil ou sem local confirmado: 464 com prazo de inscrição vencido, 3098 com prazo futuro e 1098 sem prazo informado. A maioria pode já ter sido preenchida. Cada vaga aponta para a página oficial da empresa; o site não recebe candidaturas. Dados podem estar desatualizados: confirme na fonte.
+> Vagas e canais de candidatura de empresas de petroquímica, química, petróleo e gás. 368 empresas monitoradas, das quais 132 têm vaga no painel: 8945 anúncios coletados (4617 no Brasil, 43 sem local confirmado e 4285 fora do Brasil), lidos entre 13/10/2026 e 25/12/2026. Em 27/12/2026, entre as 4660 no Brasil ou sem local confirmado: 469 com prazo de inscrição vencido, 3093 com prazo futuro e 1098 sem prazo informado. A maioria pode já ter sido preenchida. Cada vaga aponta para a página oficial da empresa; o site não recebe candidaturas. Dados podem estar desatualizados: confirme na fonte.
 
 ## Dados (preferir estes a navegar pelo painel)
 - [vagas.csv](https://projetoindustrial.github.io/vagas/dados/vagas.csv): todas as vagas em CSV
