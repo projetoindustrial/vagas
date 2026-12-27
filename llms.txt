@@ -1,12 +1,12 @@
 # Painel de Vagas — Petroquímica e O&G Brasil
 
-> Vagas e canais de candidatura de empresas de petroquímica, química, petróleo e gás. 368 empresas monitoradas, das quais 132 têm vaga no painel: 8945 anúncios coletados (4617 no Brasil, 43 sem local confirmado e 4285 fora do Brasil), lidos entre 13/10/2026 e 25/12/2026. Em 27/12/2026, entre as 4660 no Brasil ou sem local confirmado: 469 com prazo de inscrição vencido, 3093 com prazo futuro e 1098 sem prazo informado. A maioria pode já ter sido preenchida. Cada vaga aponta para a página oficial da empresa; o site não recebe candidaturas. Dados podem estar desatualizados: confirme na fonte.
+> Vagas e canais de candidatura de empresas de petroquímica, química, petróleo e gás. 368 empresas com canal conhecido, das quais 132 têm vaga no painel: 8945 anúncios coletados (4617 no Brasil, 43 sem local confirmado e 4285 fora do Brasil), lidos entre 13/10/2026 e 25/12/2026. Em 27/12/2026, entre as 4660 no Brasil ou sem local confirmado: 469 com prazo de inscrição vencido, 3093 com prazo futuro e 1098 sem prazo informado. A maioria pode já ter sido preenchida. Cada vaga aponta para a página oficial da empresa; o site não recebe candidaturas. Dados podem estar desatualizados: confirme na fonte.
 
 ## Dados (preferir estes a navegar pelo painel)
 - [vagas.csv](https://projetoindustrial.github.io/vagas/dados/vagas.csv): todas as vagas em CSV
 - [vagas.jsonl](https://projetoindustrial.github.io/vagas/dados/vagas.jsonl): todas as vagas em JSON Lines, com requisitos estimados e texto da vaga
 - [empresas.json](https://projetoindustrial.github.io/vagas/dados/empresas.json): empresas, unidades e canais de candidatura
-- [llms-full.txt](https://projetoindustrial.github.io/vagas/llms-full.txt): vagas do Brasil em texto corrido, por estado
+- [llms-full.txt](https://projetoindustrial.github.io/vagas/llms-full.txt): vagas no Brasil ou sem local confirmado, em texto corrido, por estado
 
 ## Páginas
 - [Empresas por categoria](https://projetoindustrial.github.io/vagas/empresas/): uma página por empresa, com vagas, unidades e canais
