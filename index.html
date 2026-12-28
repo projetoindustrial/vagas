@@ -174,7 +174,7 @@ const UFS=[...new Set(D.vag.map(v=>v[18]).filter(Boolean))].sort(),RGS=[...new S
 const HOJE=(()=>{const d=new Date();return d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')})();
 const VENC=v=>!!v[19]&&v[19]<HOJE;
 const fdm=k=>k.slice(6,8)+'/'+k.slice(4,6)+'/'+k.slice(0,4);
-const F={bt:'',cid:'',pv:'',fr:'',q:'',pz:'',v7:'',sn:'',sg:'',ds:'',dp:'',rv:'',br:'2',niv:'',are:'',ex:'',polo:'',emp:'',tp:'',uf:'',lk:'',rg:'',fo:'',fe:'',no:'',id:'',ord:'var',apenasSalvas:false,n:40};
+const F={bt:'',cid:'',pv:'',fr:'',q:'',pz:'',v7:'',sn:'',sg:'',ds:'',dp:'',rv:'',br:'2',niv:'',are:'',ex:'',polo:'',emp:'',tp:'',uf:'',lk:'',rg:'',fo:'',fe:'',no:'',id:'',ord:'pub',apenasSalvas:false,n:40};
 let aba='vagas',EF={q:'',cat:'',polo:'',n:60};
 const AV='<details class="golpe"><summary>⚠ Cuidado com golpe</summary><p style="margin:6px 0 0">Vaga séria não cobra taxa de inscrição, curso, exame, uniforme ou “taxa de contratação”. Desconfie de contato só por WhatsApp/Telegram, de proposta fácil demais e de pedido de dados bancários ou senha. Candidate-se só pelo site oficial da empresa (confira o endereço do link) e confirme a vaga no portal antes de enviar documentos.</p></details>';
 document.getElementById('sub').textContent=D.vag.length.toLocaleString('pt-BR')+' anúncios · '+D.vag.filter(v=>v[4]===2).length.toLocaleString('pt-BR')+' no Brasil · até '+ultimaPub().slice(0,5);
@@ -236,11 +236,11 @@ function vagasFiltradas(lista){
     if(F.cid&&norm(cidadeDe(v))!==F.cid)return false; if(F.pv&&D.pol[v[20]]!==F.pv)return false;
     if(q&&!(norm(v[2]+' '+v[3]+' '+(EMP[v[1]]||{}).n+' '+v[14]+' '+((EMP[v[1]]||{}).cat||'')+' '+((EMP[v[1]]||{}).setor||'')).includes(q)))return false;
     return true});
-  if(F.ord==='var')r.sort((a,b)=>a._r-b._r);else if(F.ord==='anel')r.sort((a,b)=>anel(a)-anel(b)||(b[6]||'').localeCompare(a[6]||''));else if(F.ord==='ader')r.sort((a,b)=>(ader(b)??-1)-(ader(a)??-1)||(b._t||0)-(a._t||0)||(b[6]||'').localeCompare(a[6]||''));else if(F.ord==='pub')r.sort((a,b)=>(b[6]||'').localeCompare(a[6]||''));
+  if(F.ord==='var')r.sort((a,b)=>a._r-b._r);else if(F.ord==='anel')r.sort((a,b)=>anel(a)-anel(b)||(b[6]||'').localeCompare(a[6]||''));else if(F.ord==='ader')r.sort((a,b)=>(ader(b)??-1)-(ader(a)??-1)||(b._t||0)-(a._t||0)||(b[6]||'').localeCompare(a[6]||''));else if(F.ord==='pub')r.sort((a,b)=>(b[6]||'').localeCompare(a[6]||'')||b[0]-a[0]);
   else if(F.ord==='emp')r.sort((a,b)=>((EMP[a[1]]||{}).n||'').localeCompare((EMP[b[1]]||{}).n||''));
   return r}
 function opt(arr,sel,todas){return '<option value="">'+todas+'</option>'+arr.map((x,i)=>'<option value="'+(typeof x==='object'?x[0]:i)+'"'+((typeof x==='object'?x[0]:i)==sel&&sel!==''?' selected':'')+'>'+esc(typeof x==='object'?x[1]:x)+'</option>').join('')}
-const FDEF={br:'2',ord:'var'},NSEL=['fr','br','uf','cid','pv','polo','emp','sg','niv','are','ex','sn','tp','rg','fo','fe','no','id','pz','v7','bt','lk','ds','rv','dp','ord'];
+const FDEF={br:'2',ord:'pub'},NSEL=['fr','br','uf','cid','pv','polo','emp','sg','niv','are','ex','sn','tp','rg','fo','fe','no','id','pz','v7','bt','lk','ds','rv','dp','ord'];
 const GRP=[['Onde',['br','uf','cid','pv','polo']],['Empresa',['emp','sg']],['Perfil',['niv','are','ex','sn','tp','rg']],['Requisitos',['fo','fe','no','id']],['Oportunidade',['pz','v7','fr','lk','ds']],['Controle',['rv','dp','ord']]];
 function defs(){
   const ix=a=>a.map((x,i)=>[String(i),x]),ss=a=>a.map(x=>[x,x]),sn=(l,o,t)=>({l,o,t:t||'Qualquer'});
@@ -252,7 +252,7 @@ function defs(){
   tp:sn('Tipo de vaga',ix(D.tipos)),rg:sn('Regime',ss(RGS)),fo:sn('Formação',ix(D.fac.for)),fe:sn('Ferramenta',ix(D.fac.fer)),no:sn('Norma',ix(D.fac.nor)),id:sn('Idioma',ix(D.fac.idi)),
   fr:sn('Tempo desde a publicação',[['7','Publicadas há ≤ 7 dias'],['30','Publicadas há ≤ 30 dias'],['v7','Prazo vence em ≤ 7 dias'],['n90','Excluir vagas com mais de 90 dias']],'Qualquer'),pz:sn('Prazo de inscrição',[['t','Incluir prazo encerrado'],['v','Só prazo encerrado']],'Sem prazo vencido'),bt:sn('Banco de talentos',[['1','Incluir']],'Não mostrar'),v7:sn('Vence em breve',[['1','Vence em até 7 dias']]),lk:sn('Link',[['1','Com link da vaga'],['0','Só página de carreiras']]),ds:sn('Descrição',[['1','Com descrição'],['0','Sem descrição']]),
   rv:sn('Conferência do link',[['1','Links conferidos'],['0','Links não conferidos']],'Todas'),dp:sn('Duplicidade',[['1','Possíveis duplicadas'],['0','Sem duplicidade']],'Todas'),
-  ord:{l:'Ordenar',s:1,o:[['var','Variada (sorteada a cada visita)'],['anel','Mais próximas da indústria'],['pub','Mais recentes primeiro'],['ader','Aderência ao meu perfil'],['emp','Empresa (A–Z)']]}}}
+  ord:{l:'Ordenar',s:1,o:[['pub','Mais recentes primeiro'],['var','Variada (sorteada a cada visita)'],['anel','Mais próximas da indústria'],['ader','Aderência ao meu perfil'],['emp','Empresa (A–Z)']]}}}
 const ativos=()=>NSEL.filter(k=>k!=='ord'&&F[k]!==(FDEF[k]||''));
 const resumo=()=>{const d=defs();return ativos().map(k=>{const o=d[k].o.find(x=>x[0]===String(F[k]));return d[k].l+': '+(o?o[1]:F[k])}).join(' · ')};
 function abrirFiltros(){
@@ -264,7 +264,7 @@ function abrirFiltros(){
   const cnt=()=>sh.querySelector('#sv').textContent='Ver '+vagasFiltradas(D.vag).length.toLocaleString('pt-BR'),fechar=()=>{sh.remove();render()};
   cnt();sh.querySelectorAll('select').forEach(s=>s.onchange=()=>{F[s.id.slice(2)]=s.value;F.n=40;cnt()});
   sh.querySelector('#sx').onclick=fechar;sh.querySelector('#sv').onclick=fechar;sh.onclick=e=>{if(e.target===sh)fechar()};
-  sh.querySelector('#sl').onclick=()=>{NSEL.forEach(k=>F[k]=FDEF[k]||'');F.n=40;abrirFiltros()}}
+  sh.querySelector('#sl').onclick=()=>{NSEL.forEach(k=>F[k]=FDEF[k]||'');F.n=40;render();abrirFiltros()}}
 function ultimaPub(){const m=D.vag.reduce((a,v)=>v[6]&&String(v[6])>a?String(v[6]):a,'');return m?m.slice(6,8)+'/'+m.slice(4,6)+'/'+m.slice(0,4):'sem data'}
 function cardVaga(v){
   const e=EMP[v[1]]||{n:'?'},id=v[0],f=v[16],ch=[];
@@ -294,7 +294,7 @@ function telaVagas(base,titulo){
   document.getElementById('bf').onclick=abrirFiltros;
   m.querySelectorAll('[data-qf]').forEach(b=>b.onclick=()=>{const k=b.dataset.qf,v=b.dataset.v;F[k]=String(F[k])===v?(FDEF[k]||''):v;F.n=40;render()});
   const q=document.getElementById('q');let t;q.oninput=ev=>{clearTimeout(t);t=setTimeout(()=>{F.q=q.value;F.n=40;const p=q.selectionStart;render();const q2=document.getElementById('q');q2.focus();q2.setSelectionRange(p,p)},250)};
-  const mb=document.getElementById('mais');if(mb)mb.onclick=()=>{F.n+=40;render()};
+  const mb=document.getElementById('mais');if(mb)mb.onclick=()=>{const y=scrollY;F.n+=40;render();scrollTo(0,y)};
   const ve=document.getElementById('ve');if(ve)ve.onclick=()=>{NSEL.forEach(k=>F[k]=FDEF[k]||'');F.q='';F.n=40;render()}}
 // selo do canal em linguagem de leitor: o que foi conferido e quando (o texto interno fica só nos dados)
 const SELO=s=>{s=String(s||'');const d=s.match(/\d\d\/\d\d\/\d{4}/);if(/^Duplicado/.test(s))return 'Canal repetido';if(/^Validado/.test(s))return d?'Conferido em '+d[0]:'Conferido (data não registrada)';if(/^Não testado/.test(s))return 'Ainda não conferido (achado por busca automática)';if(/^Não validado/.test(s))return 'Ainda não conferido';return s};
@@ -311,7 +311,7 @@ function telaEmpresas(){
   '<div class="cnt">'+r.length+' empresas</div>'+r.slice(0,EF.n).map(cardEmpresa).join('')+(r.length>EF.n?'<div class="row"><button class="btn p" id="emais">Mostrar mais</button></div>':'');
   document.getElementById('ec').onchange=e=>{EF.cat=e.target.value;EF.n=60;render()};document.getElementById('ep').onchange=e=>{EF.polo=e.target.value;EF.n=60;render()};
   const q2=document.getElementById('eq');let t;q2.oninput=()=>{clearTimeout(t);t=setTimeout(()=>{EF.q=q2.value;EF.n=60;const p=q2.selectionStart;render();const x=document.getElementById('eq');x.focus();x.setSelectionRange(p,p)},250)};
-  const mb=document.getElementById('emais');if(mb)mb.onclick=()=>{EF.n+=60;render()}}
+  const mb=document.getElementById('emais');if(mb)mb.onclick=()=>{const y=scrollY;EF.n+=60;render();scrollTo(0,y)}}
 function detalhe(id){
   const e=EMP[id],cs=D.can[id]||[],us=D.uni[id]||[];
   const bm=document.createElement('div');bm.className='modal';
