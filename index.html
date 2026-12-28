@@ -462,7 +462,48 @@ document.getElementById('m').onclick=e=>{
   else if(t.dataset.csv)exportarCSV()
   else if(t.dataset.d)abrirVaga(+t.dataset.d)
   else if(t.dataset.e)detalhe(+t.dataset.e)};
-render();
+// VAG-102: o endereço guarda a tela (aba, busca, filtros, vaga/empresa); salvas, candidaturas e perfil ficam só no aparelho.
+let SEMENTE=(Math.random()*1e9|0)+1,RESTAURANDO=false;
+const URL_ABAS=['vagas','emp','dir','ins','sal','sob'];
+const embaralha=()=>D.vag.forEach(v=>{let h=Math.imul((v[0]^SEMENTE)|0,2654435761);h^=h>>>15;v._r=(Math.imul(h,2246822519)>>>0)/4294967296});
+function urlEstado(extra){const p=new URLSearchParams();p.set('aba',aba);
+  if(aba==='vagas'){NSEL.concat('q').forEach(k=>{const v=String(F[k]??'');if(v!==String(FDEF[k]??''))p.set(k,v)});if(F.n>40)p.set('n',F.n);if(F.ord==='var')p.set('s',SEMENTE)}
+  if(aba==='emp'){['q','cat','polo'].forEach(k=>{if(EF[k])p.set('e_'+k,EF[k])});if(EF.n>60)p.set('e_n',EF.n)}
+  Object.entries(extra||{}).forEach(([k,v])=>p.set(k,v));return '#s:'+p}
+function lerURL(){if(!location.hash.startsWith('#s:'))return null;return new URLSearchParams(location.hash.slice(3))}
+function aplicaURL(p){const g=(k,d)=>p&&p.has(k)?p.get(k):d;
+  aba=URL_ABAS.includes(g('aba'))?g('aba'):'vagas';
+  NSEL.concat('q').forEach(k=>F[k]=g(k,FDEF[k]||''));F.n=+g('n',40)||40;F.apenasSalvas=false;
+  EF.q=g('e_q','');EF.cat=g('e_cat','');EF.polo=g('e_polo','');EF.n=+g('e_n',60)||60;
+  if(p&&+p.get('s')){SEMENTE=+p.get('s');embaralha()}}
+function grava(){if(RESTAURANDO||document.querySelector('.modal'))return;const h=urlEstado(),p=lerURL();
+  if(h===location.hash)return;
+  if(p&&p.get('aba')!==aba){history.pushState({y:0},'',h)}else history.replaceState(history.state,'',h)}
+function compartilhar(titulo){const u=location.href;
+  if(navigator.share){navigator.share({title:titulo,url:u}).catch(()=>{});return}
+  const ok=()=>{const t=document.createElement('div');t.setAttribute('role','status');t.textContent='Link copiado';t.style.cssText='position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#000;color:#fff;padding:8px 14px;border-radius:8px;z-index:99';document.body.appendChild(t);setTimeout(()=>t.remove(),2000)};
+  if(navigator.clipboard)navigator.clipboard.writeText(u).then(ok,()=>prompt('Copie o link:',u));else prompt('Copie o link:',u)}
+function botaoLink(rotulo,titulo){const b=document.createElement('button');b.type='button';b.className='btn';b.dataset.link='1';b.textContent=rotulo;b.style.cssText='margin:6px 0;padding:4px 10px;font-size:13px';b.onclick=ev=>{ev.stopPropagation();compartilhar(titulo)};return b}
+function poeBotaoBusca(){const m=document.getElementById('m'),bar=m.querySelector('.bar');if(aba==='vagas'&&bar&&!m.querySelector('[data-link]'))bar.after(botaoLink('Compartilhar esta busca','Vagas do Painel'))}
+const _render=render,_telaVagas=telaVagas,_telaEmpresas=telaEmpresas,_abrirVaga=abrirVaga,_detalhe=detalhe;
+telaVagas=function(...a){_telaVagas(...a);grava();poeBotaoBusca()};
+telaEmpresas=function(...a){_telaEmpresas(...a);grava()};
+render=function(){_render();grava();poeBotaoBusca()};
+function entraModal(chave,id){if(RESTAURANDO)return;history.replaceState({y:scrollY},'',urlEstado());history.pushState({modal:1,y:scrollY},'',urlEstado({[chave]:id}))}
+function botaoNoModal(titulo){const m=[...document.querySelectorAll('.modal')].pop();if(m&&!m.querySelector('[data-link]'))(m.querySelector('.box')||m.firstElementChild||m).appendChild(botaoLink('Compartilhar',titulo))}
+abrirVaga=async function(id){const v=D.vag.find(x=>x[0]==id);if(!v)return;entraModal('vaga',id);await _abrirVaga(id);botaoNoModal(v[2])};
+detalhe=function(id){if(!EMP[id])return;entraModal('empresa',id);_detalhe(id);botaoNoModal(EMP[id].n)};
+function mostraURL(y){RESTAURANDO=true;const p=lerURL();document.querySelectorAll('.modal,.sheet').forEach(x=>x.remove());aplicaURL(p);_render();poeBotaoBusca();
+  if(p&&p.get('vaga'))abrirVaga(+p.get('vaga'));else if(p&&p.get('empresa'))detalhe(+p.get('empresa'));
+  RESTAURANDO=false;if(y!=null)scrollTo(0,y)}
+// fechar a vaga/empresa pelo botão da tela desfaz a entrada do histórico
+new MutationObserver(()=>{if(RESTAURANDO||document.querySelector('.modal'))return;const p=lerURL();if(!p||!(p.has('vaga')||p.has('empresa')))return;
+  if(history.state&&history.state.modal){history.back()}else history.replaceState(history.state,'',urlEstado())}).observe(document.body,{childList:true});
+let tRol;addEventListener('scroll',()=>{clearTimeout(tRol);tRol=setTimeout(()=>{if(!document.querySelector('.modal')&&location.hash.startsWith('#s:'))history.replaceState({y:scrollY},'')},150)},{passive:true});
+addEventListener('popstate',e=>{if(location.hash&&!location.hash.startsWith('#s:'))return;mostraURL(e.state?e.state.y:0)});
+history.scrollRestoration='manual';
+embaralha();
+if(lerURL())mostraURL(0);else render();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
 <script>
