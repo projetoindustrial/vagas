@@ -1,9 +1,9 @@
 ﻿perfil,vagas_validas,empresas,fontes,forca,ultimos_90d,de_91_a_180d,offshore,maior_empresa_pct,data_presumida,escopo
 Supervisor / Coordenador de operações e manutenção,332,82,4,forte,320,12,70,11,72,genérico (balde)
-Mecânico / Técnico mecânico de manutenção,257,58,4,forte,245,12,33,7,55,industrial específico
-Analista / Especialista corporativo (outros),202,71,4,forte,197,5,7,6,43,corporativo
+Mecânico / Técnico mecânico de manutenção,257,58,4,forte,244,13,33,7,55,industrial específico
+Analista / Especialista corporativo (outros),201,71,4,forte,196,5,6,6,43,corporativo
 Aprendiz / Estágio,197,60,2,forte,178,19,21,7,38,corporativo
-Operador (outros),197,46,2,forte,178,19,0,26,26,genérico (balde)
+Operador (outros),197,46,2,forte,177,20,0,26,26,genérico (balde)
 Administrativo / Financeiro / RH / Jurídico,153,54,4,forte,145,8,29,8,31,corporativo
 "Engenheiro (elétrico, mecânico, produção, outros)",130,46,3,forte,117,13,34,9,16,genérico (balde)
 Operador de produção / processo,119,34,4,forte,114,5,6,24,19,industrial específico
@@ -14,7 +14,7 @@ Eletricista,82,27,4,forte,76,6,9,13,28,industrial específico
 Montador / Andaimeiro / Acesso por corda,82,22,4,forte,82,0,33,17,18,industrial específico
 Instrumentista / Técnico de automação,82,28,4,forte,80,2,19,17,17,industrial específico
 Técnico (outros),81,34,4,forte,78,3,1,12,10,genérico (balde)
-Comercial / Vendas,77,22,2,forte,77,0,14,34,8,corporativo
+Comercial / Vendas,76,21,2,forte,76,0,14,34,8,corporativo
 Motorista,76,12,3,forte,76,0,5,49,5,industrial específico
 Caldeireiro / Serralheiro,67,22,3,forte,63,4,24,9,11,industrial específico
 Operador de guindaste / Munck / Ajudante de carga,64,22,4,forte,61,3,18,11,11,industrial específico
@@ -35,7 +35,7 @@ Hotelaria e saúde embarcada,26,9,3,forte,25,1,17,8,2,industrial específico
 Encanador / Tubulação,26,6,3,fraco,26,0,3,58,18,industrial específico
 Brigada / Resposta a emergência,22,4,2,fraco,22,0,19,55,12,industrial específico
 Projetista / Desenhista,21,7,2,médio,17,4,3,19,2,industrial específico
-Usinagem / CNC,20,10,3,médio,19,1,2,20,2,industrial específico
+Usinagem / CNC,20,10,3,médio,18,2,2,20,2,industrial específico
 Maquinista / Oficial de máquinas,17,4,2,médio,16,1,3,35,1,industrial específico
 Pedreiro / Armador / Carpinteiro,14,6,3,médio,13,1,3,29,6,industrial específico
 Engenheiro de segurança do trabalho,8,5,3,fraco,8,0,1,25,0,industrial específico

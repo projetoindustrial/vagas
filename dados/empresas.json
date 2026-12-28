@@ -14128,7 +14128,17 @@
   "slug": "362-maersk",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/362-maersk.html",
   "unidades": [],
-  "canais": [],
+  "canais": [
+   [
+    "C743",
+    "ATS – Workday",
+    "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 27/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
   "n_vagas": 0
  },
  {
