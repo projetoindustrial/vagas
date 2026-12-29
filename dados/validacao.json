@@ -1,6 +1,32 @@
 {
- "snapshot_id": "20261225-a41b059e18",
- "gerado_em": "2026-12-28",
+ "prazo_por_recorte": {
+  "brasil": {
+   "a_vencer": 3045,
+   "vencido": 488,
+   "sem_prazo": 1084,
+   "total": 4617
+  },
+  "sem_local_confirmado": {
+   "a_vencer": 22,
+   "vencido": 7,
+   "sem_prazo": 14,
+   "total": 43
+  },
+  "fora_do_brasil": {
+   "a_vencer": 0,
+   "vencido": 0,
+   "sem_prazo": 4285,
+   "total": 4285
+  },
+  "total": {
+   "a_vencer": 3067,
+   "vencido": 495,
+   "sem_prazo": 5383,
+   "total": 8945
+  }
+ },
+ "snapshot_id": "20261225-68ebb39aa9",
+ "gerado_em": "2026-12-29",
  "leituras": [
   "2026-10-13",
   "2026-12-25"
@@ -9,6 +35,6 @@
  "brasil": 4617,
  "sem_local_confirmado": 43,
  "fora_do_brasil": 4285,
- "empresas_monitoradas": 364,
+ "empresas_monitoradas": 374,
  "empresas_com_vaga": 132
 }

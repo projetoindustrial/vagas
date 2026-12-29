@@ -4891,6 +4891,15 @@
     3,
     "Não testado (busca gerada)",
     "Busca em site de terceiros"
+   ],
+   [
+    "C754",
+    "ATS – Pandapé",
+    "https://conlog2.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
    ]
   ],
   "n_vagas": 0
@@ -14398,7 +14407,17 @@
   "slug": "374-bsm",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/374-bsm.html",
   "unidades": [],
-  "canais": [],
+  "canais": [
+   [
+    "C745",
+    "ATS – Gupy",
+    "https://bsmengenharia.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
   "n_vagas": 0
  },
  {
@@ -16428,5 +16447,305 @@
    ]
   ],
   "n_vagas": 20
+ },
+ {
+  "id": 453,
+  "n": "Aliança Navegação e Logística",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C744",
+    "ATS – Gupy",
+    "https://alianca.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 454,
+  "n": "Fogás",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C746",
+    "ATS – Gupy",
+    "https://vagasfogas.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 455,
+  "n": "ILPEA do Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C747",
+    "ATS – Gupy",
+    "https://ilpea.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 456,
+  "n": "Nexa Resources",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C748",
+    "ATS – Gupy",
+    "https://vempranexa.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 457,
+  "n": "Norsul",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C749",
+    "ATS – Gupy",
+    "https://norsul.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 458,
+  "n": "Ultrapar",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C750",
+    "ATS – Gupy",
+    "https://grupoultra.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 459,
+  "n": "Cia. Hering",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C751",
+    "ATS – Gupy",
+    "https://ciahering.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 460,
+  "n": "Svitzer",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C752",
+    "ATS – Workday",
+    "https://svitzer.wd3.myworkdayjobs.com/Svitzer_Careers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 461,
+  "n": "Samsung Electronics Brasil",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C753",
+    "ATS – Workday",
+    "https://sec.wd3.myworkdayjobs.com/Samsung_Careers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 462,
+  "n": "Grupo 3NF",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C755",
+    "ATS – TOTVS",
+    "https://atracaodetalentos.totvs.app/vagasgrupo3nf",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 28/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
  }
 ]
