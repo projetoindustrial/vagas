@@ -242,14 +242,22 @@ function vagasFiltradas(lista){
 function opt(arr,sel,todas){return '<option value="">'+todas+'</option>'+arr.map((x,i)=>'<option value="'+(typeof x==='object'?x[0]:i)+'"'+((typeof x==='object'?x[0]:i)==sel&&sel!==''?' selected':'')+'>'+esc(typeof x==='object'?x[1]:x)+'</option>').join('')}
 const FDEF={br:'2',ord:'pub'},NSEL=['fr','br','uf','cid','pv','polo','emp','sg','niv','are','ex','sn','tp','rg','fo','fe','no','id','pz','v7','bt','lk','ds','rv','dp','ord'];
 const GRP=[['Onde',['br','uf','cid','pv','polo']],['Empresa',['emp','sg']],['Perfil',['niv','are','ex','sn','tp','rg']],['Requisitos',['fo','fe','no','id']],['Oportunidade',['pz','v7','fr','lk','ds']],['Controle',['rv','dp','ord']]];
+let CIDS=null;
+function cidades(){if(!CIDS){const m=new Map();D.vag.forEach(v=>{if(v[4]!==2)return;const c=cidadeDe(v),k=norm(c);if(c.length>1&&!m.has(k))m.set(k,c)});CIDS=[...m].sort((a,b)=>a[1].localeCompare(b[1]))}return CIDS}
+// lista vazia: diz o motivo e o que dá para soltar
+function explicaVazio(ve){const caixa=ve.parentNode,add=(t,fn)=>{const b=document.createElement('button');b.type='button';b.className='btn';b.style.cssText='margin:4px';b.textContent=t;b.onclick=fn;caixa.appendChild(b)};
+  const q=norm(F.q||''),semColeta=q.length>2?D.emp.filter(e=>!NVB[e.id]&&e.st!=='Duplicata'&&norm(e.n).includes(q)).slice(0,3):F.emp&&!NVB[+F.emp]?[EMP[+F.emp]]:[];
+  if(semColeta.length){const p=document.createElement('p');p.className='ds-empty__text';p.textContent=semColeta.map(e=>e.n).join(', ')+': sem vaga coletada no Brasil. Veja o canal direto, que não tem coleta automática.';caixa.appendChild(p);add('Abrir a aba Direta',()=>{aba='dir';render()})}
+  const d=defs(),sobra=[];ativos().concat(F.q?['q']:[]).forEach(k=>{const antes=F[k];F[k]=FDEF[k]||'';const n=vagasFiltradas(D.vag).length;F[k]=antes;if(n)sobra.push([k,n])});
+  sobra.sort((a,b)=>b[1]-a[1]).slice(0,4).forEach(([k,n])=>add('Sem '+(k==='q'?'a busca':'«'+d[k].l+'»')+': '+n.toLocaleString('pt-BR')+' vaga(s)',()=>{F[k]=FDEF[k]||'';F.n=40;render()}))}
 function defs(){
   const ix=a=>a.map((x,i)=>[String(i),x]),ss=a=>a.map(x=>[x,x]),sn=(l,o,t)=>({l,o,t:t||'Qualquer'});
   const emps=D.emp.filter(e=>NVB[e.id]||F.br==='1').map(e=>[String(e.id),e.n]).sort((a,b)=>a[1].localeCompare(b[1]));
-  return{ex:sn('Grande área',EX.map((n,i)=>[String(i),n]),'Todos'),br:{l:'País',s:1,o:[['2','Brasil (confirmado + local não informado)'],['3','Só Brasil confirmado'],['1','Todas (inclui exterior)']]},uf:sn('Estado',ss(UFS),'Todos'),polo:sn('Polo da empresa',ss(POLOS),'Todos'),
-  cid:sn('Cidade da vaga',F.cid?[[F.cid,cidadeDe(D.vag.find(v=>norm(cidadeDe(v))===F.cid)||[])||F.cid]]:[],'Todas'),pv:sn('Polo no local da vaga',F.pv?[[F.pv,F.pv]]:[],'Todos'),
+  return{ex:sn('Grande área',EX.map((n,i)=>[String(i),n]),'Todos'),br:{l:'País',s:1,o:[['2','Brasil (confirmado + local não informado)'],['3','Só Brasil confirmado'],['1','Todas (inclui exterior)']]},uf:sn('Estado da vaga',ss(UFS.filter(u=>u!=='BR')),'Todos'),polo:sn('Empresa com unidade no polo (não é o local da vaga)',ss(POLOS),'Todos'),
+  cid:sn('Cidade da vaga',cidades(),'Todas'),pv:sn('Vaga localizada no polo',ss(D.pol.filter(Boolean)),'Todos'),
   emp:sn('Empresa',emps,'Todas'),sg:sn('Segmento da empresa',SEGS.map(c=>[c,CATL(c)]),'Todos'),niv:sn('Nível',ix(D.niv),'Todos'),are:sn('Área profissional',ix(D.are).filter(x=>x[1]!=='—'),'Todas'),
   sn:sn('Senioridade (indicativa)',[['entry','Estágio / entrada'],['junior','Júnior'],['mid','Pleno'],['senior','Sênior / especialista'],['lead','Coordenação / gestão'],['unknown','Não identificada']]),
-  tp:sn('Tipo de vaga',ix(D.tipos)),rg:sn('Regime',ss(RGS)),fo:sn('Formação',ix(D.fac.for)),fe:sn('Ferramenta',ix(D.fac.fer)),no:sn('Norma',ix(D.fac.nor)),id:sn('Idioma',ix(D.fac.idi)),
+  tp:sn('Tipo de vaga',ix(D.tipos)),rg:sn('Modalidade (presencial, híbrido, remoto)',ss(RGS)),fo:sn('Formação',ix(D.fac.for)),fe:sn('Ferramenta',ix(D.fac.fer)),no:sn('Norma',ix(D.fac.nor)),id:sn('Idioma',ix(D.fac.idi)),
   fr:sn('Tempo desde a publicação',[['7','Publicadas há ≤ 7 dias'],['30','Publicadas há ≤ 30 dias'],['v7','Prazo vence em ≤ 7 dias'],['n90','Excluir vagas com mais de 90 dias']],'Qualquer'),pz:sn('Prazo de inscrição',[['t','Incluir prazo encerrado'],['v','Só prazo encerrado']],'Sem prazo vencido'),bt:sn('Banco de talentos',[['1','Incluir']],'Não mostrar'),v7:sn('Vence em breve',[['1','Vence em até 7 dias']]),lk:sn('Link',[['1','Com link da vaga'],['0','Só página de carreiras']]),ds:sn('Descrição',[['1','Com descrição'],['0','Sem descrição']]),
   rv:sn('Conferência do link',[['1','Links conferidos'],['0','Links não conferidos']],'Todas'),dp:sn('Duplicidade',[['1','Possíveis duplicadas'],['0','Sem duplicidade']],'Todas'),
   ord:{l:'Ordenar',s:1,o:[['pub','Mais recentes primeiro'],['var','Variada (sorteada a cada visita)'],['anel','Mais próximas da indústria'],['ader','Aderência ao meu perfil'],['emp','Empresa (A–Z)']]}}}
@@ -259,7 +267,7 @@ function abrirFiltros(){
   document.querySelectorAll('.sheet').forEach(x=>x.remove());
   const d=defs(),sh=document.createElement('div');sh.className='sheet';
   const sel=k=>'<label class="lb" for="f_'+k+'">'+d[k].l+'</label><select id="f_'+k+'">'+(d[k].s?'':'<option value="">'+d[k].t+'</option>')+d[k].o.map(x=>'<option value="'+esc(x[0])+'"'+(String(F[k])===x[0]?' selected':'')+'>'+esc(x[1])+'</option>').join('')+'</select>';
-  sh.innerHTML='<div class="box"><div class="hd"><b>Filtros</b><button class="btn" id="sx">Fechar</button></div><div class="bd">'+GRP.map(g=>'<div class="sec">'+g[0].toUpperCase()+'</div>'+g[1].filter(k=>(k!=='cid'&&k!=='pv')||F[k]).map(sel).join('')+(g[0]==='Requisitos'?'<div class="sub" style="margin-top:6px">Só alcançam vagas com detalhe lido (Gupy, Workday e Oracle do Brasil).</div>':'')).join('')+'</div><div class="ft"><button class="btn" id="sl">Limpar</button><button class="btn p" id="sv"></button></div></div>';
+  sh.innerHTML='<div class="box"><div class="hd"><b>Filtros</b><button class="btn" id="sx">Fechar</button></div><div class="bd">'+GRP.map(g=>'<div class="sec">'+g[0].toUpperCase()+'</div>'+g[1].map(sel).join('')+(g[0]==='Requisitos'?'<div class="sub" style="margin-top:6px">Só alcançam vagas com detalhe lido (Gupy, Workday e Oracle do Brasil).</div>':'')).join('')+'</div><div class="ft"><button class="btn" id="sl">Limpar</button><button class="btn p" id="sv"></button></div></div>';
   document.body.appendChild(sh);
   const cnt=()=>sh.querySelector('#sv').textContent='Ver '+vagasFiltradas(D.vag).length.toLocaleString('pt-BR'),fechar=()=>{sh.remove();render()};
   cnt();sh.querySelectorAll('select').forEach(s=>s.onchange=()=>{F[s.id.slice(2)]=s.value;F.n=40;cnt()});
@@ -307,7 +315,7 @@ function telaVagas(base,titulo){
   m.querySelectorAll('[data-qf]').forEach(b=>b.onclick=()=>{const k=b.dataset.qf,v=b.dataset.v;F[k]=String(F[k])===v?(FDEF[k]||''):v;F.n=40;render()});
   const q=document.getElementById('q');let t;q.oninput=ev=>{clearTimeout(t);t=setTimeout(()=>{F.q=q.value;F.n=40;const p=q.selectionStart;render();const q2=document.getElementById('q');q2.focus();q2.setSelectionRange(p,p)},250)};
   const mb=document.getElementById('mais');if(mb)mb.onclick=()=>{const y=scrollY;F.n+=40;render();scrollTo(0,y)};
-  const ve=document.getElementById('ve');if(ve)ve.onclick=()=>{NSEL.forEach(k=>F[k]=FDEF[k]||'');F.q='';F.n=40;render()}}
+  const ve=document.getElementById('ve');if(ve)explicaVazio(ve);if(ve)ve.onclick=()=>{NSEL.forEach(k=>F[k]=FDEF[k]||'');F.q='';F.n=40;render()}}
 // selo do canal em linguagem de leitor: o que foi conferido e quando (o texto interno fica só nos dados)
 const SELO=s=>{s=String(s||'');const d=s.match(/\d\d\/\d\d\/\d{4}/);if(/^Duplicado/.test(s))return 'Canal repetido';if(/^Validado/.test(s))return d?'Conferido em '+d[0]:'Conferido (data não registrada)';if(/^Não testado/.test(s))return 'Ainda não conferido (achado por busca automática)';if(/^Não validado/.test(s))return 'Ainda não conferido';return s};
 function cardEmpresa(e){
