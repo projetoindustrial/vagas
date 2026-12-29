@@ -247,7 +247,7 @@ let CIDS=null;
 function cidades(){if(!CIDS){const m=new Map();D.vag.forEach(v=>{if(v[4]!==2)return;const c=cidadeDe(v),k=norm(c);if(c.length>1&&!m.has(k))m.set(k,c)});CIDS=[...m].sort((a,b)=>a[1].localeCompare(b[1]))}return CIDS}
 // lista vazia: diz o motivo e o que dá para soltar
 function explicaVazio(ve){const caixa=ve.parentNode,add=(t,fn)=>{const b=document.createElement('button');b.type='button';b.className='btn';b.style.cssText='margin:4px';b.textContent=t;b.onclick=fn;caixa.appendChild(b)};
-  const q=norm(F.q||''),semColeta=q.length>2?D.emp.filter(e=>!NVB[e.id]&&e.st!=='Duplicata'&&norm(e.n).includes(q)).slice(0,3):F.emp&&!NVB[+F.emp]?[EMP[+F.emp]]:[];
+  const q=norm(F.q||''),semColeta=q.length>2?D.emp.filter(e=>!NVB[e.id]&&e.st!=='Duplicata'&&norm(e.n).includes(q)).slice(0,3):F.emp&&EMP[+F.emp]&&!NVB[+F.emp]?[EMP[+F.emp]]:[];
   if(semColeta.length){const p=document.createElement('p');p.className='ds-empty__text';p.textContent=semColeta.map(e=>e.n).join(', ')+': sem vaga coletada no Brasil. Veja o canal direto, que não tem coleta automática.';caixa.appendChild(p);add('Abrir a aba Direta',()=>{aba='dir';render()})}
   const d=defs(),sobra=[];ativos().concat(F.q?['q']:[]).forEach(k=>{const antes=F[k];F[k]=FDEF[k]||'';const n=vagasFiltradas(D.vag).length;F[k]=antes;if(n)sobra.push([k,n])});
   sobra.sort((a,b)=>b[1]-a[1]).slice(0,4).forEach(([k,n])=>add('Sem '+(k==='q'?'a busca':'«'+d[k].l+'»')+': '+n.toLocaleString('pt-BR')+' vaga(s)',()=>{F[k]=FDEF[k]||'';F.n=40;render()}))}
