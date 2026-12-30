@@ -1,8 +1,8 @@
 {
  "prazo_por_recorte": {
   "brasil": {
-   "a_vencer": 3045,
-   "vencido": 488,
+   "a_vencer": 3035,
+   "vencido": 498,
    "sem_prazo": 1084,
    "total": 4617
   },
@@ -19,14 +19,14 @@
    "total": 4285
   },
   "total": {
-   "a_vencer": 3067,
-   "vencido": 495,
+   "a_vencer": 3057,
+   "vencido": 505,
    "sem_prazo": 5383,
    "total": 8945
   }
  },
- "snapshot_id": "20261225-68ebb39aa9",
- "gerado_em": "2026-12-29",
+ "snapshot_id": "20261225-02c93736ef",
+ "gerado_em": "2026-12-30",
  "leituras": [
   "2026-10-13",
   "2026-12-25"
@@ -35,6 +35,6 @@
  "brasil": 4617,
  "sem_local_confirmado": 43,
  "fora_do_brasil": 4285,
- "empresas_monitoradas": 374,
+ "empresas_monitoradas": 410,
  "empresas_com_vaga": 132
 }

@@ -581,6 +581,15 @@
     1,
     "Validado (200 + nome)",
     "Site da empresa: procure Trabalhe conosco"
+   ],
+   [
+    "C790",
+    "E-mail geral da empresa",
+    null,
+    0,
+    1,
+    "Não verificado (mapa interno, 30/12/2026)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -1497,6 +1506,15 @@
     1,
     "Validado (200 + nome)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C791",
+    "E-mail geral da empresa",
+    null,
+    0,
+    1,
+    "Não verificado (mapa interno, 30/12/2026)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -14153,7 +14171,7 @@
  {
   "id": 363,
   "n": "Friboi/JBS",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14283,7 +14301,7 @@
  {
   "id": 369,
   "n": "KAEFER",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15003,7 +15021,7 @@
  {
   "id": 404,
   "n": "Ambev",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15113,7 +15131,7 @@
  {
   "id": 409,
   "n": "VLI Logística",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15143,7 +15161,7 @@
  {
   "id": 410,
   "n": "JSL",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15173,7 +15191,7 @@
  {
   "id": 411,
   "n": "Tegma",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15203,7 +15221,7 @@
  {
   "id": 412,
   "n": "Log-In Logística",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15293,7 +15311,7 @@
  {
   "id": 415,
   "n": "Rumo Logística",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15323,7 +15341,7 @@
  {
   "id": 416,
   "n": "Hidrovias do Brasil",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15353,7 +15371,7 @@
  {
   "id": 417,
   "n": "Engeman",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15383,7 +15401,7 @@
  {
   "id": 418,
   "n": "Vertical Group",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15413,7 +15431,7 @@
  {
   "id": 419,
   "n": "Votorantim Cimentos",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15443,7 +15461,7 @@
  {
   "id": 420,
   "n": "ArcelorMittal Tubarão",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15473,7 +15491,7 @@
  {
   "id": 421,
   "n": "ArcelorMittal Tuper",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15503,7 +15521,7 @@
  {
   "id": 422,
   "n": "Usiminas",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15533,7 +15551,7 @@
  {
   "id": 423,
   "n": "CSN Siderurgia",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15563,7 +15581,7 @@
  {
   "id": 424,
   "n": "CBA",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15593,7 +15611,7 @@
  {
   "id": 425,
   "n": "Suzano",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15623,7 +15641,7 @@
  {
   "id": 426,
   "n": "Eldorado Brasil",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15662,7 +15680,7 @@
  {
   "id": 427,
   "n": "Dexco",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15692,7 +15710,7 @@
  {
   "id": 428,
   "n": "Minerva Foods",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15722,7 +15740,7 @@
  {
   "id": 429,
   "n": "Raízen",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15752,7 +15770,7 @@
  {
   "id": 430,
   "n": "Grupo Piracanjuba",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15782,7 +15800,7 @@
  {
   "id": 431,
   "n": "Mondelez Brasil",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15821,7 +15839,7 @@
  {
   "id": 432,
   "n": "Volkswagen do Brasil",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15851,7 +15869,7 @@
  {
   "id": 433,
   "n": "Scania Brasil",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15881,7 +15899,7 @@
  {
   "id": 434,
   "n": "General Motors Brasil",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15911,7 +15929,7 @@
  {
   "id": 435,
   "n": "WEG",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15941,7 +15959,7 @@
  {
   "id": 436,
   "n": "Marcopolo",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15971,7 +15989,7 @@
  {
   "id": 437,
   "n": "Randoncorp",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16001,7 +16019,7 @@
  {
   "id": 438,
   "n": "Simpress",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16031,7 +16049,7 @@
  {
   "id": 439,
   "n": "Gertec",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16061,7 +16079,7 @@
  {
   "id": 440,
   "n": "Grendene",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16091,7 +16109,7 @@
  {
   "id": 441,
   "n": "Grupo S2 (Redley/Kenner)",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16121,7 +16139,7 @@
  {
   "id": 442,
   "n": "Alpargatas (Havaianas)",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16151,7 +16169,7 @@
  {
   "id": 443,
   "n": "Hypera Pharma",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16181,7 +16199,7 @@
  {
   "id": 444,
   "n": "Natura &Co",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16211,7 +16229,7 @@
  {
   "id": 445,
   "n": "Grupo Boticário",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16241,7 +16259,7 @@
  {
   "id": 446,
   "n": "Grupo Herval",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16271,7 +16289,7 @@
  {
   "id": 447,
   "n": "Mercedes-Benz Caminhões e Ônibus",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16301,7 +16319,7 @@
  {
   "id": 448,
   "n": "Renault do Brasil",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16331,7 +16349,7 @@
  {
   "id": 449,
   "n": "CAOA",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16361,7 +16379,7 @@
  {
   "id": 450,
   "n": "Lactalis Brasil",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16391,7 +16409,7 @@
  {
   "id": 451,
   "n": "Valeo Brasil",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16421,7 +16439,7 @@
  {
   "id": 452,
   "n": "Coca-Cola FEMSA Brasil",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16474,6 +16492,15 @@
     1,
     "Validado (verificação no GitHub Actions 28/12/2026)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C789",
+    "E-mail geral da empresa",
+    null,
+    0,
+    1,
+    "Não verificado (mapa interno, 30/12/2026)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -16684,6 +16711,15 @@
     1,
     "Validado (verificação no GitHub Actions 28/12/2026)",
     "Cadastro no portal de vagas"
+   ],
+   [
+    "C792",
+    "E-mail de recrutamento",
+    null,
+    0,
+    1,
+    "Não verificado (mapa interno, 30/12/2026)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
@@ -16744,6 +16780,1086 @@
     1,
     "Validado (verificação no GitHub Actions 28/12/2026)",
     "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 463,
+  "n": "Excelerate Energy Brasil",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C756",
+    "ATS – Workday",
+    "https://excelerateenergy.wd503.myworkdayjobs.com/en-US/ExcelerateEnergy",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 464,
+  "n": "Albriggs Defesa Ambiental",
+  "cat": "Apoio logístico",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C757",
+    "ATS – Pandapé",
+    "https://albriggs.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 465,
+  "n": "Alcoa World Alumina Brasil",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C758",
+    "ATS – Workday",
+    "https://alcoa.wd5.myworkdayjobs.com/careers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 466,
+  "n": "Bristow Brasil",
+  "cat": "Apoio logístico",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C759",
+    "ATS – Workday",
+    "https://bristow.wd1.myworkdayjobs.com/Careers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 467,
+  "n": "Fluxo Soluções Integradas",
+  "cat": "Serviços industriais / EPC / Logística",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C760",
+    "ATS – Gupy",
+    "https://fluxo.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 468,
+  "n": "Heating & Cooling",
+  "cat": "Serviços industriais / EPC / Logística",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C761",
+    "ATS – Pandapé",
+    "https://heatingecoolingtecnologiatermica.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 469,
+  "n": "HMH",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C762",
+    "ATS – Workday",
+    "https://hmhw.wd12.myworkdayjobs.com/HMH_Careers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 470,
+  "n": "Karoon Brasil",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C763",
+    "ATS – Gupy",
+    "https://karoonbrasil.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 471,
+  "n": "Kempetro Engenharia",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C764",
+    "ATS – Gupy",
+    "https://vocenakempetro.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 472,
+  "n": "LHG Mining",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C765",
+    "ATS – Gupy",
+    "https://lhgmining.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 473,
+  "n": "Lubrin",
+  "cat": "Serviços industriais / EPC / Logística",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C766",
+    "ATS – Pandapé",
+    "https://lubrinlubrificacaoindustrialeireli.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 474,
+  "n": "Macnor Marine",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C767",
+    "ATS – Gupy",
+    "https://macnor.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 475,
+  "n": "MI Electric Brasil",
+  "cat": "Serviços industriais / EPC / Logística",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C768",
+    "ATS – Pandapé",
+    "https://mielectricbrazil.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 476,
+  "n": "Origem Energia",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C769",
+    "ATS – Gupy",
+    "https://origemenergia.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 477,
+  "n": "Sulzer",
+  "cat": "Serviços industriais / EPC / Logística",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C770",
+    "ATS – Workday",
+    "https://sulzer.wd502.myworkdayjobs.com/SulzerJobs",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 478,
+  "n": "TMSA",
+  "cat": "Serviços industriais / EPC / Logística",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C771",
+    "ATS – Gupy",
+    "https://tmsa.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 479,
+  "n": "Vast",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C772",
+    "ATS – Gupy",
+    "https://vastinfraestrutura.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 480,
+  "n": "Wilhelmsen Ship Management",
+  "cat": "Apoio logístico",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C773",
+    "ATS – Workday",
+    "https://wilhelmsen.wd3.myworkdayjobs.com/Wilhelmsen",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 481,
+  "n": "Auren Energia",
+  "cat": "Utilidades / Energia / Ambiente",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C774",
+    "ATS – Gupy",
+    "https://aurenenergia.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 482,
+  "n": "AXIA Energia",
+  "cat": "Utilidades / Energia / Ambiente",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C775",
+    "ATS – Gupy",
+    "https://axiaenergia.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 483,
+  "n": "Betunel",
+  "cat": "Química / Especialidades",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C776",
+    "ATS – Gupy",
+    "https://betunel.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 484,
+  "n": "Celeo Redes Brasil",
+  "cat": "Utilidades / Energia / Ambiente",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C777",
+    "ATS – Gupy",
+    "https://celeo.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 485,
+  "n": "Comgás",
+  "cat": "Distribuição (GLP / combustíveis / química)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C778",
+    "ATS – Gupy",
+    "https://vemsercomgas.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 486,
+  "n": "Engie Brasil Energia",
+  "cat": "Utilidades / Energia / Ambiente",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C779",
+    "ATS – Gupy",
+    "https://engiebrasilenergia.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 487,
+  "n": "Equinor Brasil",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C780",
+    "ATS – Workday",
+    "https://equinor.wd3.myworkdayjobs.com/EQNR",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 488,
+  "n": "ERM Brasil",
+  "cat": "Utilidades / Energia / Ambiente",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C781",
+    "ATS – Workday",
+    "https://erm.wd3.myworkdayjobs.com/ERM_Careers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 489,
+  "n": "Iconic Lubrificantes",
+  "cat": "Distribuição (GLP / combustíveis / química)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C782",
+    "ATS – Gupy",
+    "https://iconic.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 490,
+  "n": "Jirau Energia",
+  "cat": "Utilidades / Energia / Ambiente",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C783",
+    "ATS – Gupy",
+    "https://jirauenergia.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 491,
+  "n": "Matrix Gás/Energia",
+  "cat": "Distribuição (GLP / combustíveis / química)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C784",
+    "ATS – Gupy",
+    "https://matrixenergia.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 492,
+  "n": "Pepperl+Fuchs Brasil",
+  "cat": "Serviços industriais / EPC / Logística",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C785",
+    "ATS – Workday",
+    "https://pepperlfuchs.wd103.myworkdayjobs.com/PepperlFuchs",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 493,
+  "n": "Repsol Sinopec",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C786",
+    "ATS – Workday",
+    "https://repsol.wd3.myworkdayjobs.com/Sinopec",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 494,
+  "n": "Speedcast/Caprock Brasil",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C787",
+    "ATS – Workday",
+    "https://speedcast.wd1.myworkdayjobs.com/speedcastcareers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 495,
+  "n": "Viridien Brasil",
+  "cat": "Offshore / O&G",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C788",
+    "ATS – Workday",
+    "https://cgg.wd103.myworkdayjobs.com/viridiencareers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 496,
+  "n": "AK Operações do Brasil / AKOFS",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C793",
+    "E-mail de recrutamento",
+    null,
+    0,
+    1,
+    "Não verificado (mapa interno, 30/12/2026)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 497,
+  "n": "Marlin Navegação",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C794",
+    "E-mail de recrutamento",
+    null,
+    0,
+    1,
+    "Não verificado (mapa interno, 30/12/2026)",
+    "Enviar currículo por e-mail"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 498,
+  "n": "Starnav",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C795",
+    "E-mail geral da empresa",
+    null,
+    0,
+    1,
+    "Não verificado (mapa interno, 30/12/2026)",
+    "Enviar currículo por e-mail"
    ]
   ],
   "n_vagas": 0
