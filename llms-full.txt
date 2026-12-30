@@ -1,5 +1,7 @@
 # Vagas no Brasil ou sem local confirmado — leituras entre 13/10/2026 e 25/12/2026
 
+Identificador dos dados: 20261225-02c93736ef
+
 4660 vagas; formato: título | empresa | local | publicada | link oficial
 
 

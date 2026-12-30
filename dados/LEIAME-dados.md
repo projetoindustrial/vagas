@@ -1,5 +1,7 @@
 # Dados abertos do Painel de Vagas
 
+Identificador dos dados: 20261225-02c93736ef
+
 Gerados a partir do mesmo banco do painel (https://projetoindustrial.github.io/vagas/). Leituras das vagas: entre 13/10/2026 e 25/12/2026. 4617 no Brasil, 43 sem local confirmado e 4285 fora do Brasil. Gerado em 2026-12-30.
 
 | Arquivo | Conteúdo |
