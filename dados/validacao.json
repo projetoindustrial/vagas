@@ -36,5 +36,13 @@
  "sem_local_confirmado": 43,
  "fora_do_brasil": 4325,
  "empresas_monitoradas": 440,
- "empresas_com_vaga": 132
+ "empresas_com_vaga": 132,
+ "arquivos": {
+  "dados-vagas.json": "2d7179c6863dcc5866fb88ea19406b9219b52637290deade93082ab9894e86bb",
+  "detalhes.json": "aa417afd0b254aa412344fac0921656ae8b7f89f907e8435d285f55b82befe33",
+  "aprender.json": "80afd6a5f2efaf854ac84920df2813c581ed14bd14a2f8ac67d9437659057014",
+  "dados/empresas.json": "307b9eb8610959ec6018b98de20b288150c41f172b6ba5d56594501d2a289a0a",
+  "dados/vagas.csv": "02ad46f3335a257a13ae640ffdd068af5a53632b3aa2c89b2f5cbcd3a2821392",
+  "dados/vagas.jsonl": "356d97eb32adfec2f5e0ca368237db8bb96884347680ea01709131fc1cdcbd84"
+ }
 }
