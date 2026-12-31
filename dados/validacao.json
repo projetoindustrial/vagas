@@ -25,7 +25,7 @@
    "total": 8945
   }
  },
- "snapshot_id": "20261225-02c93736ef",
+ "snapshot_id": "20261225-17d3587764",
  "gerado_em": "2026-12-31",
  "leituras": [
   "2026-10-13",
@@ -35,6 +35,6 @@
  "brasil": 4617,
  "sem_local_confirmado": 43,
  "fora_do_brasil": 4285,
- "empresas_monitoradas": 410,
+ "empresas_monitoradas": 430,
  "empresas_com_vaga": 132
 }
