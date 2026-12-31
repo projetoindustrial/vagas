@@ -1,8 +1,8 @@
 # Vagas no Brasil ou sem local confirmado — leituras entre 13/10/2026 e 25/12/2026
 
-Identificador dos dados: 20261225-b402352977
+Identificador dos dados: 20261225-d2f91fe18b
 
-4660 vagas; formato: título | empresa | local | publicada | link oficial
+4620 vagas; formato: título | empresa | local | publicada | link oficial
 
 
 ## São Paulo (1527)
@@ -3081,7 +3081,7 @@ Identificador dos dados: 20261225-b402352977
 - Section Manager - Massas | Mondelez Brasil | Curitiba, Brazil | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Curitiba-Brazil/Section-Manager---Massas_R-182178-1
 - ESTAGIÁRIO(A) EM RISCO - PORTFOLIO | Renault do Brasil | Curitiba | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/Curitiba/ESTAGIARIO-DE-RISCO--PORTFOLIO-_JOBREQ_50285264
 
-## UF não identificada (255)
+## UF não identificada (251)
 
 - Banco de Talentos | Andrade Gutierrez |  | 22/12/2022 | https://andradegutierrez.gupy.io/jobs/3743507
 - Engenheiro(a) Sênior/Especialista de Otimização Global Químicos | Braskem | Brasil | 23/09/2026 | https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7152
@@ -3121,10 +3121,6 @@ Identificador dos dados: 20261225-b402352977
 - Contramestre | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
 - Banco de Talentos | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
 - Condutor de Máquinas | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Maintenance Mechanic | Huntsman | USA - AL - McIntosh | 12/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Maintenance-Mechanic_J-020490
-- Process Engineer | Huntsman | USA - AL - McIntosh | 03/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Process-Engineer_J-020424
-- Process Engineer | Huntsman | USA - AL - McIntosh | 03/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Process-Engineer_J-020428
-- Maintenance Planner | Huntsman | USA - AL - McIntosh | 03/11/2026 | https://huntsman.wd1.myworkdayjobs.com/Huntsman/job/USA---AL---McIntosh/Maintenance-Planner_J-020394
 - PROJETISTA DE INSTRUMENTAÇÃO | O Engenharia / Actemium (Vinci) |  | 26/10/2026 | https://vinci-energies.gupy.io/jobs/12780906
 - PROJETISTA ELETRICO | O Engenharia / Actemium (Vinci) |  | 26/10/2026 | https://vinci-energies.gupy.io/jobs/12780930
 - Aprendiz - Banco de Talentos | Tegma |  | 09/05/2023 | https://tegma.gupy.io/jobs/4781336
@@ -4300,7 +4296,7 @@ Identificador dos dados: 20261225-b402352977
 - Técnica/Técnico Mecânico Jr. - VAGA TEMPORÁRIA - Itapissuma | CBA | Itapissuma, PE | 16/12/2026 | https://cba.gupy.io/jobs/13039660
 - Pessoa Consultora Comercial de Vendas - Nordeste | Volkswagen do Brasil | Recife, PE | 23/11/2026 | https://vwbrasil.gupy.io/jobs/12927067
 
-## Pará (66)
+## Pará (51)
 
 - Banco de Talentos | Andrade Gutierrez | Barcarena, PA | 05/08/2026 | https://andradegutierrez.gupy.io/jobs/11958756
 - Banco de Talentos Afirmativa Pessoas com Deficiencia (PCD) - PARÁ | IBQ | PA | 10/08/2026 | https://enaexbrasil.gupy.io/jobs/12022358
@@ -4314,8 +4310,6 @@ Identificador dos dados: 20261225-b402352977
 - AJUD MOTORISTA AUTO TANQUE | Supergasbrás | Belém, PA | 01/12/2026 | https://supergasbras.gupy.io/jobs/12966588
 - MOTORISTA | Supergasbrás | Belém, PA | 01/12/2026 | https://supergasbras.gupy.io/jobs/12966640
 - MOTORISTA AUTO TANQUE | Supergasbrás | Belém, PA | 01/12/2026 | https://supergasbras.gupy.io/jobs/12966534
-- PCT Engineer | Covestro | Pittsburgh, PA | 30/11/2026 | https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pittsburgh-PA/PCT-Engineer_JR-2026-02621
-- Specialty Films, Sales Account Manager I | Covestro | Pittsburgh, PA | 23/11/2026 | https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pittsburgh-PA/Sales-Account-Manager-I--Specialty-Films_JR-2026-02040
 - Técnico de Manutenção de Plataformas Elevatórias III / Parauapebas / PA | Tecnogera | Parauapebas, PA | 18/11/2026 | https://tecnogera.gupy.io/jobs/12804692
 - Técnico de Manutenção II de Geradores/ Parauapebas / PA | Tecnogera | Parauapebas, PA | 27/11/2026 | https://tecnogera.gupy.io/jobs/12814218
 - Técnico Segurança do Trabalho Pleno Ourilândia do Norte - PA Presencial Período Integral 1 Posição Efetivo – CLT 04 dez | Manserv | Ourilândia do Norte - PA | sem data | https://manservoficial.pandape.infojobs.com.br/Detail/4002412
@@ -4327,21 +4321,8 @@ Identificador dos dados: 20261225-b402352977
 - Supervisor(a) Administrativo | Ultragaz | Belém, PA | 24/08/2026 | https://vagasultragaz.gupy.io/jobs/12269381
 - AUXILIAR ADM APRENDIZ | IBQ | Parauapebas, PA | 09/12/2026 | https://enaexbrasil.gupy.io/jobs/13011361
 - Técnico de Segurança Sr | Hidrovias do Brasil | Barcarena, PA | 25/11/2026 | https://hidrovias.gupy.io/jobs/12747784
-- Laboratory Technician | Evonik | Chester, PA | 15/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Chester-PA/Laboratory-Technician--150220-_R52618-1
-- Lab Technician II | Evonik | Allentown, PA | 11/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Allentown-PA/Lab-Technician-II_R51891-1
-- Scientist II | Evonik | Allentown, PA | 04/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Allentown-PA/Scientist-II_R51783-1
-- Instrumentation & Electrical Technician | Evonik | Chester, PA | 15/11/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Chester-PA/Instrumentation---Electrical-Technician_R52395
-- Client Support Specialist | Evonik | Allentown, PA | 15/11/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Allentown-PA/Client-Support-Specialist_R52572
-- Technical Expert Market Decorative Coatings Americas | Evonik | Allentown, PA | 15/11/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Allentown-PA/Technical-Expert-Market-Decorative-Coatings-Americas_R51465-1
-- Head of Applied Research & Technology Market Segment Decorative Coatings - AMR | Evonik | Allentown, PA | 15/11/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Allentown-PA/Head-of-Applied-Research---Technology-Market-Segment-Decorative-Coatings---AMR_R50944-1
-- Lab Tech - Processing and Material Mgmt. | Evonik | Allentown, PA | 15/11/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Allentown-PA/Lab-Tech---Processing-and-Material-Mgmt_R51716
-- Polymer Processing Engineer | Evonik | Allentown, PA | 15/11/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Allentown-PA/Polymer-Processing-Engineer_R50861
-- Senior Technical Expert -  Decorative Coatings Americas | Evonik | Allentown, PA | 15/11/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Allentown-PA/Senior-Technical-Expert----Decorative-Coatings-Americas_R47817
-- Technician Specialist | Covestro | Pittsburgh, PA | 11/12/2026 | https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pittsburgh-PA/Technician-Specialist_JR-2026-02473-1
 - MOTORISTA CARRETEIRO - EXCLUSIVA PARA MULHERES | JSL | Parauapebas, PA | 15/12/2026 | https://jsl.gupy.io/jobs/12893261
 - MOTORISTA DE ONIBUS | JSL | Canaã dos Carajás, PA | 24/11/2026 | https://jsl.gupy.io/jobs/12878083
-- Senior Manager, Strategic Growth & Market Development | Covestro | Pittsburgh, PA | 18/12/2026 | https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pittsburgh-PA/Senior-Manager--Strategic-Growth---Market-Development_JR-2026-02796
-- Application Development Engineer | Covestro | Pittsburgh, PA | 15/12/2026 | https://covestro.wd3.myworkdayjobs.com/cov_external/job/Pittsburgh-PA/Application-Development-Engineer_JR-2026-02831
 - Consultor(a) Comercial - Farmer | Ultragaz | Santarém, PA | 22/12/2026 | https://vagasultragaz.gupy.io/jobs/13065935
 - Inspetor de Manutenção Mecânica I (Barcarena) | Hidrovias do Brasil | Barcarena, PA | 18/08/2026 | https://hidrovias.gupy.io/jobs/11628661
 - Operador de CCO II | Hidrovias do Brasil | Barcarena, PA | 23/12/2026 | https://hidrovias.gupy.io/jobs/12938943
@@ -4472,7 +4453,7 @@ Identificador dos dados: 20261225-b402352977
 - Programa Jovem Aprendiz 2027 (Banco de Talentos) - Unidade Crato | Grendene | Crato, CE | 28/10/2026 | https://facapartegrendene.gupy.io/jobs/12788645
 - Supervisor(a) de Segurança Patrimonial | Grendene | Sobral, CE | 21/12/2026 | https://facapartegrendene.gupy.io/jobs/13062107
 
-## Maranhão (40)
+## Maranhão (34)
 
 - Especialista Administração Contratual Santo Antônio dos Lopes - MA Presencial Período Integral 1 Posição Efetivo – CLT 21 set | Milplan Engenharia | Santo Antônio dos Lopes - MA | 21/09/2026 | https://milplan-engenhariaconstrucoesemontagens.pandape.infojobs.com.br/Detail/3741495
 - Médico(a) do Trabalho Linhas de Transmissão | O Engenharia / Actemium (Vinci) | Graça Aranha, MA | 08/10/2026 | https://vinci-energies.gupy.io/jobs/12699276
@@ -4491,15 +4472,9 @@ Identificador dos dados: 20261225-b402352977
 - Líder de Território Pl | Petrobras Distribuidora / Vibra | São Luís, MA | 16/11/2026 | https://vibraenergia.gupy.io/jobs/12900802
 - Técnico(a) de Manutenção Jr | Petrobras Distribuidora / Vibra | São Luís, MA | 24/11/2026 | https://vibraenergia.gupy.io/jobs/12939489
 - Operador de Reach Stacker I  - Davinópolis/MA | Brado Logística | Davinópolis, MA | 30/11/2026 | https://bradologistica.gupy.io/jobs/12960670
-- Chemical Operator  Production | Cabot | Haverhill, MA | 25/11/2026 | https://cabotcorp.wd12.myworkdayjobs.com/Careers/job/Haverhill-MA/Chemical-Operator--Production_R26_001238
-- Sr. Chemical Operator Prod | Cabot | Haverhill, MA | 25/11/2026 | https://cabotcorp.wd12.myworkdayjobs.com/Careers/job/Haverhill-MA/Sr-Chemical-Operator-Prod_R26_001237
-- SHE Specialist | Cabot | Billerica, MA | 07/12/2026 | https://cabotcorp.wd12.myworkdayjobs.com/Careers/job/Billerica-MA/SHE-Specialist_R26_001240
 - Ajudante de Motorista Granel - SÃO LUÍS/MA | Copa Energia / Liquigás | São Luís, MA | 09/12/2026 | https://carreirascopaenergia.gupy.io/jobs/13008274
 - Motorista Granel - CO SÃO LUIS/MA | Copa Energia / Liquigás | São Luís, MA | 09/12/2026 | https://carreirascopaenergia.gupy.io/jobs/13008256
-- Global Strategic Tire Account Director | Cabot | Boston, MA | 12/12/2026 | https://cabotcorp.wd12.myworkdayjobs.com/Careers/job/Boston-MA/Global-Strategic-Tire-Account-Director_R26_001261
 - Almoxarife - São Luís/MA | Ultracargo | São Luís, MA | 17/12/2026 | https://ultracargo.gupy.io/jobs/12984570
-- Intern - Battery Materials | Cabot | Billerica, MA | 21/12/2026 | https://cabotcorp.wd12.myworkdayjobs.com/Careers/job/Billerica-MA/Undergraduate-Intern---Battery-Materials_R26_001213-1
-- Sr Technical Product Specialist, Carbon Black & Fumed Silica – Billerica, MA | Cabot | Billerica, MA | 15/12/2026 | https://cabotcorp.wd12.myworkdayjobs.com/Careers/job/Billerica-MA/Sr-Technical-Product-Specialist--Carbon-Black---Fumed-Silica---Billerica--MA_R26_001257
 - 325442 - ENFERMEIRA OU ENFERMEIRO TRABALHO JUNIOR | VLI Logística | São Luís, MA | 15/10/2026 | https://vli-vagas-externas.gupy.io/jobs/12729294
 - Ambev / Analista de Gente & Gestão I Foco em Gestão de Dados - Filial Maranhão | Ambev | São Luís, MA | 16/11/2026 | https://ambev.gupy.io/jobs/12848146
 - AMBEV I Vendedor(a) Externo (Moto) / Representante de Negócios / Açailândia | Ambev | Açailândia, MA | 09/11/2026 | https://ambev.gupy.io/jobs/12851371
@@ -4514,79 +4489,6 @@ Identificador dos dados: 20261225-b402352977
 - OPERADOR(A) MÁQUINAS FLORESTAIS TRAINEE (VAGA TEMPORÁRIA) | Suzano | Imperatriz, MA | 22/12/2026 | https://suzano.gupy.io/jobs/13061501
 - PROGRAMA DE APRENDIZ / AÇAILÂNDIA e IMPERATRIZ/ MA | Suzano | Imperatriz, MA | 09/09/2026 | https://suzano.gupy.io/jobs/12393960
 - SUPERVISOR(A) LOGISTICA I | Suzano | Imperatriz, MA | 16/12/2026 | https://suzano.gupy.io/jobs/12984310
-
-## Alagoas (35)
-
-- Ajudante Geral (Obras) | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/581/ajudante-geral-obras
-- Assistente de suporte | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/595/assistente-de-suporte
-- Auxiliar de Encanador de Redes ( Gestão Comercial) | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/596/auxiliar-de-encanador-de-redes-gestao-comercial
-- Eletricista de Manutenção Jr | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/575/eletricista-de-manutencao-jr
-- Encanador de Redes (Gestão Comercial) | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/597/encanador-de-redes-gestao-comercial
-- Banco de Talentos/ Alagoas | IBQ | AL | 29/05/2025 | https://enaexbrasil.gupy.io/jobs/9254669
-- Agente Comercial (Temporária) | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/681/agente-comercial-temporaria
-- Auxiliar de Encanador de Redes - Temporária | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/687/auxiliar-de-encanador-de-redes-temporaria
-- Encanador de Redes - Temporário | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/686/encanador-de-redes-temporario
-- Chefe de Máquinas - Maceió (AL) | Wilson Sons | Maceió, AL | 18/11/2026 | https://wilsonsons.gupy.io/jobs/12912927
-- Aprendiz | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/704/aprendiz
-- TECNICO PLANEJAMENTO | O Engenharia / Actemium (Vinci) | Pilar, AL | 07/12/2026 | https://vinci-energies.gupy.io/jobs/12996921
-- Analista JR – Serviços Industriais Nordeste (Suprimentos) | Braskem | AL, Brasil | 04/12/2026 | https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7484
-- ANALISTA JR - SERVIÇOS A PESSOAS ALAGOAS | Braskem | MACEIO, AL, Brasil | 04/12/2026 | https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7487
-- Líder de Manutenção | Petrobras Distribuidora / Vibra | Maceió, AL | 10/12/2026 | https://vibraenergia.gupy.io/jobs/13017144
-- Senior Scientist | Evonik | Birmingham, AL | 11/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Birmingham-AL/Senior-Scientist_R53116
-- Automation Engineer II | Evonik | Birmingham, AL | 11/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Birmingham-AL/Automation-Engineer-II_R49698-1
-- Operator | Evonik | Birmingham, AL | 11/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Birmingham-AL/Operator_R53237
-- Reliability Engineer | Evonik | Mobile, AL | 11/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Mobile-AL/Reliability-Engineer_R52845
-- ROHACELL Production Manager II - Performance Foams | Evonik | Mobile, AL | 10/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Mobile-AL/ROHACELL-Production-Manager-II---Performance-Foams_R53915-1
-- Validation & Qualification Manager (Birmingham, AL) | Evonik | Birmingham, AL | 09/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Birmingham-AL/Validation---Qualification-Manager--Birmingham--AL-_R53930
-- Senior Plant Controller (Theodore, AL) | Evonik | Mobile, AL | 09/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Mobile-AL/Senior-Plant-Controller--Theodore--AL-_R53928
-- Warehouse Coordinator | Evonik | Birmingham, AL | 02/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Birmingham-AL/Warehouse-Coordinator_R53318
-- Shapes Technician | Evonik | Mobile, AL | 15/11/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Mobile-AL/Shapes-Technician_R51336
-- Sr. R&D Scientist | Evonik | Birmingham, AL | 15/11/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Birmingham-AL/Sr-R-D-Scientist_R52408
-- Manufacturing Specialist | Evonik | Birmingham, AL | 15/11/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Birmingham-AL/Manufacturing-Specialist_R42464
-- Operador de Produção Jr | Bauminas | Marechal Deodoro, AL | 15/12/2026 | https://grupobauminas.gupy.io/jobs/13030207
-- Shapes Technician-2 | Evonik | Mobile, AL | 17/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Mobile-AL/Shapes-Technician-2_R51360
-- Material Analyst | Evonik | Mobile, AL | 15/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Mobile-AL/Material-Analyst_R50891-1
-- AJUDANTE | JSL | Maceió, AL | 18/12/2026 | https://jsl.gupy.io/jobs/13054799
-- Specialist Shapes | Evonik | Mobile, AL | 23/12/2026 | https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Mobile-AL/Specialist-Shapes_R52909
-- AMBEV I Afirmativa PCD- Vendedor(a) Externo (Moto) / Representante de Negócios / (Maceió/AL) | Ambev | Maceió, AL | 21/09/2026 | https://ambev.gupy.io/jobs/12545583
-- AUXILIAR PRODUCAO - MONTEIROPOLIS/AL | Grupo Piracanjuba | Jacaré dos Homens, AL | 22/12/2026 | https://piracanjuba.gupy.io/jobs/13063329
-- BANCO DE TALENTOS - MONTEIROPOLIS - AL | Grupo Piracanjuba | Monteirópolis, AL | 23/11/2026 | https://piracanjuba.gupy.io/jobs/12929626
-- OPERADOR MAQUINAS III - ETE - MONTEIROPOLIS/AL | Grupo Piracanjuba | Jacaré dos Homens, AL | 09/12/2026 | https://piracanjuba.gupy.io/jobs/12990414
-
-## Sergipe (32)
-
-- Técnico(a) de Segurança do Trabalho | Ultragaz | Aracaju, SE | 05/10/2026 | https://vagasultragaz.gupy.io/jobs/12680156
-- Técnico de Mecânica a Diesel (Aracaju) | Baru Offshore | Barra dos Coqueiros, SE | 26/11/2026 | https://baruoffshore.gupy.io/jobs/12950519
-- Chefe de Máquinas - Aracaju (SE) | Wilson Sons | Barra dos Coqueiros, SE | 18/11/2026 | https://wilsonsons.gupy.io/jobs/12913149
-- [ManutecNE] Ajudante de Manutenção Industrial - Aracaju/SE Exclusivo PCD | Perbras | Aracaju, SE | 22/10/2026 | https://perbras.gupy.io/jobs/12767400
-- Auxiliar de serviços gerais / Barra dos Coqueiros - SE | Andrade Gutierrez | Barra dos Coqueiros, SE | 28/11/2026 | https://andradegutierrez.gupy.io/jobs/12908965
-- Estagiário de Excelência Operacional / Barra dos Coqueiros, SE. | Andrade Gutierrez | Barra dos Coqueiros, SE | 28/11/2026 | https://andradegutierrez.gupy.io/jobs/12953502
-- Técnico de Refrigeração / Barra dos Coqueiros, SE. | Andrade Gutierrez | Barra dos Coqueiros, SE | 28/11/2026 | https://andradegutierrez.gupy.io/jobs/12952891
-- Líder de Território Pl | Petrobras Distribuidora / Vibra | Aracaju, SE | 23/11/2026 | https://vibraenergia.gupy.io/jobs/12933501
-- Assistente Administrativo III / Barra dos Coqueiros, SE. | Andrade Gutierrez | Barra dos Coqueiros, SE | 07/12/2026 | https://andradegutierrez.gupy.io/jobs/12994212
-- Estagiário em Comunicação/ Barra dos Coqueiros- SE | Andrade Gutierrez | Barra dos Coqueiros, SE | 09/12/2026 | https://andradegutierrez.gupy.io/jobs/13008692
-- Estagiário em Nutrição / Barra dos Coqueiros- SE | Andrade Gutierrez | Barra dos Coqueiros, SE | 09/12/2026 | https://andradegutierrez.gupy.io/jobs/13003716
-- Lixador / Construção Civil / NOTURNO / Barra dos Coqueiros - SE | Andrade Gutierrez | Barra dos Coqueiros, SE | 09/12/2026 | https://andradegutierrez.gupy.io/jobs/13009394
-- CONFERENTE | Ultragaz | Aracaju, SE | 14/12/2026 | https://vagasultragaz.gupy.io/jobs/13016089
-- Jovem Aprendiz - Afirmativa para Pessoas com Deficiência | Andrade Gutierrez | Barra dos Coqueiros, SE | 14/12/2026 | https://andradegutierrez.gupy.io/jobs/12943494
-- Coordenador Administrativo de Obras / Barra dos Coqueiros - SE | Andrade Gutierrez | Barra dos Coqueiros, SE | 16/12/2026 | https://andradegutierrez.gupy.io/jobs/13041362
-- Gerente de Comissionamento I Obras de Termelétrica | Andrade Gutierrez | Barra dos Coqueiros, SE | 23/04/2026 | https://andradegutierrez.gupy.io/jobs/11162149
-- 330187 - CONTROLADORA OU CONTROLADOR MULTIMODAL I | VLI Logística | Barra dos Coqueiros, SE | 23/12/2026 | https://vli-vagas-externas.gupy.io/jobs/13034078
-- Operator | Yara Brasil | Köping, SE | sem data | https://jobs.yara.com/job/K%C3%B6ping-Operator/1466898433/
-- Ambev / Operador (a) de Envase (Cervejaria Águas Claras) | Ambev | Estância, SE | 17/12/2026 | https://ambev.gupy.io/jobs/13010218
-- Ambev / Operador (a) de Processo de Refrigerante (Cervejaria Águas Claras do Norte) | Ambev | Estância, SE | 18/12/2026 | https://ambev.gupy.io/jobs/13009228
-- Ambev / Supervisor (a) de Armazém - Sergipe | Ambev | Estância, SE | 16/10/2026 | https://ambev.gupy.io/jobs/12694226
-- Ambev / Supervisor (a) de Envase - Sergipe | Ambev | Estância, SE | 26/08/2026 | https://ambev.gupy.io/jobs/12097321
-- COORDENADOR(A) DE SEG DO TRABALHO | Engeman | Laranjeiras - SE | sem data | https://talentosengeman.rhgestor.com.br/vagas/detalhes/bGrgohO24050X4f8hiB
-- TÉCNICO DE AUTOMAÇÃO/INSTRUMENTAÇÃO (TEMPORÁRIO) | Engeman | Laranjeiras - SE | sem data | https://talentosengeman.rhgestor.com.br/vagas/detalhes/FT36UPN24050ptsu80b
-- TÉCNICO DE INSTRUMENTAÇÃO I (TEMPORÁRIO) | Engeman | Laranjeiras - SE | sem data | https://talentosengeman.rhgestor.com.br/vagas/detalhes/00b579p24050X5aHgHp
-- SUPERVISOR DE INSTRUMENTAÇÃO (TEMPORÁRIO) | Engeman | Laranjeiras - SE | sem data | https://talentosengeman.rhgestor.com.br/vagas/detalhes/NuwQ9nz24050LThET8i
-- AUXILIAR PRODUCAO - NOSSA SENHORA DA GLÓRIA/SE | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 17/12/2026 | https://piracanjuba.gupy.io/jobs/13033163
-- AUXILIAR PRODUCAO - NSG | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 17/11/2026 | https://piracanjuba.gupy.io/jobs/12843375
-- BANCO DE TALENTOS - PESSOAS COM DEFICIÊNCIA (NOSSA SENHORA DA GLÓRIA - SE) | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 19/11/2025 | https://piracanjuba.gupy.io/jobs/10361539
-- JOVEM APRENDIZ - NOSSA SENHORA DA GLÓRIA/SE | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 20/10/2026 | https://piracanjuba.gupy.io/jobs/12755397
-- OPERADOR MAQUINAS I - NOSSA SENHORA DA GLÓRIA/SE | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 16/12/2026 | https://piracanjuba.gupy.io/jobs/12970445
-- SUPERVISOR PRODUÇÃO (QUEIJO MUSSARELA) - NOSSA SENHORA DA GLÓRIA/SE | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 17/12/2026 | https://piracanjuba.gupy.io/jobs/12954235
 
 ## BR (32)
 
@@ -4623,6 +4525,40 @@ Identificador dos dados: 20261225-b402352977
 - Associate Clinical Study Excellence Scientist-1 | Bayer | BRA-AC, BR | 22/12/2026 | https://jobs.bayer.com/associate-clinical-study-excellence-scientist-1/job/JR10003423
 - Sales Representative | Bayer | Lucas do Rio Verde, BR | 23/12/2026 | https://jobs.bayer.com/sales-representative/job/JR10004697
 
+## Sergipe (31)
+
+- Técnico(a) de Segurança do Trabalho | Ultragaz | Aracaju, SE | 05/10/2026 | https://vagasultragaz.gupy.io/jobs/12680156
+- Técnico de Mecânica a Diesel (Aracaju) | Baru Offshore | Barra dos Coqueiros, SE | 26/11/2026 | https://baruoffshore.gupy.io/jobs/12950519
+- Chefe de Máquinas - Aracaju (SE) | Wilson Sons | Barra dos Coqueiros, SE | 18/11/2026 | https://wilsonsons.gupy.io/jobs/12913149
+- [ManutecNE] Ajudante de Manutenção Industrial - Aracaju/SE Exclusivo PCD | Perbras | Aracaju, SE | 22/10/2026 | https://perbras.gupy.io/jobs/12767400
+- Auxiliar de serviços gerais / Barra dos Coqueiros - SE | Andrade Gutierrez | Barra dos Coqueiros, SE | 28/11/2026 | https://andradegutierrez.gupy.io/jobs/12908965
+- Estagiário de Excelência Operacional / Barra dos Coqueiros, SE. | Andrade Gutierrez | Barra dos Coqueiros, SE | 28/11/2026 | https://andradegutierrez.gupy.io/jobs/12953502
+- Técnico de Refrigeração / Barra dos Coqueiros, SE. | Andrade Gutierrez | Barra dos Coqueiros, SE | 28/11/2026 | https://andradegutierrez.gupy.io/jobs/12952891
+- Líder de Território Pl | Petrobras Distribuidora / Vibra | Aracaju, SE | 23/11/2026 | https://vibraenergia.gupy.io/jobs/12933501
+- Assistente Administrativo III / Barra dos Coqueiros, SE. | Andrade Gutierrez | Barra dos Coqueiros, SE | 07/12/2026 | https://andradegutierrez.gupy.io/jobs/12994212
+- Estagiário em Comunicação/ Barra dos Coqueiros- SE | Andrade Gutierrez | Barra dos Coqueiros, SE | 09/12/2026 | https://andradegutierrez.gupy.io/jobs/13008692
+- Estagiário em Nutrição / Barra dos Coqueiros- SE | Andrade Gutierrez | Barra dos Coqueiros, SE | 09/12/2026 | https://andradegutierrez.gupy.io/jobs/13003716
+- Lixador / Construção Civil / NOTURNO / Barra dos Coqueiros - SE | Andrade Gutierrez | Barra dos Coqueiros, SE | 09/12/2026 | https://andradegutierrez.gupy.io/jobs/13009394
+- CONFERENTE | Ultragaz | Aracaju, SE | 14/12/2026 | https://vagasultragaz.gupy.io/jobs/13016089
+- Jovem Aprendiz - Afirmativa para Pessoas com Deficiência | Andrade Gutierrez | Barra dos Coqueiros, SE | 14/12/2026 | https://andradegutierrez.gupy.io/jobs/12943494
+- Coordenador Administrativo de Obras / Barra dos Coqueiros - SE | Andrade Gutierrez | Barra dos Coqueiros, SE | 16/12/2026 | https://andradegutierrez.gupy.io/jobs/13041362
+- Gerente de Comissionamento I Obras de Termelétrica | Andrade Gutierrez | Barra dos Coqueiros, SE | 23/04/2026 | https://andradegutierrez.gupy.io/jobs/11162149
+- 330187 - CONTROLADORA OU CONTROLADOR MULTIMODAL I | VLI Logística | Barra dos Coqueiros, SE | 23/12/2026 | https://vli-vagas-externas.gupy.io/jobs/13034078
+- Ambev / Operador (a) de Envase (Cervejaria Águas Claras) | Ambev | Estância, SE | 17/12/2026 | https://ambev.gupy.io/jobs/13010218
+- Ambev / Operador (a) de Processo de Refrigerante (Cervejaria Águas Claras do Norte) | Ambev | Estância, SE | 18/12/2026 | https://ambev.gupy.io/jobs/13009228
+- Ambev / Supervisor (a) de Armazém - Sergipe | Ambev | Estância, SE | 16/10/2026 | https://ambev.gupy.io/jobs/12694226
+- Ambev / Supervisor (a) de Envase - Sergipe | Ambev | Estância, SE | 26/08/2026 | https://ambev.gupy.io/jobs/12097321
+- COORDENADOR(A) DE SEG DO TRABALHO | Engeman | Laranjeiras - SE | sem data | https://talentosengeman.rhgestor.com.br/vagas/detalhes/bGrgohO24050X4f8hiB
+- TÉCNICO DE AUTOMAÇÃO/INSTRUMENTAÇÃO (TEMPORÁRIO) | Engeman | Laranjeiras - SE | sem data | https://talentosengeman.rhgestor.com.br/vagas/detalhes/FT36UPN24050ptsu80b
+- TÉCNICO DE INSTRUMENTAÇÃO I (TEMPORÁRIO) | Engeman | Laranjeiras - SE | sem data | https://talentosengeman.rhgestor.com.br/vagas/detalhes/00b579p24050X5aHgHp
+- SUPERVISOR DE INSTRUMENTAÇÃO (TEMPORÁRIO) | Engeman | Laranjeiras - SE | sem data | https://talentosengeman.rhgestor.com.br/vagas/detalhes/NuwQ9nz24050LThET8i
+- AUXILIAR PRODUCAO - NOSSA SENHORA DA GLÓRIA/SE | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 17/12/2026 | https://piracanjuba.gupy.io/jobs/13033163
+- AUXILIAR PRODUCAO - NSG | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 17/11/2026 | https://piracanjuba.gupy.io/jobs/12843375
+- BANCO DE TALENTOS - PESSOAS COM DEFICIÊNCIA (NOSSA SENHORA DA GLÓRIA - SE) | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 19/11/2025 | https://piracanjuba.gupy.io/jobs/10361539
+- JOVEM APRENDIZ - NOSSA SENHORA DA GLÓRIA/SE | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 20/10/2026 | https://piracanjuba.gupy.io/jobs/12755397
+- OPERADOR MAQUINAS I - NOSSA SENHORA DA GLÓRIA/SE | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 16/12/2026 | https://piracanjuba.gupy.io/jobs/12970445
+- SUPERVISOR PRODUÇÃO (QUEIJO MUSSARELA) - NOSSA SENHORA DA GLÓRIA/SE | Grupo Piracanjuba | Nossa Senhora da Glória, SE | 17/12/2026 | https://piracanjuba.gupy.io/jobs/12954235
+
 ## Distrito Federal (26)
 
 - Supervisor Distribuição / Brasília/DF | Supergasbrás | Brasília, DF | 12/11/2026 | https://supergasbras.gupy.io/jobs/12881886
@@ -4651,6 +4587,30 @@ Identificador dos dados: 20261225-b402352977
 - Analista de Inteligência de Mercado Sênior | Votorantim Cimentos | Brasília, DF | 24/09/2026 | https://votorantimcimentos.gupy.io/jobs/12569235
 - Consultora/Consultor de Gente - Business Partner | Votorantim Cimentos | Brasília, DF | 18/12/2026 | https://votorantimcimentos.gupy.io/jobs/13052950
 - Operadora/Operador Mantenedor II | Votorantim Cimentos | Brasília, DF | 20/10/2026 | https://votorantimcimentos.gupy.io/jobs/12753811
+
+## Alagoas (21)
+
+- Ajudante Geral (Obras) | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/581/ajudante-geral-obras
+- Assistente de suporte | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/595/assistente-de-suporte
+- Auxiliar de Encanador de Redes ( Gestão Comercial) | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/596/auxiliar-de-encanador-de-redes-gestao-comercial
+- Eletricista de Manutenção Jr | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/575/eletricista-de-manutencao-jr
+- Encanador de Redes (Gestão Comercial) | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/597/encanador-de-redes-gestao-comercial
+- Banco de Talentos/ Alagoas | IBQ | AL | 29/05/2025 | https://enaexbrasil.gupy.io/jobs/9254669
+- Agente Comercial (Temporária) | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/681/agente-comercial-temporaria
+- Auxiliar de Encanador de Redes - Temporária | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/687/auxiliar-de-encanador-de-redes-temporaria
+- Encanador de Redes - Temporário | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/686/encanador-de-redes-temporario
+- Chefe de Máquinas - Maceió (AL) | Wilson Sons | Maceió, AL | 18/11/2026 | https://wilsonsons.gupy.io/jobs/12912927
+- Aprendiz | GS Inima Brasil (Triunfo) | Maceió - AL | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/704/aprendiz
+- TECNICO PLANEJAMENTO | O Engenharia / Actemium (Vinci) | Pilar, AL | 07/12/2026 | https://vinci-energies.gupy.io/jobs/12996921
+- Analista JR – Serviços Industriais Nordeste (Suprimentos) | Braskem | AL, Brasil | 04/12/2026 | https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7484
+- ANALISTA JR - SERVIÇOS A PESSOAS ALAGOAS | Braskem | MACEIO, AL, Brasil | 04/12/2026 | https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7487
+- Líder de Manutenção | Petrobras Distribuidora / Vibra | Maceió, AL | 10/12/2026 | https://vibraenergia.gupy.io/jobs/13017144
+- Operador de Produção Jr | Bauminas | Marechal Deodoro, AL | 15/12/2026 | https://grupobauminas.gupy.io/jobs/13030207
+- AJUDANTE | JSL | Maceió, AL | 18/12/2026 | https://jsl.gupy.io/jobs/13054799
+- AMBEV I Afirmativa PCD- Vendedor(a) Externo (Moto) / Representante de Negócios / (Maceió/AL) | Ambev | Maceió, AL | 21/09/2026 | https://ambev.gupy.io/jobs/12545583
+- AUXILIAR PRODUCAO - MONTEIROPOLIS/AL | Grupo Piracanjuba | Jacaré dos Homens, AL | 22/12/2026 | https://piracanjuba.gupy.io/jobs/13063329
+- BANCO DE TALENTOS - MONTEIROPOLIS - AL | Grupo Piracanjuba | Monteirópolis, AL | 23/11/2026 | https://piracanjuba.gupy.io/jobs/12929626
+- OPERADOR MAQUINAS III - ETE - MONTEIROPOLIS/AL | Grupo Piracanjuba | Jacaré dos Homens, AL | 09/12/2026 | https://piracanjuba.gupy.io/jobs/12990414
 
 ## Amazonas (17)
 

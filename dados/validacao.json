@@ -1,10 +1,10 @@
 {
  "prazo_por_recorte": {
   "brasil": {
-   "a_vencer": 2983,
+   "a_vencer": 2982,
    "vencido": 550,
-   "sem_prazo": 1084,
-   "total": 4617
+   "sem_prazo": 1045,
+   "total": 4577
   },
   "sem_local_confirmado": {
    "a_vencer": 22,
@@ -13,10 +13,10 @@
    "total": 43
   },
   "fora_do_brasil": {
-   "a_vencer": 0,
+   "a_vencer": 1,
    "vencido": 0,
-   "sem_prazo": 4285,
-   "total": 4285
+   "sem_prazo": 4324,
+   "total": 4325
   },
   "total": {
    "a_vencer": 3005,
@@ -25,16 +25,16 @@
    "total": 8945
   }
  },
- "snapshot_id": "20261225-b402352977",
+ "snapshot_id": "20261225-d2f91fe18b",
  "gerado_em": "2026-12-31",
  "leituras": [
   "2026-10-13",
   "2026-12-25"
  ],
  "anuncios": 8945,
- "brasil": 4617,
+ "brasil": 4577,
  "sem_local_confirmado": 43,
- "fora_do_brasil": 4285,
+ "fora_do_brasil": 4325,
  "empresas_monitoradas": 440,
  "empresas_com_vaga": 132
 }
