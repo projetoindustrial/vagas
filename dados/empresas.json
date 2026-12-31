@@ -12203,7 +12203,7 @@
   "pais": null,
   "grupo": null,
   "st": "Mestre",
-  "al": null,
+  "al": "Breeze Services",
   "cargos": null,
   "cargos2": null,
   "pn": 0,
@@ -15084,26 +15084,6 @@
   "na": "A1",
   "slug": "406-mse-log",
   "pagina": "https://projetoindustrial.github.io/vagas/empresas/406-mse-log.html",
-  "unidades": [],
-  "canais": [],
-  "n_vagas": 0
- },
- {
-  "id": 407,
-  "n": "Breeze Services",
-  "cat": null,
-  "setor": null,
-  "pais": null,
-  "grupo": null,
-  "st": "Descoberta via WhatsApp",
-  "al": null,
-  "cargos": null,
-  "cargos2": null,
-  "pn": 0,
-  "ua": null,
-  "na": "A2",
-  "slug": null,
-  "pagina": null,
   "unidades": [],
   "canais": [],
   "n_vagas": 0
@@ -18409,6 +18389,336 @@
     0,
     1,
     "Validado (ativado 31/12/2026 apos teste de coleta na copia)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 519,
+  "n": "AMG Brasil",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C816",
+    "ATS – Gupy",
+    "https://amgbrasil.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 520,
+  "n": "Cia Iguaçu Café / IGC",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C817",
+    "ATS – Gupy",
+    "https://igc.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 521,
+  "n": "GDC Alimentos/Gomes da Costa",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C818",
+    "ATS – Gupy",
+    "https://nauterra.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 522,
+  "n": "Inpasa Brasil",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C819",
+    "ATS – Gupy",
+    "https://inpasabrasil.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 523,
+  "n": "Revita/Solví",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C820",
+    "ATS – Gupy",
+    "https://solvi.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 524,
+  "n": "Secil/Supremo Secil Cimentos",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C821",
+    "ATS – Gupy",
+    "https://supremosecilcimentos.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 525,
+  "n": "Serra Grande/Aura",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C822",
+    "ATS – Pandapé",
+    "https://auraminerals.pandape.infojobs.com.br/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 526,
+  "n": "Trombini",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C823",
+    "ATS – Gupy",
+    "https://trombini.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 527,
+  "n": "Tupy",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C824",
+    "ATS – Gupy",
+    "https://tupy.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 528,
+  "n": "Villares Metals",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C825",
+    "ATS – Gupy",
+    "https://villaresmetals.gupy.io/",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
+    "Cadastro no portal de vagas"
+   ]
+  ],
+  "n_vagas": 0
+ },
+ {
+  "id": 529,
+  "n": "Weir Brasil",
+  "cat": "Fora do escopo (revisar)",
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via verificação ATS",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [
+   [
+    "C826",
+    "ATS – Workday",
+    "https://weir.wd3.myworkdayjobs.com/Weir_External_Careers",
+    1,
+    1,
+    "Validado (verificação no GitHub Actions 29/12/2026)",
     "Cadastro no portal de vagas"
    ]
   ],
