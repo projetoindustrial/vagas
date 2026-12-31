@@ -262,7 +262,7 @@ const noFoco=v=>FOCO_CAT.has((EMP[v[1]]||{}).cat);
 function poeEscopo(){const m=document.getElementById('m'),bar=m.querySelector('.bar');if(aba!=='vagas'||!bar||m.querySelector('[data-escopo]'))return;
   const todos=F.esc,conta=t=>{F.esc=t;const n=vagasFiltradas(D.vag).length;F.esc=todos;return n.toLocaleString('pt-BR')};
   const c=document.createElement('div');c.dataset.escopo='1';c.style.margin='6px 0';
-  c.innerHTML='<p class="mut" style="margin:4px 0;font-size:13px">Vagas e canais de empresas de óleo e gás, petroquímica, química e indústria adjacente no Brasil, com área complementar identificada separadamente.</p>';
+  c.innerHTML='<p class="mut" style="margin:4px 0;font-size:13px">Vagas e canais de empresas de óleo e gás, petroquímica, química e indústria adjacente no Brasil, com área complementar identificada separadamente. Empresas de outros setores (por exemplo, bebidas, alimentos, cosméticos, calçados e varejo) ficam fora do foco, em “Todas as áreas”.</p>';
   [['','Foco industrial/O&G'],['1','Todas as áreas']].forEach(([val,rot])=>{const b=document.createElement('button');b.type='button';b.className='btn';b.setAttribute('aria-pressed',String(F.esc===val));b.style.cssText='margin-right:6px;padding:4px 10px'+(F.esc===val?';font-weight:700;outline:2px solid currentColor':'');b.textContent=rot+' ('+conta(val)+')';b.onclick=()=>{F.esc=val;F.n=40;render()};c.appendChild(b)});
   m.insertBefore(c,m.firstChild)}
 function campos(v){if(!v._n){const e=EMP[v[1]]||{},f=v[16];v._n={t:norm(v[2]),e:norm(e.n),r:norm((e.cat||'')+' '+(e.setor||'')),l:norm(v[3]),c:f?norm([...f[0].map(i=>D.fac.for[i]),...f[1].map(i=>D.fac.fer[i]),...f[2].map(i=>D.fac.nor[i]),...f[3].map(i=>D.fac.idi[i])].join(' ')):'',d:norm((v[14]||'')+' '+(v[15]||''))}}return v._n}
