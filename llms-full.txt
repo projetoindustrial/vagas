@@ -1,6 +1,6 @@
 # Vagas no Brasil ou sem local confirmado — leituras entre 13/10/2026 e 25/12/2026
 
-Identificador dos dados: 20261225-d2f91fe18b
+Identificador dos dados: 20261225-601ac4b04f
 
 4620 vagas; formato: título | empresa | local | publicada | link oficial
 
@@ -2820,6 +2820,292 @@ Identificador dos dados: 20261225-d2f91fe18b
 - Supervisor(a) de Compras | Grendene | Farroupilha, RS | 16/07/2026 | https://facapartegrendene.gupy.io/jobs/11635172
 - Supervisor(a) de Desenvolvimento de Materiais e Processos | Grendene | Farroupilha, RS | 01/12/2026 | https://facapartegrendene.gupy.io/jobs/12935143
 
+## UF não identificada (283)
+
+- Banco de Talentos | Andrade Gutierrez |  | 22/12/2022 | https://andradegutierrez.gupy.io/jobs/3743507
+- Engenheiro(a) Sênior/Especialista de Otimização Global Químicos | Braskem | Brasil | 23/09/2026 | https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7152
+- Banco de Talentos / Cetrel | Cetrel |  | 10/10/2022 | https://cetrel.gupy.io/jobs/3166186
+- Banco de Talentos - Afirmativo para Mulheres (abrangência nacional) | Fosfértil / Mosaic | BR - Virtual - Brazil Sales | 14/09/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Virtual---Brazil-Sales/Banco-de-Talentos---Afirmativo-para-Mulheres--abrangncia-nacional-_55939
+- Banco de Talentos Afirmativo para Profissionais com Deficiência - PCD | Fosfértil / Mosaic | BR - Virtual - Brazil Sales | 14/09/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Virtual---Brazil-Sales/Banco-de-Talentos-Exclusivo-para-Profissionais-com-Deficincia---PCD_35768
+- Auxiliar de Manutenção Predial | GS Inima Brasil (Triunfo) |  | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/497/auxiliar-de-manutencao-predial
+- Vagas disponíveis | GS Inima Brasil (Triunfo) |  | sem data | https://atracaodetalentos.totvs.app/vagasgsinima
+- Banco de Talentos - Afirmativa Pessoas com Deficiencia (PCD) | IBQ |  | 28/05/2025 | https://enaexbrasil.gupy.io/jobs/9245121
+- Banco de Talentos - Engenharia de minas | IBQ |  | 21/06/2024 | https://enaexbrasil.gupy.io/jobs/7347711
+- Especialista Segurança da Informação - (IAM) / SailPoint | Ipiranga (Ultrapar) |  | 05/10/2026 | https://ipiranga.gupy.io/jobs/12676967
+- Banco de Talentos 50+: experiência que gera valor. Todo Brasil Presencial Período Integral 1 Posição Efetivo – CLT 07 out | Milplan Engenharia | Todo o Brasil | sem data | https://milplan-engenhariaconstrucoesemontagens.pandape.infojobs.com.br/Detail/3800663
+- Banco de Talentos - Omexom Brasil | O Engenharia / Actemium (Vinci) |  | 01/10/2024 | https://vinci-energies.gupy.io/jobs/7899315
+- 1 - Banco de Talentos | Oceânica |  | 28/06/2022 | https://sejaoceanica.gupy.io/jobs/2422962
+- INSPETOR DIMENSIONAL | Oil States Industries do Brasil |  | sem data | https://prd-pc1.lg.com.br/Vagas/c/AF830EAE-4184-4BBF-A8ED-A4A9EDEE72B4/p/oilstatescareers/pt-BR/Vaga/Divulgacao?codigo=ryMwFqhEoc0%3d
+- Orçamentista | Oil States Industries do Brasil |  | sem data | https://prd-pc1.lg.com.br/Vagas/c/AF830EAE-4184-4BBF-A8ED-A4A9EDEE72B4/p/oilstatescareers/pt-BR/Vaga/Divulgacao?codigo=DMC6sSq1eaw%3d
+- Banco de Talentos / Administrativo | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/831339
+- Banco de Talentos / Comercial | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/831004
+- Banco de Talentos / Operacional | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/830641
+- Banco de Talentos / Pessoas com Deficiência / PCD | Tecnogera | Brasil | 25/11/2021 | https://tecnogera.gupy.io/jobs/1352204
+- Roustabout - EXCLUSIVE FOR PEOPLE WITH DISABILITIES / VAGA EXCLUSIVA PARA PESSOAS COM DEFICIÊNCIA | Transocean | Talent Pool - Brazil | 14/09/2026 | https://deepwater.wd1.myworkdayjobs.com/BrazilExternalCareerSite/job/Talent-Pool---Brazil/Roustabout---EXCLUSIVE-FOR-PERSONS-WITH-DISABILITIES---VAGA-EXCLUSIVA-PARA-PESSOAS-COM-DEFICINCIA_R110375
+- Consultor(a) Comercial - BANCO DE TALENTOS / ESPÍRITO SANTO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9625486
+- Consultor(a) Comercial - BANCO DE TALENTOS / GOIÁS | Ultragaz |  | 11/02/2026 | https://vagasultragaz.gupy.io/jobs/10842377
+- Consultor(a) Comercial - BANCO DE TALENTOS / MATO GROSSO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9626264
+- Consultor(a) Comercial - BANCO DE TALENTOS / MATO GROSSO DO SUL | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9626221
+- Consultor(a) Comercial - BANCO DE TALENTOS / MINAS GERAIS | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9623634
+- Consultor(a) Comercial - BANCO DE TALENTOS / PARANÁ | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846296
+- Consultor(a) Comercial - BANCO DE TALENTOS / RIO DE JANEIRO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9625585
+- Consultor(a) Comercial - BANCO DE TALENTOS / RIO GRANDE DO SUL | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846373
+- Consultor(a) Comercial - BANCO DE TALENTOS / SANTA CATARINA | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846355
+- Banco de Talentos | Wilson Sons |  | 14/06/2020 | https://wilsonsons.gupy.io/jobs/228062
+- Banco de Talentos / Marítimos | Wilson Sons |  | 30/01/2024 | https://wilsonsons.gupy.io/jobs/6438342
+- Assistente Administrativo Operacional | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Marinheiro de Máquinas - recém formado CAAQ-CDM | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Mecânico Marítimo | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Jovem Aprendiz | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Contramestre | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Banco de Talentos | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- Condutor de Máquinas | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
+- PROJETISTA DE INSTRUMENTAÇÃO | O Engenharia / Actemium (Vinci) |  | 26/10/2026 | https://vinci-energies.gupy.io/jobs/12780906
+- PROJETISTA ELETRICO | O Engenharia / Actemium (Vinci) |  | 26/10/2026 | https://vinci-energies.gupy.io/jobs/12780930
+- Aprendiz - Banco de Talentos | Tegma |  | 09/05/2023 | https://tegma.gupy.io/jobs/4781336
+- Banco de Talentos | Tegma |  | 17/05/2023 | https://tegma.gupy.io/jobs/4817356
+- Banco de talentos  /  Programa de Estágio | Log-In Logística |  | 18/03/2025 | https://loginlogistica.gupy.io/jobs/8825292
+- 100000 - BANCO DE TALENTOS I EXCLUSIVO MULHERES (TODAS AS LOCALIDADES) | VLI Logística |  | 13/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5153703
+- 100000 - BANCO DE TALENTOS I EXCLUSIVO PCD (TODAS AS LOCALIDADES) | VLI Logística |  | 13/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5153131
+- 100000 - BANCO DE TALENTOS I TODAS AS LOCALIDADES | VLI Logística |  | 10/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5141337
+- Pessoa Estagiária em Engenharia Mecânica - JUNDIAÍ | Air Liquide | Brazil, Jundiai | 04/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Jundiai/Pessoa-Estagiria-em-Engenharia-Mecnica_R10099604
+- Pessoa Estagiária em Comercial | Air Liquide | Brazil, Canoas | 26/11/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Canoas/Pessoa-Estagiria-em-Comercial_R10104089
+- Financial Specialist | ARXADA | BR - Salto | 09/12/2026 | https://lsi.wd3.myworkdayjobs.com/Arxada_Careers/job/BR---Salto/Financial-Specialist_R54125
+- Mecânico Lubrificador (H/M/X) | Rhodia / Solvay | Brazil - Santo André, BR | sem data | https://careers.solvay.com/job/Brazil-Santo-Andr%C3%A9-Mec%C3%A2nico-Lubrificador-%28HMX%29/1379578557/
+- Sr HR Analyst | Subsea7 | Location Rio Das Ostras, BR | sem data | https://careers.subsea7.com/job/Rio-Das-Ostras-Sr-HR-Analyst/1380443855/
+- Técnico de Inspeção de Equipamentos (H/M/X) | Rhodia / Solvay | Brazil - Santo André, BR | sem data | https://careers.solvay.com/job/Brazil-Santo-Andr%C3%A9-T%C3%A9cnico-de-Inspe%C3%A7%C3%A3o-de-Equipamentos-%28HMX%29/1378987457/
+- Técnico de Manutenção PL Elétrica (H/M/X) | Rhodia / Solvay | Brazil - Paulinia, BR, 13148-914 | sem data | https://careers.solvay.com/job/Brazil-Paulinia-T%C3%A9cnico-de-Manuten%C3%A7%C3%A3o-PL-El%C3%A9trica-%28HMX%29-13148-914/1350406757/
+- Operational Account Manager | Amcor do Nordeste | Other Locations Cachoerinha, PE, BR, 8000 | sem data | https://jobs-sf.amcor.com/job/Cachoerinha-Operational-Account-Manager-PE-8000/1373165655/
+- Manager, Global Procurement Excellence, Training | Amcor do Nordeste | Other Locations Sao Paulo, BR | sem data | https://jobs-sf.amcor.com/job/Sao-Paulo-Manager%2C-Global-Procurement-Excellence%2C-Training/1355969355/
+- Facility Analyst II | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Facility-Analyst-II-MG-79613-001/1380526855/
+- Especialista de Remuneração | Amcor do Nordeste | Other Locations São Paulo/SP, BR, 04711-130 | sem data | https://jobs-sf.amcor.com/job/S%C3%A3o-PauloSP-Especialista-de-Remunera%C3%A7%C3%A3o-04711-130/1370091755/
+- Eletricista Manutencao II (Alta Tensao) | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Eletricista-Manutencao-II-%28Alta-Tensao%29-MG-79613-001/1380166855/
+- Aprendiz Industrial | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Aprendiz-Industrial-MG-79613-001/1378524455/
+- Mecanico Mantencao II | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Mecanico-Mantencao-II-MG-79613-001/1378500155/
+- IT Intern | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-IT-Intern-MG-79613-001/1362370055/
+- Banco de Talentos - Hidrovias do Brasil | Hidrovias do Brasil |  | 18/09/2023 | https://hidrovias.gupy.io/jobs/5376378
+- Engenheiro de Planejamento | O Engenharia / Actemium (Vinci) |  | 14/12/2026 | https://vinci-energies.gupy.io/jobs/13030060
+- Banco de Talentos / Maquinista - São Paulo | Rumo Logística |  | 18/09/2026 | https://rumolog.gupy.io/jobs/12531960
+- Aprendiz Administrativo / Escritórios e Obras OR | Novonor (ex-Odebrecht) |  | 07/10/2025 | https://or.gupy.io/jobs/10051703
+- Banco de Talentos OR - Deixe seu CV conosco | Novonor (ex-Odebrecht) |  | 26/10/2022 | https://or.gupy.io/jobs/3286908
+- Estágio em Supply Chain (H/M/X) | Rhodia / Solvay | Brazil - Santo André, BR | sem data | https://careers.solvay.com/job/Brazil-Santo-Andr%C3%A9-Est%C3%A1gio-em-Supply-Chain-%28HMX%29/1374752257/
+- Consultor(a) de RH Pleno (Administração de Pessoal) | Subsea7 | Location Rio de Janeiro, BR | sem data | https://careers.subsea7.com/job/Rio-de-Janeiro-Consultor%28a%29-de-RH-Pleno-%28Administra%C3%A7%C3%A3o-de-Pessoal%29/1377832655/
+- Analista Operações Logística - Açu | Subsea7 | Location São Joao da Barra, BR | sem data | https://careers.subsea7.com/job/S%C3%A3o-Joao-da-Barra-Analista-Opera%C3%A7%C3%B5es-Log%C3%ADstica-A%C3%A7u/1381581255/
+- Operador(a) | Dow Química | Bahia Blanca (ARG) | 17/12/2026 | https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Bahia-Blanca-ARG/Operador-a-_R2067318
+- OPERADOR DE MANUTENÇÃO - SERTÃOZINHO/SP | Air Liquide | Brazil, Sertãozinho | 16/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Sertozinho/OPERADOR-DE-MANUTENO---SERTOZINHO-SP_R10106646
+- Lider De Operacoes Vitalaire - Aparecida de Goiânia | Air Liquide | Brazil, Aparecida de Goiânia | 17/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Aparecida-de-Goinia/Lider-De-Operacoes-Vitalaire---Aparecida-de-Goinia_R10107039
+- Customer Interaction Analyst Pl | Bayer | Cuiaba, BR | 18/12/2026 | https://jobs.bayer.com/customer-interaction-analyst-pl/job/JR10002155
+- Product Design Senior Scientist | Bayer | Uberlandia, BR | 18/12/2026 | https://jobs.bayer.com/product-design-senior-scientist/job/JR10002795
+- Account Leader I Radiology | Bayer | BRA-AC, BR | 18/12/2026 | https://jobs.bayer.com/account-leader-i-radiology/job/JR10001151
+- Principal Product Design Scientist | Bayer | Uberlandia, BR | 18/12/2026 | https://jobs.bayer.com/principal-product-design-scientist/job/JR10003449
+- Tecnico Eletromecanico | Amcor do Nordeste | Other Locations Manaus, Manaus, BR, 69 048 660 | sem data | https://jobs-sf.amcor.com/job/Manaus-Tecnico-Eletromecanico-Mana-69-048-660/1381917355/
+- Tecnico Mecanico de Manutencao | Amcor do Nordeste | Other Locations Manaus, Manaus, BR, 69 048 660 | sem data | https://jobs-sf.amcor.com/job/Manaus-Tecnico-Mecanico-de-Manutencao-Mana-69-048-660/1381917255/
+- Técnico de Qualidade | Amcor do Nordeste | Other Locations Paranagua, Paranagua, BR, 83212-250 | sem data | https://jobs-sf.amcor.com/job/Paranagua-T%C3%A9cnico-de-Qualidade-Para-83212-250/1378318955/
+- Supervisor(a) de Produção Fospar - Paranaguá/PR | Fosfértil / Mosaic | BR - Fospar | 18/12/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Fospar/Supervisor-a--de-Produo-Fospar---Paranagu-PR_65635
+- Field Specialist - Mechanical Gas Turbine / Compressors - Brazil | Baker Hughes | BR-RJ-MACAE-ESTRADA DE FAZENDA SAO JOSE DO MUTUM 200 | 24/11/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-ESTRADA-DE-FAZENDA-SAO-JOSE-DO-MUTUM-200/Field-Specialist---Mechanical-Gas-Turbine---Compressors---Brazil_R161361
+- Senior Environmental Analyst | Baker Hughes | BR-RJ-NITEROI-PRACA ALCIDES PEREIRA | 23/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-NITEROI-PRACA-ALCIDES-PEREIRA/Senior-Environmental-Analyst_R172720
+- Field Specialist - Controls - Gas Turbine / Compressors | Baker Hughes | BR-RJ-MACAE-ESTRADA DE FAZENDA SAO JOSE DO MUTUM 200 | 24/11/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-ESTRADA-DE-FAZENDA-SAO-JOSE-DO-MUTUM-200/Field-Specialist---Controls---Gas-Turbine---Compressors_R161362
+- Cased Hole Geoscientist Advisor | Baker Hughes | BR-RJ-MACAE-BELA VISTA-AREA 19, 1600 | 04/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-BELA-VISTA-AREA-19-1600/Cased-Hole-Geoscientist-Advisor_R172695
+- Digital Technology Senior Specialist - Software Engineering | Baker Hughes | BR-RJ-RIO DE JANEIRO-VENTURA-AV REPUBLICA DO CHILE 330 | 10/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-VENTURA-AV-REPUBLICA-DO-CHILE-330/Digital-Technology-Senior-Specialist---Software-Engineering_R173682-1
+- Technical Support Specialist | Baker Hughes | BR-RJ-MACAE-BELA VISTA-AREA 19, 1600 | 17/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-BELA-VISTA-AREA-19-1600/Technical-Support-Specialist_R173041
+- OPERADOR DE CNC I (OFE - Flexible Pipe Systems Offshore) | Baker Hughes | BR-RJ-NITEROI-PRACA ALCIDES PEREIRA | 18/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-NITEROI-PRACA-ALCIDES-PEREIRA/OPERADOR-DE-CNC-I--OFE---Flexible-Pipe-Systems-Offshore-_R172611-1
+- Sourcing Specialist – NPI & ITO | Baker Hughes | BR-RJ-RIO DE JANEIRO-RETIC-ILHA DO FUNDAO, R.36, 2757 | 21/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-RETIC-ILHA-DO-FUNDAO-R36-2757/Sourcing-Specialist---NPI---ITO_R172434
+- Senior Sales Manager | Baker Hughes | BR-SP-CAMPINAS-RUA MANUEL THOMAZ 245 | 22/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-SP-CAMPINAS-RUA-MANUEL-THOMAZ-245/Senior-Sales-Manager_R175269
+- Assistente Administrativo Fospar - Paranaguá/PR | Fosfértil / Mosaic | BR - Fospar | 23/12/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Fospar/Assistente-Administrativo-Fospar---Paranagu-PR_65303
+- Técnico Lider -UBU | Subsea7 | Location Espirito Santo (Ubu), BR | sem data | https://careers.subsea7.com/job/Espirito-Santo-%28Ubu%29-T%C3%A9cnico-Lider-UBU/1382087755/
+- Operations Engineer II | Subsea7 | Location São Joao da Barra, BR | sem data | https://careers.subsea7.com/job/S%C3%A3o-Joao-da-Barra-Operations-Engineer-II/1382087455/
+- Técnico Líder - Açu | Subsea7 | Location São Joao da Barra, BR | sem data | https://careers.subsea7.com/job/S%C3%A3o-Joao-da-Barra-T%C3%A9cnico-L%C3%ADder-A%C3%A7u/1382087555/
+- Engineer Level I | Subsea7 | Location Rio de Janeiro, BR | sem data | https://careers.subsea7.com/job/Rio-de-Janeiro-Engineer-Level-I/1381933155/
+- Analista de Suprimentos Sr | Subsea7 | Location Rio de Janeiro, BR | sem data | https://careers.subsea7.com/job/Rio-de-Janeiro-Analista-de-Suprimentos-Sr/1367313555/
+- Pessoa Estagiária em Engenharia de Manutenção | Air Liquide | Brazil, Paulinia | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Paulinia/Pessoa-Estagiria-em-Engenharia-de-Manuteno_R10107753
+- PESSOA ESTAGIARIA COMERCIAL | Air Liquide | Brazil, Contagem | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Contagem/PESSOA-ESTAGIARIA-COMERCIAL_R10105401
+- AGENTE DE CONTROLE DE ATIVOS | Air Liquide | Brazil, Contagem | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Contagem/AGENTE-DE-CONTROLE-DE-ATIVOS_R10095866
+- Técnico de Inspeção Sênior (H/M/X) | Rhodia / Solvay | Brazil - Paulinia, BR, 13148-914 | sem data | https://careers.solvay.com/job/Brazil-Paulinia-T%C3%A9cnico-de-Inspe%C3%A7%C3%A3o-S%C3%AAnior-%28HMX%29-13148-914/1380841157/
+- Analista Segurança Patrimonial Sr | Yara Brasil | Cubatão, SP, BR | sem data | https://jobs.yara.com/job/Cubat%C3%A3o-Analista-Seguran%C3%A7a-Patrimonial-Sr-SP/1434947533/
+- Operador de Mistura I- Temporário | Yara Brasil | Porto Alegre, RS, BR | sem data | https://jobs.yara.com/job/Porto-Alegre-Operador-de-Mistura-I-Tempor%C3%A1rio-RS/1468595633/
+- Eletricista III | Yara Brasil | Rondonópolis, MT, BR | sem data | https://jobs.yara.com/job/Rondon%C3%B3polis-Eletricista-III-MT/1468398633/
+- Analista de Dados Sênior - Preferencial PcD | Yara Brasil | Porto Alegre, BR +1 more… | sem data | https://jobs.yara.com/job/Porto-Alegre-Analista-de-Dados-S%C3%AAnior-Preferencial-PcD/1468404233/
+- Operador(a) de Mistura I | Yara Brasil | Rondonópolis, MT, BR | sem data | https://jobs.yara.com/job/Rondon%C3%B3polis-Operador%28a%29-de-Mistura-I-MT/1468397733/
+- Almoxarife I - Preferencialmente PCD | Yara Brasil | Serra, ES, BR | sem data | https://jobs.yara.com/job/Serra-Almoxarife-I-Preferencialmente-PCD-ES/1441052933/
+- Mantenedor Civil | Yara Brasil | Porto Alegre, RS, BR | sem data | https://jobs.yara.com/job/Porto-Alegre-Mantenedor-Civil-RS/1467832433/
+- Auxiliar de Operações - Prazo Determinado - Produção | Yara Brasil | Rio Grande, RS, BR | sem data | https://jobs.yara.com/job/Rio-Grande-Auxiliar-de-Opera%C3%A7%C3%B5es-Prazo-Determinado-Produ%C3%A7%C3%A3o-RS/1467889933/
+- Analista de Logística Jr. - Preferencial para PcD e/ou Reabilitados | Yara Brasil | Uberaba, MG, BR | sem data | https://jobs.yara.com/job/Uberaba-Analista-de-Log%C3%ADstica-Jr_-Preferencial-para-PcD-eou-Reabilitados-MG/1466893033/
+- Assistente Administrativo(a) | Yara Brasil | Cubatão, SP, BR | sem data | https://jobs.yara.com/job/Cubat%C3%A3o-Assistente-Administrativo%28a%29-SP/1466483833/
+- Promotor(a) Técnico(a) de Vendas - Teixeira de Freitas/BA (Preferencial PcD) | Yara Brasil | Candeias, BA, BR | sem data | https://jobs.yara.com/job/Candeias-Promotor%28a%29-T%C3%A9cnico%28a%29-de-Vendas-Teixeira-de-FreitasBA-%28Preferencial-PcD%29-BA/1466549433/
+- Auxiliar de Operações - Vaga Afirmativa para PCD (Pessoa Com Deficiência) | Yara Brasil | Rio Grande, RS, BR | sem data | https://jobs.yara.com/job/Rio-Grande-Auxiliar-de-Opera%C3%A7%C3%B5es-Vaga-Afirmativa-para-PCD-%28Pessoa-Com-Defici%C3%AAncia%29-RS/1465980933/
+- Eletricista III (Preferencial para gênero feminino ou PcD) | Yara Brasil | Uberaba, MG, BR | sem data | https://jobs.yara.com/job/Uberaba-Eletricista-III-%28Preferencial-para-g%C3%AAnero-feminino-ou-PcD%29-MG/1465622833/
+- Analista Produtividade (Preferencial para gênero feminino ou PcD) | Yara Brasil | Serra, ES, BR | sem data | https://jobs.yara.com/job/Serra-Analista-Produtividade-%28Preferencial-para-g%C3%AAnero-feminino-ou-PcD%29-ES/1465653033/
+- Analista de Manutenção JR | Yara Brasil | Porto Alegre, RS, BR | sem data | https://jobs.yara.com/job/Porto-Alegre-Analista-de-Manuten%C3%A7%C3%A3o-JR-RS/1461895633/
+- Associate Clinical Study Excellence Scientist-1 | Bayer | BRA-AC, BR | 22/12/2026 | https://jobs.bayer.com/associate-clinical-study-excellence-scientist-1/job/JR10003423
+- Sales Representative | Bayer | Lucas do Rio Verde, BR | 23/12/2026 | https://jobs.bayer.com/sales-representative/job/JR10004697
+- Operador de Produção III | Amcor do Nordeste | Other Locations Pouso Alegre, MG, BR, 37 557 080 | sem data | https://jobs-sf.amcor.com/job/Pouso-Alegre-Operador-de-Produ%C3%A7%C3%A3o-III-MG-37-557-080/1340330255/
+- Electronic Technician | Transocean | Talent Pool - Brazil | 22/12/2026 | https://deepwater.wd1.myworkdayjobs.com/BrazilExternalCareerSite/job/Talent-Pool---Brazil/Electronic-Technician_R111940-1
+- Oportunidades para Profissionais de Engenharia / Diversas Vagas Todo Brasil Presencial Período Integral 43 Posições Outros 16 dez | Bureau Veritas | Todo o Brasil | sem data | https://bureauveritasbrasil.pandape.infojobs.com.br/Detail/3751885
+- Especialista/Gerente de Estratégia Comercial e Pricing LATAM. Todo Brasil Presencial Período Integral 1 Posição Efetivo – CLT 26 nov | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/3974201
+- Inspetor de Equipamentos Todo Brasil Presencial Período Integral 96 Posições Efetivo – CLT 13 nov | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/3932839
+- Banco de Talentos Todo Brasil Híbrido Período Integral 1 Posição Efetivo – CLT 26 mar | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/976897
+- AMBEV I Logística - Supervisor/Supervisora De Distribuição (AS/SP) | Ambev |  | 23/11/2026 | https://ambev.gupy.io/jobs/12923906
+- AMBEV I Vendedor(a) Externo (Moto) / Representante de Negócios / Campo Grande | Ambev |  | 01/12/2026 | https://ambev.gupy.io/jobs/12881903
+- AMBEV I Vendedor(a) Externo (Moto) / Representante de Vendas / [Camaquã/RS] | Ambev |  | 16/12/2026 | https://ambev.gupy.io/jobs/13040746
+- Banco de Talentos - Ampla Concorrência (GeoCO) | Ambev |  | 22/07/2022 | https://ambev.gupy.io/jobs/2660741
+- Programa de Talentos Ambev - Interior de São Paulo (2027) | Ambev |  | 09/11/2026 | https://ambev.gupy.io/jobs/12854954
+- [Vaga Afirmativa PCD] Desenvolvedor Pleno | Ambev |  | 09/11/2026 | https://ambev.gupy.io/jobs/12860026
+- [Vaga Afirmativa PCD] Gerente de Produto | Ambev |  | 30/10/2026 | https://ambev.gupy.io/jobs/12814439
+- Zé Delivery / Banco de Talentos - Desenvolvedor(a) Back-end | Ambev |  | 27/04/2026 | https://ambev.gupy.io/jobs/11202995
+- Banco de Talentos - Grupo Herval | Grupo Herval |  | 09/04/2021 | https://grupoherval.gupy.io/jobs/807471
+- Banco de Talentos - PCD - Grupo Herval | Grupo Herval |  | 06/07/2021 | https://grupoherval.gupy.io/jobs/1025436
+- Atendente de Loja - Shell Select - Interior / SP | Raízen |  | 02/09/2026 | https://genteraizen.gupy.io/jobs/12408689
+- Banco de Talentos - Operação Combustíveis | Raízen |  | 10/05/2021 | https://genteraizen.gupy.io/jobs/884352
+- Banco de Talentos - Vagas afirmativas para PcD | Raízen |  | 15/09/2025 | https://genteraizen.gupy.io/jobs/9889899
+- Estágio em Vendas Regionais / Curitiba - Paraná | General Motors Brasil | Remote - Brazil | 07/12/2026 | https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Remote---Brazil/Estgio-em-Vendas-Regionais---Curitiba---Paran_JR-202622605
+- Consultor (a) de Operações Comerciais e Performance da Rede Cadillac | General Motors Brasil | Remote Workforce Brazil | 11/12/2026 | https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Remote-Workforce-Brazil/Consultor--a--de-Operaes-Comerciais-e-Performance-da-Rede-Cadillac_JR-202624257
+- Regional Business Process Lead (BPL) — OnStar - Vila Prudente (SP) - BRA | General Motors Brasil | Remote Workforce Brazil | 18/12/2026 | https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Remote-Workforce-Brazil/Regional-Business-Process-Lead--BPL----OnStar---Vila-Prudente--SP----BRA_JR-202625699
+- ANL BI SR (349468) | ArcelorMittal Tubarão | Brasil | 09/11/2026 | https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/40683
+- Pessoa Soldadora Equipamentos Móveis | ArcelorMittal Tubarão | Brasil | 09/06/2025 | https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/27055
+- BANCO DE TALENTOS - Vagas ALPA Fábricas | Alpargatas (Havaianas) |  | 26/07/2023 | https://alpargatas.gupy.io/jobs/5195376
+- Analista SecOps III - Inteligência Cibernética (Segurança da Informação) | Grupo Boticário |  | 16/12/2026 | https://grupoboticario.gupy.io/jobs/13043624
+- Analista SecOps III - Resposta a Incidentes (Automações e IA) | Grupo Boticário |  | 15/12/2026 | https://grupoboticario.gupy.io/jobs/13017549
+- Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiência | Grupo Boticário |  | 23/12/2026 | https://grupoboticario.gupy.io/jobs/13074081
+- Gerente RGM | Grupo Boticário |  | 21/12/2026 | https://grupoboticario.gupy.io/jobs/13000236
+- Pessoa Consultora de Vendas - Lojas  Boticário | Grupo Boticário |  | 10/12/2026 | https://grupoboticario.gupy.io/jobs/13015364
+- Pessoa Consultora de Vendas - Lojas  Boticário I Modelo Part-time | Grupo Boticário |  | 10/12/2026 | https://grupoboticario.gupy.io/jobs/13016102
+- PESSOA CONSULTORA DE VENDAS VAGA AFIRMATIVA TALENTOS COM DEFICIÊNCIA PART TIME - BOTICARIO / BRASIL/BR | Grupo Boticário |  | 16/11/2026 | https://grupoboticario.gupy.io/jobs/12895967
+- PESSOA CONSULTORA DE VENDAS VAGA AFIRMATIVA TALENTOS COM DEFICIÊNCIA PART TIME - BOTICARIO / BRASIL/BR | Grupo Boticário |  | 16/12/2026 | https://grupoboticario.gupy.io/jobs/13041346
+- Pessoa Desenvolvedora BackEnd C# Especialista I (Tech Demanda e Operações) | Grupo Boticário |  | 07/12/2026 | https://grupoboticario.gupy.io/jobs/12989290
+- Pessoa Desenvolvedora Backend Java/Kotlin Especialista I (Diretoria E-comm e Marketplace) | Grupo Boticário |  | 02/12/2026 | https://grupoboticario.gupy.io/jobs/12882901
+- Pessoa Desenvolvedora Backend Java/Kotlin Especialista II (E-commerce) | Grupo Boticário |  | 15/12/2026 | https://grupoboticario.gupy.io/jobs/13005207
+- PESSOA DESENVOLVEDORA BACKEND NODEJS ESPECIALISTA I VENDA DIRETA | Grupo Boticário |  | 09/12/2026 | https://grupoboticario.gupy.io/jobs/12960629
+- Pessoa Desenvolvedora Especialista III - Gerência de Alavancas | Grupo Boticário |  | 23/12/2026 | https://grupoboticario.gupy.io/jobs/13036019
+- Pessoa desenvolvedora Especialista I (Kotlin/Node.js + React) - OMNI | Grupo Boticário |  | 14/12/2026 | https://grupoboticario.gupy.io/jobs/13030555
+- Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I | Grupo Boticário |  | 07/12/2026 | https://grupoboticario.gupy.io/jobs/12969997
+- Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Finanças | Grupo Boticário |  | 17/12/2026 | https://grupoboticario.gupy.io/jobs/13050439
+- Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Finanças | Grupo Boticário |  | 03/12/2026 | https://grupoboticario.gupy.io/jobs/12960619
+- Pessoa Desenvolvedora Fullstack Kotlin/React III - (GPlan) | Grupo Boticário |  | 26/11/2026 | https://grupoboticario.gupy.io/jobs/12943995
+- PESSOA DESENVOLVEDORA MOBILE REACT NATIVE ESPECIALISTA I (APP DO CONSUMIDOR) - DIRETORIA DE E-COMM & MARKETPLACE · | Grupo Boticário |  | 19/11/2026 | https://grupoboticario.gupy.io/jobs/12882894
+- Platform Engineer Especialista I (Kubernetes/Terraform) | Grupo Boticário |  | 24/12/2026 | https://grupoboticario.gupy.io/jobs/13075367
+- Tech Manager I (Venda Direta) | Grupo Boticário |  | 09/12/2026 | https://grupoboticario.gupy.io/jobs/13006364
+- Technical Product Manager Marketplace Out - Especialista I (Plataforma Integrações) | Grupo Boticário |  | 08/12/2026 | https://grupoboticario.gupy.io/jobs/13004290
+- Analista de Inteligência de Dados Sênior (Controladoria) - Racon Consórcios / Rands | Randoncorp |  | 21/12/2026 | https://randoncorp.gupy.io/jobs/13026537
+- Especialista de FP&A (Controladoria) - Racon Consórcios / Rands | Randoncorp |  | 21/12/2026 | https://randoncorp.gupy.io/jobs/13026746
+- Cadastrar perfil | Votorantim Cimentos |  | sem data | https://votorantimcimentosbancos.gupy.io/jobs/1584581
+- Cadastrar perfil | Votorantim Cimentos |  | sem data | https://votorantimcimentosbancos.gupy.io/jobs/4965007
+- Banco de Talentos / Exclusivo Pessoas com Deficiência (PCD) | Usiminas |  | 24/04/2026 | https://usiminas.gupy.io/jobs/11192868
+- Banco de Talentos / Usiminas | Usiminas |  | 07/05/2021 | https://usiminas.gupy.io/jobs/879799
+- OPORTUNIDADES SUZANO / AFIRMATIVA PARA PESSOA COM  DEFICIÊNCIA (PcD) | Suzano |  | 31/03/2026 | https://suzano.gupy.io/jobs/11073957
+- OPORTUNIDADES SUZANO / BANCO DE TALENTOS | Suzano |  | 31/03/2026 | https://suzano.gupy.io/jobs/10972213
+- PROGRAMA DE APRENDIZ - VAGAS PARA TODO O BRASIL | Suzano |  | 29/01/2026 | https://suzano.gupy.io/jobs/10754817
+- Banco de Talentos Diversos | Grendene |  | 22/08/2023 | https://facapartegrendene.gupy.io/jobs/5310572
+- Técnico de Manutenção I ADR - Utilidades (Afirmativa para Pessoa com Deficiência) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-I-ADR---Utilidades--Afirmativa-para-Pessoa-com-Deficincia-_JR41197
+- Vaga de Aux - Raposo Shopping | Natura &Co | Raposo Shopping SP (Natura, Brazil) | 16/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Raposo-Shopping-SP-Natura-Brazil/Vaga-de-Aux---Raposo-Shopping_JR41377
+- Gerente de Negócios - Tucuruí/ Pará- afirmativa para mulheres pretas e pardas | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 16/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Gerente-de-Negcios---Tucuru--Par--afirmativa-para-mulheres-pretas-e-pardas_JR40162
+- Técnico Manutenção II - ADR (Afirmativa para Pessoa com Deficiência) | Natura &Co | HUB Itupeva - Indústria (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/HUB-Itupeva---Indstria-Natura-Brazil/Tcnico-Manuteno-II---ADR--Afirmativa-para-Pessoa-com-Deficincia-_JR41499
+- Técnico de Manutenção II - ADR (Afirmativa para Pessoa com Deficiência) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 08/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-II---ADR--Afirmativa-para-Pessoa-com-Deficincia-_JR41380
+- Analista Jr de Comunicação e Operação - Exclusiva PCD | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Jr-de-Comunicao-e-Operao_JR38716
+- Auxiliar de Produção I - Afirmativa para Pessoas com Deficiência | Natura &Co | Benevides (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Benevides-Natura-Brazil/Auxiliar-de-Produo-I---Afirmativa-para-Pessoas-com-Deficincia_JR38260
+- Técnico Qualidade I - Afirmativa para Pessoa com Deficiência | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-Qualidade-I---Afirmativa-para-Pessoa-com-Deficincia_JR37770
+- Analista Pleno de CRM e Loyalty | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 23/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Pleno-de-CRM-e-Loyalty_JR41938-1
+- Coordenação de Estratégia e Planejamento de Negócios | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 23/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Coordenao-de-Estratgia-e-Planejamento-de-Negcios_JR41888
+- Talentos Varejo Natura - Outlet Premium Itupeva | Natura &Co | Loja Outlet Premium Itupeva (Natura, Brazil) | 18/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Outlet-Premium-Itupeva-Natura-Brazil/Talentos-Varejo-Natura---Outlet-Premium-Itupeva_JR41869
+- Talentos Varejo Natura - Loja Pátio Savassi | Natura &Co | Pátio Savassi - Belo Horizonte (Natura, Brazil) | 18/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Ptio-Savassi---Belo-Horizonte-Natura-Brazil/Talentos-Varejo-Natura---Loja-Ptio-Savassi_JR41777
+- Auxiliar de Loja - Exclusiva PCD ( Meier - Rua Dias da Cruz) | Natura &Co | Loja de Rua Méier (Natura, Brazil) | 18/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-de-Rua-Mier-Natura-Brazil/Auxiliar-de-Loja---Exclusiva-PCD---Meier---Rua-Dias-da-Cruz-_JR41115
+- Pessoa Coordenadora de Inteligência Artificial ( Prazo Determinado - 12 meses ) | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 18/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Pessoa-Coordenadora-de-Inteligncia-Artificial_JR40903
+- Talentos Varejo Natura - Quiosque Metrô Itaquera | Natura &Co | Loja Quiosque Shopping Metro Itaquera (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Quiosque-Shopping-Metro-Itaquera-Natura-Brazil/Talentos-Varejo-Natura---Quiosque-Metr-Itaquera_JR41793
+- Talentos Varejo Natura - Shopping Metrô Itaquera | Natura &Co | Loja Natura Metrô Itaquera (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Natura-Metr-Itaquera-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Metr-Itaquera_JR41792
+- Talentos Varejo Natura - Outlet Premium Catarina | Natura &Co | Filial Outlet Catarina (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Filial-Outlet-Catarina-Natura-Brazil/Talentos-Varejo-Natura---Outlet-Premium-Catarina_JR41782
+- Talentos Varejo Natura - Loja Norte Sul | Natura &Co | Shopping Norte Sul Plaza (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Shopping-Norte-Sul-Plaza-Natura-Brazil/Talentos-Varejo-Natura---Loja-Norte-Sul_JR41780
+- Talentos Varejo Natura - Loja Minas Shopping | Natura &Co | Shopping Minas - Belo Horizonte (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Shopping-Minas---Belo-Horizonte-Natura-Brazil/Talentos-Varejo-Natura---Loja-Minas-Shopping_JR41778
+- Talentos Varejo Natura - Loja BH Shopping | Natura &Co | BH Shopping - Belo Horizonte (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/BH-Shopping---Belo-Horizonte-Natura-Brazil/Talentos-Varejo-Natura---Loja-BH-Shopping_JR41769
+- Talentos Varejo Natura - Shopping Loja Pátio Savassi | Natura &Co | Pátio Savassi - Belo Horizonte (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Ptio-Savassi---Belo-Horizonte-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Loja-Ptio-Savassi_JR41745
+- Talentos Varejo Natura - Shopping Ipatinga | Natura &Co | Loja Shopping Vale do Aço Ipatinga (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Shopping-Vale-do-Ao-Ipatinga-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Ipatinga_JR41654
+- Talentos Varejo Natura - Shopping Morumbi | Natura &Co | Morumbi - São Paulo (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Morumbi---So-Paulo-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Morumbi_JR41641
+- Talentos Varejo Natura - Shopping Higienópolis | Natura &Co | Higienópolis - São Paulo (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Higienpolis---So-Paulo-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Higienpolis_JR41640
+- Talentos Varejo Natura - Shopping Center Norte | Natura &Co | Center Norte - São Paulo (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Center-Norte---So-Paulo-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Center-Norte_JR41423
+- Talentos Varejo Natura - Shopping Ponta Grossa | Natura &Co | Loja Palladium Ponta Grossa (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Palladium-Ponta-Grossa-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Ponta-Grossa_JR41422
+- Talentos Varejo Natura - Shopping Chapecó | Natura &Co | Loja Shopping Pátio Chapecó (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Shopping-Ptio-Chapec-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Chapec_JR41421
+- Talentos Varejo Natura - Shopping Balneário | Natura &Co | Filial Balneário Camboriú - Balneário Camboriú (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Filial-Balnerio-Cambori---Balnerio-Cambori-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Balnerio_JR41420
+- Talentos Varejo Natura - Shopping Rio das Ostras | Natura &Co | Shopping Rio das Ostras - RJ (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Shopping-Rio-das-Ostras---RJ-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Rio-das-Ostras_JR41344
+- Talentos Varejo Natura - Shopping Macaé | Natura &Co | Shopping Plaza Macae (Natura, Brasil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Shopping-Plaza-Macae-Natura-Brasil/Talentos-Varejo-Natura---Shopping-Maca_JR41419
+- Analista Tax Accounting Sênior | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Tax-Accounting-Snior_JR41662
+- Analista de BI Pleno | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-de-BI-Pleno_JR41670
+- Analista de Recebimento Fiscal Sênior (Prazo Determinado – 12 meses) | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 16/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-de-Recebimento-Fiscal-Snior--Prazo-Determinado---12-meses-_JR41500
+- Pessoa Consultora SAP EWM | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 15/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Pessoa-Consultora-SAP-EWM_JR41643
+- Técnico de Manutenção II - ADR | Natura &Co | Natura Murici (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41491
+- Analista de Tesouraria Operacional Pleno | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-de-Tesouraria-Operacional-Pleno_JR41603-1
+- Analista Sênior de Remuneração | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Snior-de-Remunerao_JR41600-1
+- Analista Senior de Manutenção e Facilities | Natura &Co | Natura Murici (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Analista-Senior-de-Manuteno-e-Facilities_JR39934
+- Oficial de Manutenção Predial | Natura &Co | Indústria Cajamar (Natura, Brazil) | 11/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Oficial-de-Manuteno-Predial_JR41556
+- Técnico de Manutenção I - ADR | Natura &Co | Indústria Cajamar (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-I---ADR_JR41555
+- Operador Técnico Logístico | Natura &Co | Indústria Cajamar (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Operador-Tcnico-Logstico_JR41520-1
+- Técnico Manutenção II - ADR | Natura &Co | HUB Itupeva - Indústria (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/HUB-Itupeva---Indstria-Natura-Brazil/Tcnico-Manuteno-II---ADR_JR41497
+- Técnico Manutenção I - ADR | Natura &Co | Natura Cabreúva (Natura, Brazil) | 07/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Cabreva-Natura-Brazil/Tcnico-Manuteno-I---ADR_JR41453
+- Técnico de Manutenção II - ADR | Natura &Co | Natura Cabreúva (Natura, Brazil) | 07/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Cabreva-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41399
+- Pessoa Coordenadora Torre de Controle | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 07/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Pessoa-Coordenadora-Torre-de-Controle_JR41452
+- Técnico de Manutenção II - ADR | Natura &Co | Indústria Cajamar (Natura, Brazil) | 04/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41376
+- Analista Senior Torre de Excelencia VERA | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 04/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Senior-Torre-de-Excelencia-VERA_JR41396
+- Coordenador de Custos de Pessoal | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 03/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Coordenador-de-Custos-de-Pessoal_JR39849
+- Técnico de Manutenção I | Natura &Co | Natura Murici (Natura, Brazil) | 01/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Tcnico-de-Manuteno-I_JR41075
+- Analista Sênior / Jornada de Atração de Consultoras de Beleza | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 01/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Snior---Jornada-de-Atrao-de-Consultoras-de-Beleza_JR41398
+- Gerente Planejamento Financeiro (Varejo) | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 30/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Gerente-Planejamento-Financeiro-Varejo_JR41426
+- Analista Sênior de Planejamento (Transformação de Atendimento & Produto) | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 30/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Sr-de-Planejamento_JR41358
+- Analista Pleno de Planejamento de Distribuição (DRP) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Analista-Pleno-de-Planejamento-de-Distribuio--DRP-_JR41012
+- Coordenador de Engenharia de Projetos | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Coordenador-de-Engenharia-de-Projetos_JR40928
+- Técnico de Manutenção II ADR | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Tcnico-de-Manuteno-II-ADR_JR40675
+- Banco de Talentos / Jovem Aprendiz – Varejo | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Banco-de-Talentos---Jovem-Aprendiz---Varejo_JR40986
+- Talentos Natura | Natura &Co | Matriz - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Matriz---So-Paulo-Natura-Brazil/Talentos-Natura_JR22279-1
+- Banco de Talentos - Varejo - Afirmativa para Pessoas com Deficiência | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Vendedor-a--de-Loja---Varejo-Brasil_JR24563
+- Auxiliar de Logística II (Afirmativa para Pessoa com Deficiência) | Natura &Co | Benevides (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Benevides-Natura-Brazil/Auxiliar-de-Logstica-II--Afirmativa-para-Pessoa-com-Deficincia-_JR38704
+- Banco de Talentos - Benevides / PA | Natura &Co | Benevides (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Benevides-Natura-Brazil/Banco-de-Talentos---Benevides---PA_JR23590
+- Técnico Qualidade I | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-Qualidade-I_JR37771
+- Banco de Talentos - Administrativo - Afirmativa para Pessoas com Deficiência | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Banco-de-Talentos-Natura---Afirmativo-para-Pessoas-com-Deficincia_JR27268
+- Banco de Talentos - Operacional - Vaga Afirmativa para Pessoas com Deficiência | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Auxiliar-de-Logistica-I---Vaga-Afirmativa-para-Pessoas-com-Deficincia_JR30701
+- Banco de Talentos - Varejo | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Banco-de-Talentos---Varejo_JR8335
+- Auxiliar de Logística - Vaga Afirmativa para Pessoa com Deficiência | Natura &Co | Benevides (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Benevides-Natura-Brazil/Auxiliar-de-Logstica---Vaga-Afirmativa-para-Pessoa-com-Deficincia_JR32448
+- Banco de Talentos - Analista de Planejamento Financeiro (FP&A) | Natura &Co | Natura Pay (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Pay-Natura-Brazil/Banco-de-Talentos---Analista-de-Planejamento-Financeiro--FP-A-_JR28433
+- Banco de Talentos - Pacto das Pretas | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Banco-de-Talentos---Pacto-das-Pretas_JR24816
+- Banco de Talentos - Tech Lead | Natura &Co | Natura Pay (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Pay-Natura-Brazil/Banco-de-Talentos---Tech-Lead_JR26289
+- Banco de Talentos | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Banco-de-Talentos_JR22926
+- Banco de Talentos - Gerente de Loja / Varejo Brasil | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Gerente-de-Loja---Varejo-Brasil_JR24381
+- Tech Lead - Banco de Talentos para Mulheres, Pessoas Negras e/ou com Deficiência | Natura &Co | Natura Pay (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Pay-Natura-Brazil/Tech-Lead---Banco-de-Talentos-para-Mulheres--Pessoas-Negras-e-ou-com-Deficincia_JR26291
+- BANCO DE TALENTOS | Volkswagen do Brasil |  | 29/12/2020 | https://vwbrasil.gupy.io/jobs/627578
+- Promotor(a) de Merchandising / Caieiras - São Paulo | Mondelez Brasil | Brazil (Remote) | 14/12/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Brazil-Remote/Promotor-a--de-Merchandising---Caieiras---So-Paulo_R-183937
+- Promotor(a) de Merchandising / Rio de Janeiro - RJ (vaga exclusiva PCD) | Mondelez Brasil | Brazil (Remote) | 14/12/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Brazil-Remote/Promotor-a--de-Merchandising---Rio-de-Janeiro---RJ_R-183064
+- Banco de Talentos PcD / VSA - PE (áreas diversas) | Mondelez Brasil | Vitoria De Santo Antao, Brazil | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Vitoria-De-Santo-Antao-Brazil/Banco-de-Talentos-PcD---VSA---PE--reas-diversas-_R-170090
+- Banco de Talentos - Aprendiz de Merchandising | Mondelez Brasil | Brazil (Remote) | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Brazil-Remote/Banco-de-Talentos---Aprendiz-de-Merchandising_R-176135
+- Banco de Talentos PCD - Promotor de Merchandising | Mondelez Brasil | Brazil (Remote) | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Brazil-Remote/Banco-de-Talentos-PCD---Promotor-de-Merchandising_R-176101
+- Supervisor (a) de Produção - Banco de Talentos / VSA - PE | Mondelez Brasil | Vitoria De Santo Antao, Brazil | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Vitoria-De-Santo-Antao-Brazil/Supervisor--a--de-Produo---Banco-de-Talentos---VSA---PE_R-107779
+- Estágio em Processos Logísticos | Renault do Brasil | São José dos Pinhais | 23/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Processos-Logsticos_JOBREQ_50292606-1
+- Estágio em Planejamento e Controle | Renault do Brasil | São José dos Pinhais | 23/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Planejamento-e-Controle_JOBREQ_50289739-1
+- Estágio de Projetos e Desenvolvimento | Renault do Brasil | São José dos Pinhais | 23/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-de-Projetos-e-Desenvolvimento_JOBREQ_50291258-1
+- OPERADOR FLUXOS FISICOS III | Renault do Brasil | São José dos Pinhais | 21/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/OPERADOR-FLUXOS-FISICOS-III_JOBREQ_50285934
+- Estágio em Logística | Renault do Brasil | São José dos Pinhais | 17/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Logstica_JOBREQ_50291644-1
+- Estágio Almoxarifado | Renault do Brasil | São José dos Pinhais | 17/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-Almoxarifado_JOBREQ_50291943-1
+- Estágio Ergonomia | Renault do Brasil | São José dos Pinhais | 17/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-Ergonomia_JOBREQ_50290880-1
+- Estágio Talent Acquisition - RH | Renault do Brasil | São José dos Pinhais | 14/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-Talent-Acquisition---RH_JOBREQ_50286783-1
+- Estágio em Manutenção | Renault do Brasil | São José dos Pinhais | 09/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Manuteno_JOBREQ_50287718-1
+- Estágio Recursos Humanos | Renault do Brasil | São José dos Pinhais | 09/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-Recursos-Humanos_JOBREQ_50290643-1
+- Estágio em Quality | Renault do Brasil | São José dos Pinhais | 09/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Quality_JOBREQ_50289718-1
+- Estágio em Finanças | Renault do Brasil | São José dos Pinhais | 09/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Finanas_JOBREQ_50289550-1
+- Estágio em Manutenção Industrial | Renault do Brasil | São José dos Pinhais | 03/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Manuteno-Industrial_JOBREQ_50286379-1
+- Estágio em Qualidade | Renault do Brasil | São José dos Pinhais | 02/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Qualidade_JOBREQ_50289078-1
+- Estágio em Analytics e Indicadores de Qualidade | Renault do Brasil | São José dos Pinhais | 27/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Analytics-e-Indicadores-de-Qualidade_JOBREQ_50288872-1
+- Estágio em Qualidade Industrial | Renault do Brasil | São José dos Pinhais | 27/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Qualidade-Industrial_JOBREQ_50288643-1
+- Estágio de Projetos e Transformação Digital | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-de-Projetos-e-Transformao-Digital_JOBREQ_50287784-1
+- Estágio em Planejamento Financeiro | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Planejamento-Financeiro_JOBREQ_50284552
+- Estágio em Logística e Planejamento | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Logstica-e-Planejamento_JOBREQ_50282692
+- BANCO DE TALENTOS - AFIRMATIVO MULHERES - Op. Fluxos Físicos I (EMPILHADEIRA) | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/BANCO-DE-TALENTOS---Operador-Fluxos-Fsicos-I_JOBREQ_50236742
+- BANCO DE TALENTOS - Operador Fabricação I | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/BANCO-DE-TALENTOS---Operador-Fabricao-I_JOBREQ_50236740
+- BANCO DE TALENTOS - OPERADOR FABRICAÇÃO I - (EXCLUSIVO PARA PCD) | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/BANCO-DE-TALENTOS---OPERADOR-FABRICAO-I----EXCLUSIVO-PARA-PCD-_JOBREQ_50234207
+- Banco de Talentos - Vagas de Estágio | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Banco-de-Talentos---Vagas-de-Estgio_JOBREQ_50183413
+- Estágio Logística | Valeo Brasil | Itatiba | 25/11/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Itatiba/Estgio-Logstica_REQ2026084109-1
+- Estágio Logística - material nacional | Valeo Brasil | Campinas | 30/11/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Logstica---material-nacional_REQ2026084266
+- Estágio Logística - Inventário Rotativo | Valeo Brasil | Campinas | 01/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Logstica---Inventrio-Rotativo_REQ2026084315
+- Estágio em Direito | Valeo Brasil | Campinas | 09/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Direito-Tributrio_REQ2026084321
+- Estagiário RH - Campinas e Itatiba | Valeo Brasil | Itatiba | 11/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Itatiba/Estagirio-RH---Campinas-e-Itatiba_REQ2026084319
+- Comprador(a) Pleno | Valeo Brasil | Campinas | 14/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Comprador-a--Pleno_REQ2026083977
+- Estágio Laboratório R&D | Valeo Brasil | Campinas | 16/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Laboratrio-R-D_REQ2026084934
+- Estágio Métodos e Processos | Valeo Brasil | Campinas | 16/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Mtodos-e-Processos_REQ2026084950
+- Banco de Talentos | Valeo Brasil | Campinas | 25/11/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Banco-de-Talentos_REQ2023011573
+
 ## Paraná (258)
 
 - Banco de Talentos | Brado Logística | Curitiba, PR | 24/04/2023 | https://bradologistica.gupy.io/jobs/4728969
@@ -3080,260 +3366,6 @@ Identificador dos dados: 20261225-d2f91fe18b
 - Pessoa Analista Financeira - Controladoria | Volkswagen do Brasil | São José dos Pinhais, PR | 05/11/2026 | https://vwbrasil.gupy.io/jobs/12842178
 - Section Manager - Massas | Mondelez Brasil | Curitiba, Brazil | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Curitiba-Brazil/Section-Manager---Massas_R-182178-1
 - ESTAGIÁRIO(A) EM RISCO - PORTFOLIO | Renault do Brasil | Curitiba | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/Curitiba/ESTAGIARIO-DE-RISCO--PORTFOLIO-_JOBREQ_50285264
-
-## UF não identificada (251)
-
-- Banco de Talentos | Andrade Gutierrez |  | 22/12/2022 | https://andradegutierrez.gupy.io/jobs/3743507
-- Engenheiro(a) Sênior/Especialista de Otimização Global Químicos | Braskem | Brasil | 23/09/2026 | https://epiw.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7152
-- Banco de Talentos / Cetrel | Cetrel |  | 10/10/2022 | https://cetrel.gupy.io/jobs/3166186
-- Banco de Talentos - Afirmativo para Mulheres (abrangência nacional) | Fosfértil / Mosaic | BR - Virtual - Brazil Sales | 14/09/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Virtual---Brazil-Sales/Banco-de-Talentos---Afirmativo-para-Mulheres--abrangncia-nacional-_55939
-- Banco de Talentos Afirmativo para Profissionais com Deficiência - PCD | Fosfértil / Mosaic | BR - Virtual - Brazil Sales | 14/09/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Virtual---Brazil-Sales/Banco-de-Talentos-Exclusivo-para-Profissionais-com-Deficincia---PCD_35768
-- Auxiliar de Manutenção Predial | GS Inima Brasil (Triunfo) |  | sem data | https://atracaodetalentos.totvs.app/vagasgsinima/497/auxiliar-de-manutencao-predial
-- Vagas disponíveis | GS Inima Brasil (Triunfo) |  | sem data | https://atracaodetalentos.totvs.app/vagasgsinima
-- Banco de Talentos - Afirmativa Pessoas com Deficiencia (PCD) | IBQ |  | 28/05/2025 | https://enaexbrasil.gupy.io/jobs/9245121
-- Banco de Talentos - Engenharia de minas | IBQ |  | 21/06/2024 | https://enaexbrasil.gupy.io/jobs/7347711
-- Especialista Segurança da Informação - (IAM) / SailPoint | Ipiranga (Ultrapar) |  | 05/10/2026 | https://ipiranga.gupy.io/jobs/12676967
-- Banco de Talentos 50+: experiência que gera valor. Todo Brasil Presencial Período Integral 1 Posição Efetivo – CLT 07 out | Milplan Engenharia | Todo o Brasil | sem data | https://milplan-engenhariaconstrucoesemontagens.pandape.infojobs.com.br/Detail/3800663
-- Banco de Talentos - Omexom Brasil | O Engenharia / Actemium (Vinci) |  | 01/10/2024 | https://vinci-energies.gupy.io/jobs/7899315
-- 1 - Banco de Talentos | Oceânica |  | 28/06/2022 | https://sejaoceanica.gupy.io/jobs/2422962
-- INSPETOR DIMENSIONAL | Oil States Industries do Brasil |  | sem data | https://prd-pc1.lg.com.br/Vagas/c/AF830EAE-4184-4BBF-A8ED-A4A9EDEE72B4/p/oilstatescareers/pt-BR/Vaga/Divulgacao?codigo=ryMwFqhEoc0%3d
-- Orçamentista | Oil States Industries do Brasil |  | sem data | https://prd-pc1.lg.com.br/Vagas/c/AF830EAE-4184-4BBF-A8ED-A4A9EDEE72B4/p/oilstatescareers/pt-BR/Vaga/Divulgacao?codigo=DMC6sSq1eaw%3d
-- Banco de Talentos / Administrativo | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/831339
-- Banco de Talentos / Comercial | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/831004
-- Banco de Talentos / Operacional | Tecnogera | Brasil | 20/04/2021 | https://tecnogera.gupy.io/jobs/830641
-- Banco de Talentos / Pessoas com Deficiência / PCD | Tecnogera | Brasil | 25/11/2021 | https://tecnogera.gupy.io/jobs/1352204
-- Roustabout - EXCLUSIVE FOR PEOPLE WITH DISABILITIES / VAGA EXCLUSIVA PARA PESSOAS COM DEFICIÊNCIA | Transocean | Talent Pool - Brazil | 14/09/2026 | https://deepwater.wd1.myworkdayjobs.com/BrazilExternalCareerSite/job/Talent-Pool---Brazil/Roustabout---EXCLUSIVE-FOR-PERSONS-WITH-DISABILITIES---VAGA-EXCLUSIVA-PARA-PESSOAS-COM-DEFICINCIA_R110375
-- Consultor(a) Comercial - BANCO DE TALENTOS / ESPÍRITO SANTO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9625486
-- Consultor(a) Comercial - BANCO DE TALENTOS / GOIÁS | Ultragaz |  | 11/02/2026 | https://vagasultragaz.gupy.io/jobs/10842377
-- Consultor(a) Comercial - BANCO DE TALENTOS / MATO GROSSO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9626264
-- Consultor(a) Comercial - BANCO DE TALENTOS / MATO GROSSO DO SUL | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9626221
-- Consultor(a) Comercial - BANCO DE TALENTOS / MINAS GERAIS | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9623634
-- Consultor(a) Comercial - BANCO DE TALENTOS / PARANÁ | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846296
-- Consultor(a) Comercial - BANCO DE TALENTOS / RIO DE JANEIRO | Ultragaz |  | 04/08/2025 | https://vagasultragaz.gupy.io/jobs/9625585
-- Consultor(a) Comercial - BANCO DE TALENTOS / RIO GRANDE DO SUL | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846373
-- Consultor(a) Comercial - BANCO DE TALENTOS / SANTA CATARINA | Ultragaz |  | 09/09/2025 | https://vagasultragaz.gupy.io/jobs/9846355
-- Banco de Talentos | Wilson Sons |  | 14/06/2020 | https://wilsonsons.gupy.io/jobs/228062
-- Banco de Talentos / Marítimos | Wilson Sons |  | 30/01/2024 | https://wilsonsons.gupy.io/jobs/6438342
-- Assistente Administrativo Operacional | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Marinheiro de Máquinas - recém formado CAAQ-CDM | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Mecânico Marítimo | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Jovem Aprendiz | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Contramestre | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Banco de Talentos | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- Condutor de Máquinas | RS Navegação |  | sem data | https://macaenavegacao.com.br/trabalhe-conosco/
-- PROJETISTA DE INSTRUMENTAÇÃO | O Engenharia / Actemium (Vinci) |  | 26/10/2026 | https://vinci-energies.gupy.io/jobs/12780906
-- PROJETISTA ELETRICO | O Engenharia / Actemium (Vinci) |  | 26/10/2026 | https://vinci-energies.gupy.io/jobs/12780930
-- Aprendiz - Banco de Talentos | Tegma |  | 09/05/2023 | https://tegma.gupy.io/jobs/4781336
-- Banco de Talentos | Tegma |  | 17/05/2023 | https://tegma.gupy.io/jobs/4817356
-- Banco de talentos  /  Programa de Estágio | Log-In Logística |  | 18/03/2025 | https://loginlogistica.gupy.io/jobs/8825292
-- 100000 - BANCO DE TALENTOS I EXCLUSIVO MULHERES (TODAS AS LOCALIDADES) | VLI Logística |  | 13/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5153703
-- 100000 - BANCO DE TALENTOS I EXCLUSIVO PCD (TODAS AS LOCALIDADES) | VLI Logística |  | 13/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5153131
-- 100000 - BANCO DE TALENTOS I TODAS AS LOCALIDADES | VLI Logística |  | 10/07/2023 | https://vli-vagas-externas.gupy.io/jobs/5141337
-- Pessoa Estagiária em Engenharia Mecânica - JUNDIAÍ | Air Liquide | Brazil, Jundiai | 04/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Jundiai/Pessoa-Estagiria-em-Engenharia-Mecnica_R10099604
-- Pessoa Estagiária em Comercial | Air Liquide | Brazil, Canoas | 26/11/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Canoas/Pessoa-Estagiria-em-Comercial_R10104089
-- Financial Specialist | ARXADA | BR - Salto | 09/12/2026 | https://lsi.wd3.myworkdayjobs.com/Arxada_Careers/job/BR---Salto/Financial-Specialist_R54125
-- Técnico de Manutenção PL Elétrica (H/M/X) | Rhodia / Solvay | Brazil - Paulinia, BR, 13148-914 | sem data | https://careers.solvay.com/job/Brazil-Paulinia-T%C3%A9cnico-de-Manuten%C3%A7%C3%A3o-PL-El%C3%A9trica-%28HMX%29-13148-914/1350406757/
-- Operational Account Manager | Amcor do Nordeste | Other Locations Cachoerinha, PE, BR, 8000 | sem data | https://jobs-sf.amcor.com/job/Cachoerinha-Operational-Account-Manager-PE-8000/1373165655/
-- Facility Analyst II | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Facility-Analyst-II-MG-79613-001/1380526855/
-- Especialista de Remuneração | Amcor do Nordeste | Other Locations São Paulo/SP, BR, 04711-130 | sem data | https://jobs-sf.amcor.com/job/S%C3%A3o-PauloSP-Especialista-de-Remunera%C3%A7%C3%A3o-04711-130/1370091755/
-- Eletricista Manutencao II (Alta Tensao) | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Eletricista-Manutencao-II-%28Alta-Tensao%29-MG-79613-001/1380166855/
-- Aprendiz Industrial | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Aprendiz-Industrial-MG-79613-001/1378524455/
-- Mecanico Mantencao II | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-Mecanico-Mantencao-II-MG-79613-001/1378500155/
-- IT Intern | Amcor do Nordeste | Other Locations Tres Lagoas, MG, BR, 79613-001 | sem data | https://jobs-sf.amcor.com/job/Tres-Lagoas-IT-Intern-MG-79613-001/1362370055/
-- Banco de Talentos - Hidrovias do Brasil | Hidrovias do Brasil |  | 18/09/2023 | https://hidrovias.gupy.io/jobs/5376378
-- Engenheiro de Planejamento | O Engenharia / Actemium (Vinci) |  | 14/12/2026 | https://vinci-energies.gupy.io/jobs/13030060
-- Banco de Talentos / Maquinista - São Paulo | Rumo Logística |  | 18/09/2026 | https://rumolog.gupy.io/jobs/12531960
-- Aprendiz Administrativo / Escritórios e Obras OR | Novonor (ex-Odebrecht) |  | 07/10/2025 | https://or.gupy.io/jobs/10051703
-- Banco de Talentos OR - Deixe seu CV conosco | Novonor (ex-Odebrecht) |  | 26/10/2022 | https://or.gupy.io/jobs/3286908
-- Operador(a) | Dow Química | Bahia Blanca (ARG) | 17/12/2026 | https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Bahia-Blanca-ARG/Operador-a-_R2067318
-- OPERADOR DE MANUTENÇÃO - SERTÃOZINHO/SP | Air Liquide | Brazil, Sertãozinho | 16/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Sertozinho/OPERADOR-DE-MANUTENO---SERTOZINHO-SP_R10106646
-- Lider De Operacoes Vitalaire - Aparecida de Goiânia | Air Liquide | Brazil, Aparecida de Goiânia | 17/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Aparecida-de-Goinia/Lider-De-Operacoes-Vitalaire---Aparecida-de-Goinia_R10107039
-- Tecnico Eletromecanico | Amcor do Nordeste | Other Locations Manaus, Manaus, BR, 69 048 660 | sem data | https://jobs-sf.amcor.com/job/Manaus-Tecnico-Eletromecanico-Mana-69-048-660/1381917355/
-- Tecnico Mecanico de Manutencao | Amcor do Nordeste | Other Locations Manaus, Manaus, BR, 69 048 660 | sem data | https://jobs-sf.amcor.com/job/Manaus-Tecnico-Mecanico-de-Manutencao-Mana-69-048-660/1381917255/
-- Técnico de Qualidade | Amcor do Nordeste | Other Locations Paranagua, Paranagua, BR, 83212-250 | sem data | https://jobs-sf.amcor.com/job/Paranagua-T%C3%A9cnico-de-Qualidade-Para-83212-250/1378318955/
-- Supervisor(a) de Produção Fospar - Paranaguá/PR | Fosfértil / Mosaic | BR - Fospar | 18/12/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Fospar/Supervisor-a--de-Produo-Fospar---Paranagu-PR_65635
-- Field Specialist - Mechanical Gas Turbine / Compressors - Brazil | Baker Hughes | BR-RJ-MACAE-ESTRADA DE FAZENDA SAO JOSE DO MUTUM 200 | 24/11/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-ESTRADA-DE-FAZENDA-SAO-JOSE-DO-MUTUM-200/Field-Specialist---Mechanical-Gas-Turbine---Compressors---Brazil_R161361
-- Senior Environmental Analyst | Baker Hughes | BR-RJ-NITEROI-PRACA ALCIDES PEREIRA | 23/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-NITEROI-PRACA-ALCIDES-PEREIRA/Senior-Environmental-Analyst_R172720
-- Field Specialist - Controls - Gas Turbine / Compressors | Baker Hughes | BR-RJ-MACAE-ESTRADA DE FAZENDA SAO JOSE DO MUTUM 200 | 24/11/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-ESTRADA-DE-FAZENDA-SAO-JOSE-DO-MUTUM-200/Field-Specialist---Controls---Gas-Turbine---Compressors_R161362
-- Cased Hole Geoscientist Advisor | Baker Hughes | BR-RJ-MACAE-BELA VISTA-AREA 19, 1600 | 04/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-BELA-VISTA-AREA-19-1600/Cased-Hole-Geoscientist-Advisor_R172695
-- Digital Technology Senior Specialist - Software Engineering | Baker Hughes | BR-RJ-RIO DE JANEIRO-VENTURA-AV REPUBLICA DO CHILE 330 | 10/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-VENTURA-AV-REPUBLICA-DO-CHILE-330/Digital-Technology-Senior-Specialist---Software-Engineering_R173682-1
-- Technical Support Specialist | Baker Hughes | BR-RJ-MACAE-BELA VISTA-AREA 19, 1600 | 17/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-MACAE-BELA-VISTA-AREA-19-1600/Technical-Support-Specialist_R173041
-- OPERADOR DE CNC I (OFE - Flexible Pipe Systems Offshore) | Baker Hughes | BR-RJ-NITEROI-PRACA ALCIDES PEREIRA | 18/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-NITEROI-PRACA-ALCIDES-PEREIRA/OPERADOR-DE-CNC-I--OFE---Flexible-Pipe-Systems-Offshore-_R172611-1
-- Sourcing Specialist – NPI & ITO | Baker Hughes | BR-RJ-RIO DE JANEIRO-RETIC-ILHA DO FUNDAO, R.36, 2757 | 21/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-RJ-RIO-DE-JANEIRO-RETIC-ILHA-DO-FUNDAO-R36-2757/Sourcing-Specialist---NPI---ITO_R172434
-- Senior Sales Manager | Baker Hughes | BR-SP-CAMPINAS-RUA MANUEL THOMAZ 245 | 22/12/2026 | https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/BR-SP-CAMPINAS-RUA-MANUEL-THOMAZ-245/Senior-Sales-Manager_R175269
-- Assistente Administrativo Fospar - Paranaguá/PR | Fosfértil / Mosaic | BR - Fospar | 23/12/2026 | https://mosaic.wd5.myworkdayjobs.com/mosaic/job/BR---Fospar/Assistente-Administrativo-Fospar---Paranagu-PR_65303
-- Pessoa Estagiária em Engenharia de Manutenção | Air Liquide | Brazil, Paulinia | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Paulinia/Pessoa-Estagiria-em-Engenharia-de-Manuteno_R10107753
-- PESSOA ESTAGIARIA COMERCIAL | Air Liquide | Brazil, Contagem | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Contagem/PESSOA-ESTAGIARIA-COMERCIAL_R10105401
-- AGENTE DE CONTROLE DE ATIVOS | Air Liquide | Brazil, Contagem | 22/12/2026 | https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Brazil-Contagem/AGENTE-DE-CONTROLE-DE-ATIVOS_R10095866
-- Técnico de Inspeção Sênior (H/M/X) | Rhodia / Solvay | Brazil - Paulinia, BR, 13148-914 | sem data | https://careers.solvay.com/job/Brazil-Paulinia-T%C3%A9cnico-de-Inspe%C3%A7%C3%A3o-S%C3%AAnior-%28HMX%29-13148-914/1380841157/
-- Analista de Dados Sênior - Preferencial PcD | Yara Brasil | Porto Alegre, BR +1 more… | sem data | https://jobs.yara.com/job/Porto-Alegre-Analista-de-Dados-S%C3%AAnior-Preferencial-PcD/1468404233/
-- Operador de Produção III | Amcor do Nordeste | Other Locations Pouso Alegre, MG, BR, 37 557 080 | sem data | https://jobs-sf.amcor.com/job/Pouso-Alegre-Operador-de-Produ%C3%A7%C3%A3o-III-MG-37-557-080/1340330255/
-- Electronic Technician | Transocean | Talent Pool - Brazil | 22/12/2026 | https://deepwater.wd1.myworkdayjobs.com/BrazilExternalCareerSite/job/Talent-Pool---Brazil/Electronic-Technician_R111940-1
-- Oportunidades para Profissionais de Engenharia / Diversas Vagas Todo Brasil Presencial Período Integral 43 Posições Outros 16 dez | Bureau Veritas | Todo o Brasil | sem data | https://bureauveritasbrasil.pandape.infojobs.com.br/Detail/3751885
-- Especialista/Gerente de Estratégia Comercial e Pricing LATAM. Todo Brasil Presencial Período Integral 1 Posição Efetivo – CLT 26 nov | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/3974201
-- Inspetor de Equipamentos Todo Brasil Presencial Período Integral 96 Posições Efetivo – CLT 13 nov | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/3932839
-- Banco de Talentos Todo Brasil Híbrido Período Integral 1 Posição Efetivo – CLT 26 mar | Applus | Todo o Brasil | sem data | https://applusqualitec.pandape.infojobs.com.br/Detail/976897
-- AMBEV I Logística - Supervisor/Supervisora De Distribuição (AS/SP) | Ambev |  | 23/11/2026 | https://ambev.gupy.io/jobs/12923906
-- AMBEV I Vendedor(a) Externo (Moto) / Representante de Negócios / Campo Grande | Ambev |  | 01/12/2026 | https://ambev.gupy.io/jobs/12881903
-- AMBEV I Vendedor(a) Externo (Moto) / Representante de Vendas / [Camaquã/RS] | Ambev |  | 16/12/2026 | https://ambev.gupy.io/jobs/13040746
-- Banco de Talentos - Ampla Concorrência (GeoCO) | Ambev |  | 22/07/2022 | https://ambev.gupy.io/jobs/2660741
-- Programa de Talentos Ambev - Interior de São Paulo (2027) | Ambev |  | 09/11/2026 | https://ambev.gupy.io/jobs/12854954
-- [Vaga Afirmativa PCD] Desenvolvedor Pleno | Ambev |  | 09/11/2026 | https://ambev.gupy.io/jobs/12860026
-- [Vaga Afirmativa PCD] Gerente de Produto | Ambev |  | 30/10/2026 | https://ambev.gupy.io/jobs/12814439
-- Zé Delivery / Banco de Talentos - Desenvolvedor(a) Back-end | Ambev |  | 27/04/2026 | https://ambev.gupy.io/jobs/11202995
-- Banco de Talentos - Grupo Herval | Grupo Herval |  | 09/04/2021 | https://grupoherval.gupy.io/jobs/807471
-- Banco de Talentos - PCD - Grupo Herval | Grupo Herval |  | 06/07/2021 | https://grupoherval.gupy.io/jobs/1025436
-- Atendente de Loja - Shell Select - Interior / SP | Raízen |  | 02/09/2026 | https://genteraizen.gupy.io/jobs/12408689
-- Banco de Talentos - Operação Combustíveis | Raízen |  | 10/05/2021 | https://genteraizen.gupy.io/jobs/884352
-- Banco de Talentos - Vagas afirmativas para PcD | Raízen |  | 15/09/2025 | https://genteraizen.gupy.io/jobs/9889899
-- Estágio em Vendas Regionais / Curitiba - Paraná | General Motors Brasil | Remote - Brazil | 07/12/2026 | https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Remote---Brazil/Estgio-em-Vendas-Regionais---Curitiba---Paran_JR-202622605
-- Consultor (a) de Operações Comerciais e Performance da Rede Cadillac | General Motors Brasil | Remote Workforce Brazil | 11/12/2026 | https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Remote-Workforce-Brazil/Consultor--a--de-Operaes-Comerciais-e-Performance-da-Rede-Cadillac_JR-202624257
-- Regional Business Process Lead (BPL) — OnStar - Vila Prudente (SP) - BRA | General Motors Brasil | Remote Workforce Brazil | 18/12/2026 | https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Remote-Workforce-Brazil/Regional-Business-Process-Lead--BPL----OnStar---Vila-Prudente--SP----BRA_JR-202625699
-- ANL BI SR (349468) | ArcelorMittal Tubarão | Brasil | 09/11/2026 | https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/40683
-- Pessoa Soldadora Equipamentos Móveis | ArcelorMittal Tubarão | Brasil | 09/06/2025 | https://emfg.fa.em4.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/27055
-- BANCO DE TALENTOS - Vagas ALPA Fábricas | Alpargatas (Havaianas) |  | 26/07/2023 | https://alpargatas.gupy.io/jobs/5195376
-- Analista SecOps III - Inteligência Cibernética (Segurança da Informação) | Grupo Boticário |  | 16/12/2026 | https://grupoboticario.gupy.io/jobs/13043624
-- Analista SecOps III - Resposta a Incidentes (Automações e IA) | Grupo Boticário |  | 15/12/2026 | https://grupoboticario.gupy.io/jobs/13017549
-- Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiência | Grupo Boticário |  | 23/12/2026 | https://grupoboticario.gupy.io/jobs/13074081
-- Gerente RGM | Grupo Boticário |  | 21/12/2026 | https://grupoboticario.gupy.io/jobs/13000236
-- Pessoa Consultora de Vendas - Lojas  Boticário | Grupo Boticário |  | 10/12/2026 | https://grupoboticario.gupy.io/jobs/13015364
-- Pessoa Consultora de Vendas - Lojas  Boticário I Modelo Part-time | Grupo Boticário |  | 10/12/2026 | https://grupoboticario.gupy.io/jobs/13016102
-- PESSOA CONSULTORA DE VENDAS VAGA AFIRMATIVA TALENTOS COM DEFICIÊNCIA PART TIME - BOTICARIO / BRASIL/BR | Grupo Boticário |  | 16/11/2026 | https://grupoboticario.gupy.io/jobs/12895967
-- PESSOA CONSULTORA DE VENDAS VAGA AFIRMATIVA TALENTOS COM DEFICIÊNCIA PART TIME - BOTICARIO / BRASIL/BR | Grupo Boticário |  | 16/12/2026 | https://grupoboticario.gupy.io/jobs/13041346
-- Pessoa Desenvolvedora BackEnd C# Especialista I (Tech Demanda e Operações) | Grupo Boticário |  | 07/12/2026 | https://grupoboticario.gupy.io/jobs/12989290
-- Pessoa Desenvolvedora Backend Java/Kotlin Especialista I (Diretoria E-comm e Marketplace) | Grupo Boticário |  | 02/12/2026 | https://grupoboticario.gupy.io/jobs/12882901
-- Pessoa Desenvolvedora Backend Java/Kotlin Especialista II (E-commerce) | Grupo Boticário |  | 15/12/2026 | https://grupoboticario.gupy.io/jobs/13005207
-- PESSOA DESENVOLVEDORA BACKEND NODEJS ESPECIALISTA I VENDA DIRETA | Grupo Boticário |  | 09/12/2026 | https://grupoboticario.gupy.io/jobs/12960629
-- Pessoa Desenvolvedora Especialista III - Gerência de Alavancas | Grupo Boticário |  | 23/12/2026 | https://grupoboticario.gupy.io/jobs/13036019
-- Pessoa desenvolvedora Especialista I (Kotlin/Node.js + React) - OMNI | Grupo Boticário |  | 14/12/2026 | https://grupoboticario.gupy.io/jobs/13030555
-- Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I | Grupo Boticário |  | 07/12/2026 | https://grupoboticario.gupy.io/jobs/12969997
-- Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Finanças | Grupo Boticário |  | 17/12/2026 | https://grupoboticario.gupy.io/jobs/13050439
-- Pessoa Desenvolvedora Fullstack Java/React Especialista I - Tech Demanda, Operações e Finanças | Grupo Boticário |  | 03/12/2026 | https://grupoboticario.gupy.io/jobs/12960619
-- Pessoa Desenvolvedora Fullstack Kotlin/React III - (GPlan) | Grupo Boticário |  | 26/11/2026 | https://grupoboticario.gupy.io/jobs/12943995
-- PESSOA DESENVOLVEDORA MOBILE REACT NATIVE ESPECIALISTA I (APP DO CONSUMIDOR) - DIRETORIA DE E-COMM & MARKETPLACE · | Grupo Boticário |  | 19/11/2026 | https://grupoboticario.gupy.io/jobs/12882894
-- Platform Engineer Especialista I (Kubernetes/Terraform) | Grupo Boticário |  | 24/12/2026 | https://grupoboticario.gupy.io/jobs/13075367
-- Tech Manager I (Venda Direta) | Grupo Boticário |  | 09/12/2026 | https://grupoboticario.gupy.io/jobs/13006364
-- Technical Product Manager Marketplace Out - Especialista I (Plataforma Integrações) | Grupo Boticário |  | 08/12/2026 | https://grupoboticario.gupy.io/jobs/13004290
-- Analista de Inteligência de Dados Sênior (Controladoria) - Racon Consórcios / Rands | Randoncorp |  | 21/12/2026 | https://randoncorp.gupy.io/jobs/13026537
-- Especialista de FP&A (Controladoria) - Racon Consórcios / Rands | Randoncorp |  | 21/12/2026 | https://randoncorp.gupy.io/jobs/13026746
-- Cadastrar perfil | Votorantim Cimentos |  | sem data | https://votorantimcimentosbancos.gupy.io/jobs/1584581
-- Cadastrar perfil | Votorantim Cimentos |  | sem data | https://votorantimcimentosbancos.gupy.io/jobs/4965007
-- Banco de Talentos / Exclusivo Pessoas com Deficiência (PCD) | Usiminas |  | 24/04/2026 | https://usiminas.gupy.io/jobs/11192868
-- Banco de Talentos / Usiminas | Usiminas |  | 07/05/2021 | https://usiminas.gupy.io/jobs/879799
-- OPORTUNIDADES SUZANO / AFIRMATIVA PARA PESSOA COM  DEFICIÊNCIA (PcD) | Suzano |  | 31/03/2026 | https://suzano.gupy.io/jobs/11073957
-- OPORTUNIDADES SUZANO / BANCO DE TALENTOS | Suzano |  | 31/03/2026 | https://suzano.gupy.io/jobs/10972213
-- PROGRAMA DE APRENDIZ - VAGAS PARA TODO O BRASIL | Suzano |  | 29/01/2026 | https://suzano.gupy.io/jobs/10754817
-- Banco de Talentos Diversos | Grendene |  | 22/08/2023 | https://facapartegrendene.gupy.io/jobs/5310572
-- Técnico de Manutenção I ADR - Utilidades (Afirmativa para Pessoa com Deficiência) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-I-ADR---Utilidades--Afirmativa-para-Pessoa-com-Deficincia-_JR41197
-- Vaga de Aux - Raposo Shopping | Natura &Co | Raposo Shopping SP (Natura, Brazil) | 16/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Raposo-Shopping-SP-Natura-Brazil/Vaga-de-Aux---Raposo-Shopping_JR41377
-- Gerente de Negócios - Tucuruí/ Pará- afirmativa para mulheres pretas e pardas | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 16/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Gerente-de-Negcios---Tucuru--Par--afirmativa-para-mulheres-pretas-e-pardas_JR40162
-- Técnico Manutenção II - ADR (Afirmativa para Pessoa com Deficiência) | Natura &Co | HUB Itupeva - Indústria (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/HUB-Itupeva---Indstria-Natura-Brazil/Tcnico-Manuteno-II---ADR--Afirmativa-para-Pessoa-com-Deficincia-_JR41499
-- Técnico de Manutenção II - ADR (Afirmativa para Pessoa com Deficiência) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 08/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-II---ADR--Afirmativa-para-Pessoa-com-Deficincia-_JR41380
-- Analista Jr de Comunicação e Operação - Exclusiva PCD | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Jr-de-Comunicao-e-Operao_JR38716
-- Auxiliar de Produção I - Afirmativa para Pessoas com Deficiência | Natura &Co | Benevides (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Benevides-Natura-Brazil/Auxiliar-de-Produo-I---Afirmativa-para-Pessoas-com-Deficincia_JR38260
-- Técnico Qualidade I - Afirmativa para Pessoa com Deficiência | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-Qualidade-I---Afirmativa-para-Pessoa-com-Deficincia_JR37770
-- Analista Pleno de CRM e Loyalty | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 23/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Pleno-de-CRM-e-Loyalty_JR41938-1
-- Coordenação de Estratégia e Planejamento de Negócios | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 23/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Coordenao-de-Estratgia-e-Planejamento-de-Negcios_JR41888
-- Talentos Varejo Natura - Outlet Premium Itupeva | Natura &Co | Loja Outlet Premium Itupeva (Natura, Brazil) | 18/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Outlet-Premium-Itupeva-Natura-Brazil/Talentos-Varejo-Natura---Outlet-Premium-Itupeva_JR41869
-- Talentos Varejo Natura - Loja Pátio Savassi | Natura &Co | Pátio Savassi - Belo Horizonte (Natura, Brazil) | 18/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Ptio-Savassi---Belo-Horizonte-Natura-Brazil/Talentos-Varejo-Natura---Loja-Ptio-Savassi_JR41777
-- Auxiliar de Loja - Exclusiva PCD ( Meier - Rua Dias da Cruz) | Natura &Co | Loja de Rua Méier (Natura, Brazil) | 18/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-de-Rua-Mier-Natura-Brazil/Auxiliar-de-Loja---Exclusiva-PCD---Meier---Rua-Dias-da-Cruz-_JR41115
-- Pessoa Coordenadora de Inteligência Artificial ( Prazo Determinado - 12 meses ) | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 18/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Pessoa-Coordenadora-de-Inteligncia-Artificial_JR40903
-- Talentos Varejo Natura - Quiosque Metrô Itaquera | Natura &Co | Loja Quiosque Shopping Metro Itaquera (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Quiosque-Shopping-Metro-Itaquera-Natura-Brazil/Talentos-Varejo-Natura---Quiosque-Metr-Itaquera_JR41793
-- Talentos Varejo Natura - Shopping Metrô Itaquera | Natura &Co | Loja Natura Metrô Itaquera (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Natura-Metr-Itaquera-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Metr-Itaquera_JR41792
-- Talentos Varejo Natura - Outlet Premium Catarina | Natura &Co | Filial Outlet Catarina (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Filial-Outlet-Catarina-Natura-Brazil/Talentos-Varejo-Natura---Outlet-Premium-Catarina_JR41782
-- Talentos Varejo Natura - Loja Norte Sul | Natura &Co | Shopping Norte Sul Plaza (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Shopping-Norte-Sul-Plaza-Natura-Brazil/Talentos-Varejo-Natura---Loja-Norte-Sul_JR41780
-- Talentos Varejo Natura - Loja Minas Shopping | Natura &Co | Shopping Minas - Belo Horizonte (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Shopping-Minas---Belo-Horizonte-Natura-Brazil/Talentos-Varejo-Natura---Loja-Minas-Shopping_JR41778
-- Talentos Varejo Natura - Loja BH Shopping | Natura &Co | BH Shopping - Belo Horizonte (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/BH-Shopping---Belo-Horizonte-Natura-Brazil/Talentos-Varejo-Natura---Loja-BH-Shopping_JR41769
-- Talentos Varejo Natura - Shopping Loja Pátio Savassi | Natura &Co | Pátio Savassi - Belo Horizonte (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Ptio-Savassi---Belo-Horizonte-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Loja-Ptio-Savassi_JR41745
-- Talentos Varejo Natura - Shopping Ipatinga | Natura &Co | Loja Shopping Vale do Aço Ipatinga (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Shopping-Vale-do-Ao-Ipatinga-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Ipatinga_JR41654
-- Talentos Varejo Natura - Shopping Morumbi | Natura &Co | Morumbi - São Paulo (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Morumbi---So-Paulo-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Morumbi_JR41641
-- Talentos Varejo Natura - Shopping Higienópolis | Natura &Co | Higienópolis - São Paulo (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Higienpolis---So-Paulo-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Higienpolis_JR41640
-- Talentos Varejo Natura - Shopping Center Norte | Natura &Co | Center Norte - São Paulo (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Center-Norte---So-Paulo-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Center-Norte_JR41423
-- Talentos Varejo Natura - Shopping Ponta Grossa | Natura &Co | Loja Palladium Ponta Grossa (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Palladium-Ponta-Grossa-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Ponta-Grossa_JR41422
-- Talentos Varejo Natura - Shopping Chapecó | Natura &Co | Loja Shopping Pátio Chapecó (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Loja-Shopping-Ptio-Chapec-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Chapec_JR41421
-- Talentos Varejo Natura - Shopping Balneário | Natura &Co | Filial Balneário Camboriú - Balneário Camboriú (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Filial-Balnerio-Cambori---Balnerio-Cambori-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Balnerio_JR41420
-- Talentos Varejo Natura - Shopping Rio das Ostras | Natura &Co | Shopping Rio das Ostras - RJ (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Shopping-Rio-das-Ostras---RJ-Natura-Brazil/Talentos-Varejo-Natura---Shopping-Rio-das-Ostras_JR41344
-- Talentos Varejo Natura - Shopping Macaé | Natura &Co | Shopping Plaza Macae (Natura, Brasil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Shopping-Plaza-Macae-Natura-Brasil/Talentos-Varejo-Natura---Shopping-Maca_JR41419
-- Analista Tax Accounting Sênior | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Tax-Accounting-Snior_JR41662
-- Analista de BI Pleno | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 17/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-de-BI-Pleno_JR41670
-- Analista de Recebimento Fiscal Sênior (Prazo Determinado – 12 meses) | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 16/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-de-Recebimento-Fiscal-Snior--Prazo-Determinado---12-meses-_JR41500
-- Pessoa Consultora SAP EWM | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 15/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Pessoa-Consultora-SAP-EWM_JR41643
-- Técnico de Manutenção II - ADR | Natura &Co | Natura Murici (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41491
-- Analista de Tesouraria Operacional Pleno | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-de-Tesouraria-Operacional-Pleno_JR41603-1
-- Analista Sênior de Remuneração | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Snior-de-Remunerao_JR41600-1
-- Analista Senior de Manutenção e Facilities | Natura &Co | Natura Murici (Natura, Brazil) | 14/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Analista-Senior-de-Manuteno-e-Facilities_JR39934
-- Oficial de Manutenção Predial | Natura &Co | Indústria Cajamar (Natura, Brazil) | 11/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Oficial-de-Manuteno-Predial_JR41556
-- Técnico de Manutenção I - ADR | Natura &Co | Indústria Cajamar (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-I---ADR_JR41555
-- Operador Técnico Logístico | Natura &Co | Indústria Cajamar (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Operador-Tcnico-Logstico_JR41520-1
-- Técnico Manutenção II - ADR | Natura &Co | HUB Itupeva - Indústria (Natura, Brazil) | 09/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/HUB-Itupeva---Indstria-Natura-Brazil/Tcnico-Manuteno-II---ADR_JR41497
-- Técnico Manutenção I - ADR | Natura &Co | Natura Cabreúva (Natura, Brazil) | 07/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Cabreva-Natura-Brazil/Tcnico-Manuteno-I---ADR_JR41453
-- Técnico de Manutenção II - ADR | Natura &Co | Natura Cabreúva (Natura, Brazil) | 07/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Cabreva-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41399
-- Pessoa Coordenadora Torre de Controle | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 07/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Pessoa-Coordenadora-Torre-de-Controle_JR41452
-- Técnico de Manutenção II - ADR | Natura &Co | Indústria Cajamar (Natura, Brazil) | 04/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-de-Manuteno-II---ADR_JR41376
-- Analista Senior Torre de Excelencia VERA | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 04/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Senior-Torre-de-Excelencia-VERA_JR41396
-- Coordenador de Custos de Pessoal | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 03/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Coordenador-de-Custos-de-Pessoal_JR39849
-- Técnico de Manutenção I | Natura &Co | Natura Murici (Natura, Brazil) | 01/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Murici-Natura-Brazil/Tcnico-de-Manuteno-I_JR41075
-- Analista Sênior / Jornada de Atração de Consultoras de Beleza | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 01/12/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Snior---Jornada-de-Atrao-de-Consultoras-de-Beleza_JR41398
-- Gerente Planejamento Financeiro (Varejo) | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 30/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Gerente-Planejamento-Financeiro-Varejo_JR41426
-- Analista Sênior de Planejamento (Transformação de Atendimento & Produto) | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 30/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Analista-Sr-de-Planejamento_JR41358
-- Analista Pleno de Planejamento de Distribuição (DRP) | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Analista-Pleno-de-Planejamento-de-Distribuio--DRP-_JR41012
-- Coordenador de Engenharia de Projetos | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Coordenador-de-Engenharia-de-Projetos_JR40928
-- Técnico de Manutenção II ADR | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Tcnico-de-Manuteno-II-ADR_JR40675
-- Banco de Talentos / Jovem Aprendiz – Varejo | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Banco-de-Talentos---Jovem-Aprendiz---Varejo_JR40986
-- Talentos Natura | Natura &Co | Matriz - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Matriz---So-Paulo-Natura-Brazil/Talentos-Natura_JR22279-1
-- Banco de Talentos - Varejo - Afirmativa para Pessoas com Deficiência | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Vendedor-a--de-Loja---Varejo-Brasil_JR24563
-- Auxiliar de Logística II (Afirmativa para Pessoa com Deficiência) | Natura &Co | Benevides (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Benevides-Natura-Brazil/Auxiliar-de-Logstica-II--Afirmativa-para-Pessoa-com-Deficincia-_JR38704
-- Banco de Talentos - Benevides / PA | Natura &Co | Benevides (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Benevides-Natura-Brazil/Banco-de-Talentos---Benevides---PA_JR23590
-- Técnico Qualidade I | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Tcnico-Qualidade-I_JR37771
-- Banco de Talentos - Administrativo - Afirmativa para Pessoas com Deficiência | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Banco-de-Talentos-Natura---Afirmativo-para-Pessoas-com-Deficincia_JR27268
-- Banco de Talentos - Operacional - Vaga Afirmativa para Pessoas com Deficiência | Natura &Co | Indústria Cajamar (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Indstria-Cajamar-Natura-Brazil/Auxiliar-de-Logistica-I---Vaga-Afirmativa-para-Pessoas-com-Deficincia_JR30701
-- Banco de Talentos - Varejo | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Banco-de-Talentos---Varejo_JR8335
-- Auxiliar de Logística - Vaga Afirmativa para Pessoa com Deficiência | Natura &Co | Benevides (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Benevides-Natura-Brazil/Auxiliar-de-Logstica---Vaga-Afirmativa-para-Pessoa-com-Deficincia_JR32448
-- Banco de Talentos - Analista de Planejamento Financeiro (FP&A) | Natura &Co | Natura Pay (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Pay-Natura-Brazil/Banco-de-Talentos---Analista-de-Planejamento-Financeiro--FP-A-_JR28433
-- Banco de Talentos - Pacto das Pretas | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Banco-de-Talentos---Pacto-das-Pretas_JR24816
-- Banco de Talentos - Tech Lead | Natura &Co | Natura Pay (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Pay-Natura-Brazil/Banco-de-Talentos---Tech-Lead_JR26289
-- Banco de Talentos | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Banco-de-Talentos_JR22926
-- Banco de Talentos - Gerente de Loja / Varejo Brasil | Natura &Co | Nasp Administrativo - São Paulo (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Nasp-Administrativo---So-Paulo-Natura-Brazil/Gerente-de-Loja---Varejo-Brasil_JR24381
-- Tech Lead - Banco de Talentos para Mulheres, Pessoas Negras e/ou com Deficiência | Natura &Co | Natura Pay (Natura, Brazil) | 25/11/2026 | https://natura.wd501.myworkdayjobs.com/NaturaCarreiras/job/Natura-Pay-Natura-Brazil/Tech-Lead---Banco-de-Talentos-para-Mulheres--Pessoas-Negras-e-ou-com-Deficincia_JR26291
-- BANCO DE TALENTOS | Volkswagen do Brasil |  | 29/12/2020 | https://vwbrasil.gupy.io/jobs/627578
-- Promotor(a) de Merchandising / Caieiras - São Paulo | Mondelez Brasil | Brazil (Remote) | 14/12/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Brazil-Remote/Promotor-a--de-Merchandising---Caieiras---So-Paulo_R-183937
-- Promotor(a) de Merchandising / Rio de Janeiro - RJ (vaga exclusiva PCD) | Mondelez Brasil | Brazil (Remote) | 14/12/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Brazil-Remote/Promotor-a--de-Merchandising---Rio-de-Janeiro---RJ_R-183064
-- Banco de Talentos PcD / VSA - PE (áreas diversas) | Mondelez Brasil | Vitoria De Santo Antao, Brazil | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Vitoria-De-Santo-Antao-Brazil/Banco-de-Talentos-PcD---VSA---PE--reas-diversas-_R-170090
-- Banco de Talentos - Aprendiz de Merchandising | Mondelez Brasil | Brazil (Remote) | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Brazil-Remote/Banco-de-Talentos---Aprendiz-de-Merchandising_R-176135
-- Banco de Talentos PCD - Promotor de Merchandising | Mondelez Brasil | Brazil (Remote) | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Brazil-Remote/Banco-de-Talentos-PCD---Promotor-de-Merchandising_R-176101
-- Supervisor (a) de Produção - Banco de Talentos / VSA - PE | Mondelez Brasil | Vitoria De Santo Antao, Brazil | 25/11/2026 | https://mdlz.wd3.myworkdayjobs.com/External/job/Vitoria-De-Santo-Antao-Brazil/Supervisor--a--de-Produo---Banco-de-Talentos---VSA---PE_R-107779
-- Estágio em Processos Logísticos | Renault do Brasil | São José dos Pinhais | 23/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Processos-Logsticos_JOBREQ_50292606-1
-- Estágio em Planejamento e Controle | Renault do Brasil | São José dos Pinhais | 23/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Planejamento-e-Controle_JOBREQ_50289739-1
-- Estágio de Projetos e Desenvolvimento | Renault do Brasil | São José dos Pinhais | 23/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-de-Projetos-e-Desenvolvimento_JOBREQ_50291258-1
-- OPERADOR FLUXOS FISICOS III | Renault do Brasil | São José dos Pinhais | 21/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/OPERADOR-FLUXOS-FISICOS-III_JOBREQ_50285934
-- Estágio em Logística | Renault do Brasil | São José dos Pinhais | 17/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Logstica_JOBREQ_50291644-1
-- Estágio Almoxarifado | Renault do Brasil | São José dos Pinhais | 17/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-Almoxarifado_JOBREQ_50291943-1
-- Estágio Ergonomia | Renault do Brasil | São José dos Pinhais | 17/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-Ergonomia_JOBREQ_50290880-1
-- Estágio Talent Acquisition - RH | Renault do Brasil | São José dos Pinhais | 14/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-Talent-Acquisition---RH_JOBREQ_50286783-1
-- Estágio em Manutenção | Renault do Brasil | São José dos Pinhais | 09/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Manuteno_JOBREQ_50287718-1
-- Estágio Recursos Humanos | Renault do Brasil | São José dos Pinhais | 09/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-Recursos-Humanos_JOBREQ_50290643-1
-- Estágio em Quality | Renault do Brasil | São José dos Pinhais | 09/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Quality_JOBREQ_50289718-1
-- Estágio em Finanças | Renault do Brasil | São José dos Pinhais | 09/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Finanas_JOBREQ_50289550-1
-- Estágio em Manutenção Industrial | Renault do Brasil | São José dos Pinhais | 03/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Manuteno-Industrial_JOBREQ_50286379-1
-- Estágio em Qualidade | Renault do Brasil | São José dos Pinhais | 02/12/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Qualidade_JOBREQ_50289078-1
-- Estágio em Analytics e Indicadores de Qualidade | Renault do Brasil | São José dos Pinhais | 27/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Analytics-e-Indicadores-de-Qualidade_JOBREQ_50288872-1
-- Estágio em Qualidade Industrial | Renault do Brasil | São José dos Pinhais | 27/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Qualidade-Industrial_JOBREQ_50288643-1
-- Estágio de Projetos e Transformação Digital | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-de-Projetos-e-Transformao-Digital_JOBREQ_50287784-1
-- Estágio em Planejamento Financeiro | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Planejamento-Financeiro_JOBREQ_50284552
-- Estágio em Logística e Planejamento | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Estgio-em-Logstica-e-Planejamento_JOBREQ_50282692
-- BANCO DE TALENTOS - AFIRMATIVO MULHERES - Op. Fluxos Físicos I (EMPILHADEIRA) | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/BANCO-DE-TALENTOS---Operador-Fluxos-Fsicos-I_JOBREQ_50236742
-- BANCO DE TALENTOS - Operador Fabricação I | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/BANCO-DE-TALENTOS---Operador-Fabricao-I_JOBREQ_50236740
-- BANCO DE TALENTOS - OPERADOR FABRICAÇÃO I - (EXCLUSIVO PARA PCD) | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/BANCO-DE-TALENTOS---OPERADOR-FABRICAO-I----EXCLUSIVO-PARA-PCD-_JOBREQ_50234207
-- Banco de Talentos - Vagas de Estágio | Renault do Brasil | São José dos Pinhais | 25/11/2026 | https://alliancewd.wd3.myworkdayjobs.com/renault-group-careers/job/So-Jos-dos-Pinhais/Banco-de-Talentos---Vagas-de-Estgio_JOBREQ_50183413
-- Estágio Logística | Valeo Brasil | Itatiba | 25/11/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Itatiba/Estgio-Logstica_REQ2026084109-1
-- Estágio Logística - material nacional | Valeo Brasil | Campinas | 30/11/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Logstica---material-nacional_REQ2026084266
-- Estágio Logística - Inventário Rotativo | Valeo Brasil | Campinas | 01/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Logstica---Inventrio-Rotativo_REQ2026084315
-- Estágio em Direito | Valeo Brasil | Campinas | 09/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Direito-Tributrio_REQ2026084321
-- Estagiário RH - Campinas e Itatiba | Valeo Brasil | Itatiba | 11/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Itatiba/Estagirio-RH---Campinas-e-Itatiba_REQ2026084319
-- Comprador(a) Pleno | Valeo Brasil | Campinas | 14/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Comprador-a--Pleno_REQ2026083977
-- Estágio Laboratório R&D | Valeo Brasil | Campinas | 16/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Laboratrio-R-D_REQ2026084934
-- Estágio Métodos e Processos | Valeo Brasil | Campinas | 16/12/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Estgio-Mtodos-e-Processos_REQ2026084950
-- Banco de Talentos | Valeo Brasil | Campinas | 25/11/2026 | https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Campinas/Banco-de-Talentos_REQ2023011573
 
 ## Santa Catarina (215)
 
@@ -4489,41 +4521,6 @@ Identificador dos dados: 20261225-d2f91fe18b
 - OPERADOR(A) MÁQUINAS FLORESTAIS TRAINEE (VAGA TEMPORÁRIA) | Suzano | Imperatriz, MA | 22/12/2026 | https://suzano.gupy.io/jobs/13061501
 - PROGRAMA DE APRENDIZ / AÇAILÂNDIA e IMPERATRIZ/ MA | Suzano | Imperatriz, MA | 09/09/2026 | https://suzano.gupy.io/jobs/12393960
 - SUPERVISOR(A) LOGISTICA I | Suzano | Imperatriz, MA | 16/12/2026 | https://suzano.gupy.io/jobs/12984310
-
-## BR (32)
-
-- Mecânico Lubrificador (H/M/X) | Rhodia / Solvay | Brazil - Santo André, BR | sem data | https://careers.solvay.com/job/Brazil-Santo-Andr%C3%A9-Mec%C3%A2nico-Lubrificador-%28HMX%29/1379578557/
-- Sr HR Analyst | Subsea7 | Location Rio Das Ostras, BR | sem data | https://careers.subsea7.com/job/Rio-Das-Ostras-Sr-HR-Analyst/1380443855/
-- Técnico de Inspeção de Equipamentos (H/M/X) | Rhodia / Solvay | Brazil - Santo André, BR | sem data | https://careers.solvay.com/job/Brazil-Santo-Andr%C3%A9-T%C3%A9cnico-de-Inspe%C3%A7%C3%A3o-de-Equipamentos-%28HMX%29/1378987457/
-- Manager, Global Procurement Excellence, Training | Amcor do Nordeste | Other Locations Sao Paulo, BR | sem data | https://jobs-sf.amcor.com/job/Sao-Paulo-Manager%2C-Global-Procurement-Excellence%2C-Training/1355969355/
-- Estágio em Supply Chain (H/M/X) | Rhodia / Solvay | Brazil - Santo André, BR | sem data | https://careers.solvay.com/job/Brazil-Santo-Andr%C3%A9-Est%C3%A1gio-em-Supply-Chain-%28HMX%29/1374752257/
-- Consultor(a) de RH Pleno (Administração de Pessoal) | Subsea7 | Location Rio de Janeiro, BR | sem data | https://careers.subsea7.com/job/Rio-de-Janeiro-Consultor%28a%29-de-RH-Pleno-%28Administra%C3%A7%C3%A3o-de-Pessoal%29/1377832655/
-- Analista Operações Logística - Açu | Subsea7 | Location São Joao da Barra, BR | sem data | https://careers.subsea7.com/job/S%C3%A3o-Joao-da-Barra-Analista-Opera%C3%A7%C3%B5es-Log%C3%ADstica-A%C3%A7u/1381581255/
-- Customer Interaction Analyst Pl | Bayer | Cuiaba, BR | 18/12/2026 | https://jobs.bayer.com/customer-interaction-analyst-pl/job/JR10002155
-- Product Design Senior Scientist | Bayer | Uberlandia, BR | 18/12/2026 | https://jobs.bayer.com/product-design-senior-scientist/job/JR10002795
-- Account Leader I Radiology | Bayer | BRA-AC, BR | 18/12/2026 | https://jobs.bayer.com/account-leader-i-radiology/job/JR10001151
-- Principal Product Design Scientist | Bayer | Uberlandia, BR | 18/12/2026 | https://jobs.bayer.com/principal-product-design-scientist/job/JR10003449
-- Técnico Lider -UBU | Subsea7 | Location Espirito Santo (Ubu), BR | sem data | https://careers.subsea7.com/job/Espirito-Santo-%28Ubu%29-T%C3%A9cnico-Lider-UBU/1382087755/
-- Operations Engineer II | Subsea7 | Location São Joao da Barra, BR | sem data | https://careers.subsea7.com/job/S%C3%A3o-Joao-da-Barra-Operations-Engineer-II/1382087455/
-- Técnico Líder - Açu | Subsea7 | Location São Joao da Barra, BR | sem data | https://careers.subsea7.com/job/S%C3%A3o-Joao-da-Barra-T%C3%A9cnico-L%C3%ADder-A%C3%A7u/1382087555/
-- Engineer Level I | Subsea7 | Location Rio de Janeiro, BR | sem data | https://careers.subsea7.com/job/Rio-de-Janeiro-Engineer-Level-I/1381933155/
-- Analista de Suprimentos Sr | Subsea7 | Location Rio de Janeiro, BR | sem data | https://careers.subsea7.com/job/Rio-de-Janeiro-Analista-de-Suprimentos-Sr/1367313555/
-- Analista Segurança Patrimonial Sr | Yara Brasil | Cubatão, SP, BR | sem data | https://jobs.yara.com/job/Cubat%C3%A3o-Analista-Seguran%C3%A7a-Patrimonial-Sr-SP/1434947533/
-- Operador de Mistura I- Temporário | Yara Brasil | Porto Alegre, RS, BR | sem data | https://jobs.yara.com/job/Porto-Alegre-Operador-de-Mistura-I-Tempor%C3%A1rio-RS/1468595633/
-- Eletricista III | Yara Brasil | Rondonópolis, MT, BR | sem data | https://jobs.yara.com/job/Rondon%C3%B3polis-Eletricista-III-MT/1468398633/
-- Operador(a) de Mistura I | Yara Brasil | Rondonópolis, MT, BR | sem data | https://jobs.yara.com/job/Rondon%C3%B3polis-Operador%28a%29-de-Mistura-I-MT/1468397733/
-- Almoxarife I - Preferencialmente PCD | Yara Brasil | Serra, ES, BR | sem data | https://jobs.yara.com/job/Serra-Almoxarife-I-Preferencialmente-PCD-ES/1441052933/
-- Mantenedor Civil | Yara Brasil | Porto Alegre, RS, BR | sem data | https://jobs.yara.com/job/Porto-Alegre-Mantenedor-Civil-RS/1467832433/
-- Auxiliar de Operações - Prazo Determinado - Produção | Yara Brasil | Rio Grande, RS, BR | sem data | https://jobs.yara.com/job/Rio-Grande-Auxiliar-de-Opera%C3%A7%C3%B5es-Prazo-Determinado-Produ%C3%A7%C3%A3o-RS/1467889933/
-- Analista de Logística Jr. - Preferencial para PcD e/ou Reabilitados | Yara Brasil | Uberaba, MG, BR | sem data | https://jobs.yara.com/job/Uberaba-Analista-de-Log%C3%ADstica-Jr_-Preferencial-para-PcD-eou-Reabilitados-MG/1466893033/
-- Assistente Administrativo(a) | Yara Brasil | Cubatão, SP, BR | sem data | https://jobs.yara.com/job/Cubat%C3%A3o-Assistente-Administrativo%28a%29-SP/1466483833/
-- Promotor(a) Técnico(a) de Vendas - Teixeira de Freitas/BA (Preferencial PcD) | Yara Brasil | Candeias, BA, BR | sem data | https://jobs.yara.com/job/Candeias-Promotor%28a%29-T%C3%A9cnico%28a%29-de-Vendas-Teixeira-de-FreitasBA-%28Preferencial-PcD%29-BA/1466549433/
-- Auxiliar de Operações - Vaga Afirmativa para PCD (Pessoa Com Deficiência) | Yara Brasil | Rio Grande, RS, BR | sem data | https://jobs.yara.com/job/Rio-Grande-Auxiliar-de-Opera%C3%A7%C3%B5es-Vaga-Afirmativa-para-PCD-%28Pessoa-Com-Defici%C3%AAncia%29-RS/1465980933/
-- Eletricista III (Preferencial para gênero feminino ou PcD) | Yara Brasil | Uberaba, MG, BR | sem data | https://jobs.yara.com/job/Uberaba-Eletricista-III-%28Preferencial-para-g%C3%AAnero-feminino-ou-PcD%29-MG/1465622833/
-- Analista Produtividade (Preferencial para gênero feminino ou PcD) | Yara Brasil | Serra, ES, BR | sem data | https://jobs.yara.com/job/Serra-Analista-Produtividade-%28Preferencial-para-g%C3%AAnero-feminino-ou-PcD%29-ES/1465653033/
-- Analista de Manutenção JR | Yara Brasil | Porto Alegre, RS, BR | sem data | https://jobs.yara.com/job/Porto-Alegre-Analista-de-Manuten%C3%A7%C3%A3o-JR-RS/1461895633/
-- Associate Clinical Study Excellence Scientist-1 | Bayer | BRA-AC, BR | 22/12/2026 | https://jobs.bayer.com/associate-clinical-study-excellence-scientist-1/job/JR10003423
-- Sales Representative | Bayer | Lucas do Rio Verde, BR | 23/12/2026 | https://jobs.bayer.com/sales-representative/job/JR10004697
 
 ## Sergipe (31)
 
