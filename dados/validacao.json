@@ -1,8 +1,8 @@
 {
  "prazo_por_recorte": {
   "brasil": {
-   "a_vencer": 3035,
-   "vencido": 498,
+   "a_vencer": 2983,
+   "vencido": 550,
    "sem_prazo": 1084,
    "total": 4617
   },
@@ -19,14 +19,14 @@
    "total": 4285
   },
   "total": {
-   "a_vencer": 3057,
-   "vencido": 505,
+   "a_vencer": 3005,
+   "vencido": 557,
    "sem_prazo": 5383,
    "total": 8945
   }
  },
  "snapshot_id": "20261225-02c93736ef",
- "gerado_em": "2026-12-30",
+ "gerado_em": "2026-12-31",
  "leituras": [
   "2026-10-13",
   "2026-12-25"
