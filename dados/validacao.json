@@ -35,6 +35,14 @@
  "brasil": 4577,
  "sem_local_confirmado": 43,
  "fora_do_brasil": 4325,
+ "conta": {
+  "banco": 13187,
+  "ativas": 9172,
+  "fora_whatsapp": 227,
+  "fora_escopo_pais": 0,
+  "publicadas": 8945,
+  "nota": "ativa = não marcada como encerrada no banco; não confirma que a inscrição segue aberta"
+ },
  "empresas_monitoradas": 440,
  "empresas_com_vaga": 132,
  "arquivos": {
