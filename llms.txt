@@ -1,8 +1,8 @@
 # Painel de Vagas — Petroquímica e O&G Brasil
 
-Identificador dos dados: 20261225-1b495a788d
+Identificador dos dados: 20261225-5ca9c68cc2
 
-> Vagas e canais de candidatura de empresas de petroquímica, química, petróleo e gás. 440 empresas com canal conhecido, das quais 132 têm vaga no painel: 8945 anúncios coletados (4577 no Brasil, 43 sem local confirmado e 4325 fora do Brasil), lidos entre 13/10/2026 e 25/12/2026. Em 01/01/2027, entre as 4620 no Brasil ou sem local confirmado: 874 com prazo de inscrição vencido, 2687 com prazo futuro e 1059 sem prazo informado. A maioria pode já ter sido preenchida. Cada vaga aponta para a página oficial da empresa; o site não recebe candidaturas. Dados podem estar desatualizados: confirme na fonte.
+> Vagas e canais de candidatura de empresas de petroquímica, química, petróleo e gás. 439 empresas com canal conhecido, das quais 132 têm vaga no painel: 8945 anúncios coletados (4577 no Brasil, 43 sem local confirmado e 4325 fora do Brasil), lidos entre 13/10/2026 e 25/12/2026. Em 01/01/2027, entre as 4620 no Brasil ou sem local confirmado: 874 com prazo de inscrição vencido, 2687 com prazo futuro e 1059 sem prazo informado. A maioria pode já ter sido preenchida. Cada vaga aponta para a página oficial da empresa; o site não recebe candidaturas. Dados podem estar desatualizados: confirme na fonte.
 
 ## Dados (preferir estes a navegar pelo painel)
 - [validacao.json](https://projetoindustrial.github.io/vagas/dados/validacao.json): identificador dos dados e contagens por recorte; conferir antes de citar números

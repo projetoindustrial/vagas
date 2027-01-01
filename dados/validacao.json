@@ -25,7 +25,7 @@
    "total": 8945
   }
  },
- "snapshot_id": "20261225-1b495a788d",
+ "snapshot_id": "20261225-5ca9c68cc2",
  "gerado_em": "2027-01-01",
  "leituras": [
   "2026-10-13",
@@ -43,13 +43,13 @@
   "publicadas": 8945,
   "nota": "ativa = não marcada como encerrada no banco; não confirma que a inscrição segue aberta"
  },
- "empresas_monitoradas": 440,
+ "empresas_monitoradas": 439,
  "empresas_com_vaga": 132,
  "arquivos": {
-  "dados-vagas.json": "5cfdafca57006003818044b628740deeac75fe508c23dff6ed891e7e9257510e",
+  "dados-vagas.json": "4eeba588f07ff13b114c8021481b1368707e8bf44c2f565a0d3ab05b44e13d00",
   "detalhes.json": "aa417afd0b254aa412344fac0921656ae8b7f89f907e8435d285f55b82befe33",
   "aprender.json": "80afd6a5f2efaf854ac84920df2813c581ed14bd14a2f8ac67d9437659057014",
-  "dados/empresas.json": "47999e25d1a2ab021463f39e6dae743ecbb3c53eabc7f6a931185ba4a0f2ae7e",
+  "dados/empresas.json": "0cb5b159f9d7dc07f07c78cc5008d061a349c609a0c8e8e53d899cb4f41651d4",
   "dados/vagas.csv": "02ad46f3335a257a13ae640ffdd068af5a53632b3aa2c89b2f5cbcd3a2821392",
   "dados/vagas.jsonl": "356d97eb32adfec2f5e0ca368237db8bb96884347680ea01709131fc1cdcbd84"
  }
