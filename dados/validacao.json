@@ -29,7 +29,7 @@
    "total": 8945
   }
  },
- "snapshot_id": "20261225-5ca9c68cc2",
+ "snapshot_id": "20261225-0d880a4532",
  "gerado_em": "2027-01-01",
  "leituras": [
   "2026-10-13",
@@ -40,20 +40,20 @@
  "sem_local_confirmado": 43,
  "fora_do_brasil": 4325,
  "conta": {
-  "banco": 13187,
-  "ativas": 9172,
-  "fora_whatsapp": 227,
+  "banco": 13189,
+  "ativas": 8948,
+  "fora_whatsapp": 3,
   "fora_escopo_pais": 0,
   "publicadas": 8945,
   "nota": "ativa = não marcada como encerrada no banco; não confirma que a inscrição segue aberta"
  },
- "empresas_monitoradas": 439,
+ "empresas_monitoradas": 440,
  "empresas_com_vaga": 132,
  "arquivos": {
-  "dados-vagas.json": "4eeba588f07ff13b114c8021481b1368707e8bf44c2f565a0d3ab05b44e13d00",
+  "dados-vagas.json": "75a7cf4223b22f3e31810b1b396b578f3e9ef2659f64f26e9ad421ca33c778e8",
   "detalhes.json": "aa417afd0b254aa412344fac0921656ae8b7f89f907e8435d285f55b82befe33",
   "aprender.json": "80afd6a5f2efaf854ac84920df2813c581ed14bd14a2f8ac67d9437659057014",
-  "dados/empresas.json": "0cb5b159f9d7dc07f07c78cc5008d061a349c609a0c8e8e53d899cb4f41651d4",
+  "dados/empresas.json": "8437300cd1de9280cef800025060851a0b9dcfcee9202817d6a365704b6fb5ef",
   "dados/vagas.csv": "02ad46f3335a257a13ae640ffdd068af5a53632b3aa2c89b2f5cbcd3a2821392",
   "dados/vagas.jsonl": "356d97eb32adfec2f5e0ca368237db8bb96884347680ea01709131fc1cdcbd84"
  }

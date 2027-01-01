@@ -14461,7 +14461,7 @@
  {
   "id": 376,
   "n": "West Group",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14841,7 +14841,7 @@
  {
   "id": 396,
   "n": "Grupo Bk",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16717,7 +16717,7 @@
  {
   "id": 462,
   "n": "Grupo 3NF",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -18702,6 +18702,26 @@
     "Cadastro no portal de vagas"
    ]
   ],
+  "n_vagas": 0
+ },
+ {
+  "id": 530,
+  "n": "Csov",
+  "cat": null,
+  "setor": null,
+  "pais": null,
+  "grupo": null,
+  "st": "Descoberta via WhatsApp",
+  "al": null,
+  "cargos": null,
+  "cargos2": null,
+  "pn": 0,
+  "ua": null,
+  "na": "A2",
+  "slug": null,
+  "pagina": null,
+  "unidades": [],
+  "canais": [],
   "n_vagas": 0
  }
 ]
