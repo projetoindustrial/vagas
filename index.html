@@ -349,16 +349,16 @@ function telaVagas(base,titulo){
 // selo do canal em linguagem de leitor: o que foi conferido e quando (o texto interno fica só nos dados)
 const SELO=s=>{s=String(s||'');const d=s.match(/\d\d\/\d\d\/\d{4}/);if(/^Duplicado/.test(s))return 'Canal repetido';if(/^Validado/.test(s))return d?'Conferido em '+d[0]:'Conferido (data não registrada)';if(/^Não testado/.test(s))return 'Ainda não conferido (achado por busca automática)';if(/^Não validado/.test(s))return 'Ainda não conferido';return s};
 function cardEmpresa(e){
-  const nv=NVB[e.id]||0,cs=D.can[e.id]||[],ok=cs.some(c=>c[3]&&/^Validado/.test(c[5]));
+  const nv=NVB[e.id]||0,cs=D.can[e.id]||[],cv=cs.find(c=>c[3]&&/^Validado/.test(c[5])),ok=!!cv,dt=cv&&String(cv[5]).match(/\d\d\/\d\d\/\d{4}/);
   const ul=[...new Set((D.uni[e.id]||[]).map(u=>u[0]&&u[1]?u[0]+'/'+u[1]:u[0]).filter(Boolean))].slice(0,3).join(', ');
   return '<div class="card" data-e="'+e.id+'" style="cursor:pointer"><h3 role="heading" aria-level="2">'+esc(e.n)+'</h3><div class="sub">'+esc(CATL(e.cat))+(ul?' · '+esc(ul):'')+'</div>'+
-  (nv?'<span class="ds-badge ds-badge--success">'+nv+' vagas no Brasil lidas</span>':'')+(ok?'<span class="ds-badge ds-badge--success">Canal conferido</span>':'<span class="ds-badge ds-badge--warning">Canal não conferido</span>')+'</div>'}
+  (nv?'<span class="ds-badge ds-badge--success">'+nv+' vagas no Brasil lidas</span>':'<span class="ds-badge ds-badge--warning">Sem vaga lida no Brasil</span>')+(ok?'<span class="ds-badge ds-badge--success">Canal conferido'+(dt?' em '+dt[0]:' (data não registrada)')+'</span>':'<span class="ds-badge ds-badge--warning">Canal não conferido</span>')+'</div>'}
 function telaEmpresas(){
   const q=norm(EF.q),m=document.getElementById('m');
   const cats=[...new Set(D.emp.map(e=>e.cat).filter(Boolean))].sort();
   const r=D.emp.filter(e=>e.st!=='Duplicata'&&(!EF.cat||(EF.cat==='-'?!e.cat:e.cat===EF.cat))&&(!EF.polo||(POLO_E[e.id]&&POLO_E[e.id].has(EF.polo)))&&(!q||norm(e.n+' '+(e.al||'')+' '+(e.setor||'')).includes(q))).sort((a,b)=>(NVB[b.id]||0)-(NVB[a.id]||0)||a.n.localeCompare(b.n));
   m.innerHTML=AV+'<input id="eq" type="search" aria-label="Buscar empresa" placeholder="Buscar empresa" value="'+esc(EF.q)+'"><div class="filtros"><select id="ec" aria-label="Categoria">'+opt(cats.map(c=>[c,CATL(c)]).concat(D.emp.some(e=>!e.cat&&e.st!=='Duplicata')?[['-',CATL('')]]:[]),EF.cat,'Todas as categorias')+'</select><select id="ep" aria-label="Polo">'+opt(POLOS.map(p=>[p,p]),EF.polo,'Todos os polos')+'</select></div>'+
-  '<div class="cnt">'+r.length+' empresas</div>'+r.slice(0,EF.n).map(cardEmpresa).join('')+(r.length>EF.n?'<div class="row"><button class="btn p" id="emais">Mostrar mais</button></div>':'');
+  '<div class="cnt">'+r.length+' empresas</div><p class="sub">Siglas: EPC = engenharia, suprimentos e construção; GLP = gás liquefeito de petróleo; RH = recursos humanos; PCD = pessoa com deficiência.</p>'+r.slice(0,EF.n).map(cardEmpresa).join('')+(r.length>EF.n?'<div class="row"><button class="btn p" id="emais">Mostrar mais</button></div>':'');
   document.getElementById('ec').onchange=e=>{EF.cat=e.target.value;EF.n=60;render()};document.getElementById('ep').onchange=e=>{EF.polo=e.target.value;EF.n=60;render()};
   const q2=document.getElementById('eq');let t;q2.oninput=()=>{clearTimeout(t);t=setTimeout(()=>{EF.q=q2.value;EF.n=60;const p=q2.selectionStart;render();const x=document.getElementById('eq');x.focus();x.setSelectionRange(p,p)},250)};
   const mb=document.getElementById('emais');if(mb)mb.onclick=()=>{const y=scrollY;EF.n+=60;render();scrollTo(0,y)}}
