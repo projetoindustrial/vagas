@@ -318,8 +318,8 @@ function chipsVaga(v){
   const dias=v[6]?Math.round((Date.now()-new Date(+v[6].slice(0,4),+v[6].slice(4,6)-1,+v[6].slice(6,8)))/864e5):null;
   const c=(t,k)=>ch.push('<span class="chip'+(k?' '+k:'')+'">'+esc(t)+'</span>');
   v[4]===2?c('Brasil','ok b'):v[4]===1?c('Local não informado','w b'):c('Fora do Brasil','w b');
-  v[17].forEach(t=>c(D.tipos[t]));if(v[12])c(v[12]);c(dias==null?'sem data de publicação':'publicada em '+String(v[6]).slice(6,8)+'/'+String(v[6]).slice(4,6));c(D.niv[v[10]]);
-  if(f){f[0].forEach(i=>c(D.fac.for[i]));f[1].slice(0,3).forEach(i=>c(D.fac.fer[i]));f[2].slice(0,2).forEach(i=>c(D.fac.nor[i]));f[3].slice(0,1).forEach(i=>c(D.fac.idi[i]));if(f[4])c('exp. '+f[4]+'+ ano(s)')}
+  v[17].forEach(t=>c(D.tipos[t]));if(v[12])c(v[12]);c(dias==null?'sem data de publicação':'publicada em '+String(v[6]).slice(6,8)+'/'+String(v[6]).slice(4,6));c('nível: '+D.niv[v[10]]);
+  if(f){f[0].forEach(i=>c('formação: '+D.fac.for[i]));f[1].slice(0,3).forEach(i=>c(D.fac.fer[i]));f[2].slice(0,2).forEach(i=>c(D.fac.nor[i]));f[3].slice(0,1).forEach(i=>c(D.fac.idi[i]));if(f[4])c('exp. '+f[4]+'+ ano(s)')}
   if(v[21])c('Inscrições encerradas (segundo a página da vaga)','w b');
   if(v[22])c(v[22]);
   if(!v[19]&&!v[21])c('sem prazo informado');
@@ -393,7 +393,7 @@ function aprender(f,T,A){if(!A||!f||!T)return '';let h='';const pend={},expl={};
     h+='<div class="card"><h3 role="heading" aria-level="2">'+esc(n)+': por onde começar</h3>'+A.fer[n].map(c=>'<div class="sub" style="margin:4px 0">'+(c[3]?'<a href="'+esc(c[3])+'" target="_blank" rel="noopener noreferrer">'+esc(c[0])+'</a>':esc(c[0]))+' · '+esc(c[1])+(c[2]?' · '+c[2]+' h':'')+(c[3]?'':' · link a confirmar no site')+(c[4]?' · <b>gratuidade a confirmar</b>':'')+'</div>').join('')+'<div class="sub">Gratuitos, exceto os marcados “a confirmar”. Confira o conteúdo e o certificado no site da instituição.</div></div>'});
   const nrs=[...new Set((f[2]||[]).map(i=>D.fac.nor[i]).filter(n=>/^NR-/.test(n)))],SK='Segurança do Trabalho (introdutório)';
   if(nrs.length&&A.fer&&A.fer[SK]&&A.fer[SK].length)h+='<div class="card"><h3 role="heading" aria-level="2">Segurança do Trabalho: por onde começar</h3><div class="sub">A vaga cita '+nrs.slice(0,4).map(esc).join(', ')+'.</div>'+A.fer[SK].map(c=>'<div class="sub" style="margin:4px 0">'+(c[3]?'<a href="'+esc(c[3])+'" target="_blank" rel="noopener noreferrer">'+esc(c[0])+'</a>':esc(c[0]))+' · '+esc(c[1])+(c[2]?' · '+c[2]+' h':'')+(c[3]?'':' · link a confirmar no site')+(c[4]?' · <b>gratuidade a confirmar</b>':'')+'</div>').join('')+'<div class="sub">Curso introdutório: não substitui o treinamento da NR pedida pela vaga. Confira no site da instituição.</div></div>';
-  return h?'<h2>O que aprender</h2><div class="sub">Idiomas, formação, SAP, Power BI e Segurança do Trabalho, a partir de cursos gratuitos. Para NRs só há um curso introdutório; ISO ainda não tem curso gratuito confirmado. Não aparece o que o seu perfil já cobre.</div>'+h:''}
+  return h?'<h2>O que aprender</h2><div class="sub">Idiomas, formação, SAP, Power BI e Segurança do Trabalho, a partir de cursos gratuitos. Para as NRs (Normas Regulamentadoras) só há um curso introdutório; ISO ainda não tem curso gratuito confirmado. Não aparece o que o seu perfil já cobre.</div>'+h:''}
 const NOMES=['Descrição','Responsabilidades','Requisitos','Informações adicionais','Benefícios','Etapas do processo seletivo'];
 async function abrirVaga(id){
   const v=D.vag.find(x=>x[0]==id),e=EMP[v[1]]||{n:'?'},f=v[16];
@@ -444,7 +444,7 @@ function bars(tit,L,mx){const m=Math.max(1,...L.map(x=>x[1]));return '<div class
 const topN=(m,n)=>Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,n);
 let XE='';
 function insPan(tela){const todas=D.vag.filter(v=>v[4]>0&&!VENC(v)&&!FECHADA(v)),br=todas.filter(v=>!BANCO(v)),ib=EX.indexOf('Banco de talentos'),cnt=(fn)=>{const m={};br.forEach(v=>{const k=fn(v);if(k!=null&&k!=='')m[k]=(m[k]||0)+1});return m};
-  const base='<div class="sub">Base: '+br.length.toLocaleString('pt-BR')+' vagas no Brasil ou sem local, sem prazo vencido, em '+new Set(br.map(v=>v[1])).size+' empresas. Banco de talentos ('+(todas.length-br.length).toLocaleString('pt-BR')+') fica fora desta base. Toque numa barra para filtrar as vagas.</div>';
+  const base='<div class="sub">Base: '+br.length.toLocaleString('pt-BR')+' vagas no Brasil ou sem local, sem prazo vencido, em '+new Set(br.map(v=>v[1])).size+' empresas. Banco de talentos ('+(todas.length-br.length).toLocaleString('pt-BR')+') fica fora desta base e só aparece nas barras com esse nome, para abrir a lista. Toque numa barra para filtrar as vagas.</div>';
   if(tela==='emp')return base+bars('Empresas que mais anunciam',topN(cnt(v=>v[1]),20).map(x=>[(EMP[x[0]]||{}).n,x[1],'emp|'+x[0]]),20);
   if(tela==='onde'){const r=XE===''?br:(XE===String(ib)?todas:br).filter(v=>eixo(v)==XE),c=fn=>{const m={};r.forEach(v=>{const k=fn(v);if(k)m[k]=(m[k]||0)+1});return m},ex=XE===''?'':'|ex|'+XE;
     const cid={};r.forEach(v=>{const n=cidadeDe(v);if(n.length>2){const k=norm(n);(cid[k]=cid[k]||{n:0,t:n}).n++}});
@@ -458,7 +458,7 @@ function insPan(tela){const todas=D.vag.filter(v=>v[4]>0&&!VENC(v)&&!FECHADA(v))
   const dd=br.map(DIAS).filter(x=>x!=null),venc=br.filter(v=>{const e=VEM(v);return e!=null&&e>=0&&e<=7}).length;
   const fr=[['Publicadas há ≤ 7 dias',dd.filter(x=>x<=7).length,'fr|7'],['≤ 30 dias',dd.filter(x=>x<=30).length,'fr|30'],['Prazo vence em ≤ 7 dias',venc,'fr|v7'],['Mais de 90 dias',dd.filter(x=>x>90).length,''],['Sem data de publicação',br.length-dd.length,'']];
   return base+bars('Vagas por grande área',topN(ei,8).map(x=>[EX[x[0]],x[1],'ex|'+x[0]]))+bars('Nível',topN(cnt(v=>v[10]),9).map(x=>[D.niv[x[0]],x[1],'niv|'+x[0]]))+
-  bars('Tipo de vaga',topN(tp,8).map(x=>[D.tipos[x[0]],x[1],'tp|'+x[0]]))+bars('Regime informado',topN(cnt(v=>v[12]),6).map(x=>[x[0],x[1],'rg|'+x[0]]))+bars('Tempo desde a publicação',fr,5)+
+  bars('Tipo de vaga',topN(tp,8).map(x=>[D.tipos[x[0]],x[1],'tp|'+x[0]]))+bars('Regime informado',topN(cnt(v=>v[12]),6).map(x=>[x[0],x[1],'rg|'+x[0]]))+bars('Publicação e prazo',fr,5)+
   '<div class="sub">Este quadro usa a data de publicação do portal (disponível em '+pc(dd.length,br.length)+'% das vagas).</div>'}
 function insSkill(){const {base,g}=stats(),mn=GB==='Empresa'?5:8,ks=Object.entries(g).filter(x=>x[1].n>=mn).sort((a,b)=>b[1].n-a[1].n);
   const all={};base.forEach(v=>[...new Set(itens(v))].forEach(x=>all[x]=(all[x]||0)+1));const sk=topN(all,40).map(x=>x[0]);if(!SK||!all[SK])SK=sk[0]||'';
