@@ -1,4 +1,8 @@
 {
+ "sha256_dos_downloads": {
+  "dados/vagas.csv": "02ad46f3335a257a13ae640ffdd068af5a53632b3aa2c89b2f5cbcd3a2821392",
+  "dados/vagas.jsonl": "356d97eb32adfec2f5e0ca368237db8bb96884347680ea01709131fc1cdcbd84"
+ },
  "prazo_por_recorte": {
   "brasil": {
    "a_vencer": 2666,
