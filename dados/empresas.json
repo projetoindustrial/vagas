@@ -14101,7 +14101,7 @@
  {
   "id": 360,
   "n": "Techocean",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14121,7 +14121,7 @@
  {
   "id": 361,
   "n": "MDE",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14141,7 +14141,7 @@
  {
   "id": 362,
   "n": "Maersk",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14201,7 +14201,7 @@
  {
   "id": 364,
   "n": "Lojas Renner",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14261,7 +14261,7 @@
  {
   "id": 367,
   "n": "Priner",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14281,7 +14281,7 @@
  {
   "id": 368,
   "n": "ZARPA",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14331,7 +14331,7 @@
  {
   "id": 370,
   "n": "Tranship",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14351,7 +14351,7 @@
  {
   "id": 371,
   "n": "Consórcio HC4 (Heftos / Colares Linhares)",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14371,7 +14371,7 @@
  {
   "id": 372,
   "n": "Consórcio HC2 (Heftos)",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14391,7 +14391,7 @@
  {
   "id": 373,
   "n": "Vix Logística",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14411,7 +14411,7 @@
  {
   "id": 374,
   "n": "BSM",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14441,7 +14441,7 @@
  {
   "id": 375,
   "n": "Atlantic Ocean",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14481,7 +14481,7 @@
  {
   "id": 377,
   "n": "Viana Offshore",
-  "cat": null,
+  "cat": "Offshore / O&G",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14561,7 +14561,7 @@
  {
   "id": 381,
   "n": "GranServices",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14581,7 +14581,7 @@
  {
   "id": 382,
   "n": "Hirsa",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14601,7 +14601,7 @@
  {
   "id": 383,
   "n": "Grupo Neffa",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14641,7 +14641,7 @@
  {
   "id": 385,
   "n": "CSN Mineração",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14721,7 +14721,7 @@
  {
   "id": 389,
   "n": "Hornbeck Offshore",
-  "cat": null,
+  "cat": "Offshore / O&G",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14741,7 +14741,7 @@
  {
   "id": 390,
   "n": "Forship",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14761,7 +14761,7 @@
  {
   "id": 391,
   "n": "Gp Service Offshore",
-  "cat": null,
+  "cat": "Offshore / O&G",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14781,7 +14781,7 @@
  {
   "id": 392,
   "n": "Hypneumat",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14801,7 +14801,7 @@
  {
   "id": 393,
   "n": "Ib-Ndt Engenharia",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14821,7 +14821,7 @@
  {
   "id": 394,
   "n": "V.Group",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14881,7 +14881,7 @@
  {
   "id": 397,
   "n": "Texcal",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14941,7 +14941,7 @@
  {
   "id": 400,
   "n": "Fireng",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14961,7 +14961,7 @@
  {
   "id": 401,
   "n": "Conmec Industrial",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14981,7 +14981,7 @@
  {
   "id": 402,
   "n": "Grupo Fast",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15051,7 +15051,7 @@
  {
   "id": 405,
   "n": "Open Sea Catering",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15071,7 +15071,7 @@
  {
   "id": 406,
   "n": "MSE Log",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15091,7 +15091,7 @@
  {
   "id": 408,
   "n": "Estel Engenharia",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15231,7 +15231,7 @@
  {
   "id": 413,
   "n": "Lubrizol",
-  "cat": null,
+  "cat": "Química / Especialidades",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15261,7 +15261,7 @@
  {
   "id": 414,
   "n": "Syngenta",
-  "cat": null,
+  "cat": "Química / Especialidades",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16449,7 +16449,7 @@
  {
   "id": 453,
   "n": "Aliança Navegação e Logística",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16488,7 +16488,7 @@
  {
   "id": 454,
   "n": "Fogás",
-  "cat": null,
+  "cat": "Distribuição (GLP / combustíveis / química)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16518,7 +16518,7 @@
  {
   "id": 455,
   "n": "ILPEA do Brasil",
-  "cat": null,
+  "cat": "Transformação plástica",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16548,7 +16548,7 @@
  {
   "id": 456,
   "n": "Nexa Resources",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16578,7 +16578,7 @@
  {
   "id": 457,
   "n": "Norsul",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16608,7 +16608,7 @@
  {
   "id": 458,
   "n": "Ultrapar",
-  "cat": null,
+  "cat": "Distribuição (GLP / combustíveis / química)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16638,7 +16638,7 @@
  {
   "id": 459,
   "n": "Cia. Hering",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16668,7 +16668,7 @@
  {
   "id": 460,
   "n": "Svitzer",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -16707,7 +16707,7 @@
  {
   "id": 461,
   "n": "Samsung Electronics Brasil",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,

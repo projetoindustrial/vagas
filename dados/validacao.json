@@ -1,14 +1,14 @@
 {
  "prazo_por_recorte": {
   "brasil": {
-   "a_vencer": 2982,
-   "vencido": 550,
+   "a_vencer": 2666,
+   "vencido": 866,
    "sem_prazo": 1045,
    "total": 4577
   },
   "sem_local_confirmado": {
-   "a_vencer": 22,
-   "vencido": 7,
+   "a_vencer": 21,
+   "vencido": 8,
    "sem_prazo": 14,
    "total": 43
   },
@@ -19,14 +19,14 @@
    "total": 4325
   },
   "total": {
-   "a_vencer": 3005,
-   "vencido": 557,
+   "a_vencer": 2688,
+   "vencido": 874,
    "sem_prazo": 5383,
    "total": 8945
   }
  },
- "snapshot_id": "20261225-601ac4b04f",
- "gerado_em": "2026-12-31",
+ "snapshot_id": "20261225-fe11918be1",
+ "gerado_em": "2027-01-01",
  "leituras": [
   "2026-10-13",
   "2026-12-25"
@@ -38,10 +38,10 @@
  "empresas_monitoradas": 440,
  "empresas_com_vaga": 132,
  "arquivos": {
-  "dados-vagas.json": "2d7179c6863dcc5866fb88ea19406b9219b52637290deade93082ab9894e86bb",
+  "dados-vagas.json": "3a92c1beb14670d3a8f521427cc5c24b684aa0a172381107697af8ee902e9134",
   "detalhes.json": "aa417afd0b254aa412344fac0921656ae8b7f89f907e8435d285f55b82befe33",
   "aprender.json": "80afd6a5f2efaf854ac84920df2813c581ed14bd14a2f8ac67d9437659057014",
-  "dados/empresas.json": "307b9eb8610959ec6018b98de20b288150c41f172b6ba5d56594501d2a289a0a",
+  "dados/empresas.json": "ed593e5c4fff8c590379e59b15d791d8cc048b793e59368491d3ff5fc35092eb",
   "dados/vagas.csv": "02ad46f3335a257a13ae640ffdd068af5a53632b3aa2c89b2f5cbcd3a2821392",
   "dados/vagas.jsonl": "356d97eb32adfec2f5e0ca368237db8bb96884347680ea01709131fc1cdcbd84"
  }
