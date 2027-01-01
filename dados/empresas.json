@@ -14221,7 +14221,7 @@
  {
   "id": 365,
   "n": "Ideal Work",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14241,7 +14241,7 @@
  {
   "id": 366,
   "n": "Loquen",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14501,7 +14501,7 @@
  {
   "id": 378,
   "n": "R2 Telecom",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14521,7 +14521,7 @@
  {
   "id": 379,
   "n": "Solutic",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14541,7 +14541,7 @@
  {
   "id": 380,
   "n": "NALTIC",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14621,7 +14621,7 @@
  {
   "id": 384,
   "n": "Accerth",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14661,7 +14661,7 @@
  {
   "id": 386,
   "n": "Instituto Paraná",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14841,7 +14841,7 @@
  {
   "id": 395,
   "n": "AG3 Solutions",
-  "cat": null,
+  "cat": "Serviços industriais / EPC / Logística",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14901,7 +14901,7 @@
  {
   "id": 398,
   "n": "GRSA",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -14921,7 +14921,7 @@
  {
   "id": 399,
   "n": "Shell Life",
-  "cat": null,
+  "cat": "Fora do escopo (revisar)",
   "setor": null,
   "pais": null,
   "grupo": null,
@@ -15001,7 +15001,7 @@
  {
   "id": 403,
   "n": "Nordeste Emergências",
-  "cat": null,
+  "cat": "Apoio logístico",
   "setor": null,
   "pais": null,
   "grupo": null,
