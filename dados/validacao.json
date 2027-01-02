@@ -5,8 +5,8 @@
  },
  "prazo_por_recorte": {
   "brasil": {
-   "a_vencer": 2666,
-   "vencido": 866,
+   "a_vencer": 2580,
+   "vencido": 952,
    "sem_prazo": 1045,
    "total": 4577
   },
@@ -23,14 +23,14 @@
    "total": 4325
   },
   "total": {
-   "a_vencer": 2688,
-   "vencido": 874,
+   "a_vencer": 2602,
+   "vencido": 960,
    "sem_prazo": 5383,
    "total": 8945
   }
  },
  "snapshot_id": "20261225-0d880a4532",
- "gerado_em": "2027-01-01",
+ "gerado_em": "2027-01-02",
  "leituras": [
   "2026-10-13",
   "2026-12-25"
@@ -40,9 +40,9 @@
  "sem_local_confirmado": 43,
  "fora_do_brasil": 4325,
  "conta": {
-  "banco": 13189,
-  "ativas": 8948,
-  "fora_whatsapp": 3,
+  "banco": 13188,
+  "ativas": 8947,
+  "fora_whatsapp": 2,
   "fora_escopo_pais": 0,
   "publicadas": 8945,
   "nota": "ativa = não marcada como encerrada no banco; não confirma que a inscrição segue aberta"
